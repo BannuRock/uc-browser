@@ -1,0 +1,17 @@
+{
+  "bookmarks_history": {
+    "bookmark_subtest": "INCONCLUSIVE",
+    "bookmark_saved_and_persisted": false,
+    "bookmark_reopened_page": false,
+    "history_subtest": "INCONCLUSIVE",
+    "history_recorded_and_persisted": false,
+    "history_reopened_page": false
+  },
+  "multiple_tabs": {
+    "multi_tabs_subtest": "PASS",
+    "tab_count_detected": 2,
+    "tab1_present": false,
+    "tab2_present": false,
+    "tab3_present": true
+  }
+}

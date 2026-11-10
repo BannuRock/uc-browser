@@ -1,0 +1,63 @@
+2026-11-05T21:38:45.918192 | event=play             | t= 0.00s | paused=False | loop=0 | totalPlayed= 0.00s | monitor= 0.01s | 
+2026-11-05T21:38:46.116008 | event=loadstart        | t= 0.00s | paused=False | loop=0 | totalPlayed= 0.00s | monitor= 0.01s | 
+2026-11-05T21:38:46.143812 | event=loadedmetadata   | t= 0.00s | paused=False | loop=0 | totalPlayed= 0.00s | monitor= 0.14s | duration=10.026667
+2026-11-05T21:38:46.520211 | event=playing          | t= 0.07s | paused=False | loop=0 | totalPlayed= 0.00s | monitor= 0.53s | 
+2026-11-05T21:38:46.524302 | event=canplay          | t= 0.05s | paused=False | loop=0 | totalPlayed= 0.00s | monitor= 0.51s | 
+2026-11-05T21:38:46.578876 | event=progress_tick    | t= 0.07s | paused=False | loop=0 | totalPlayed= 0.65s | monitor= 0.65s | sec_0
+2026-11-05T21:38:47.685896 | event=progress_tick    | t= 1.09s | paused=False | loop=0 | totalPlayed= 1.73s | monitor= 1.73s | sec_1
+2026-11-05T21:38:48.750952 | event=progress_tick    | t= 2.13s | paused=False | loop=0 | totalPlayed= 2.78s | monitor= 2.78s | sec_2
+2026-11-05T21:38:49.881275 | event=progress_tick    | t= 3.21s | paused=False | loop=0 | totalPlayed= 3.84s | monitor= 3.84s | sec_3
+2026-11-05T21:38:50.630219 | event=progress_tick    | t= 4.01s | paused=False | loop=0 | totalPlayed= 4.65s | monitor= 4.64s | sec_4
+2026-11-05T21:38:51.719496 | event=progress_tick    | t= 5.07s | paused=False | loop=0 | totalPlayed= 5.71s | monitor= 5.71s | sec_5
+2026-11-05T21:38:52.964135 | event=progress_tick    | t= 6.13s | paused=False | loop=0 | totalPlayed= 6.77s | monitor= 6.77s | sec_6
+2026-11-05T21:38:54.005673 | event=canplay          | t= 6.55s | paused=False | loop=0 | totalPlayed= 7.27s | monitor= 7.50s | 
+2026-11-05T21:38:54.012922 | event=playing          | t= 6.58s | paused=False | loop=0 | totalPlayed= 7.27s | monitor= 7.54s | 
+2026-11-05T21:38:54.431169 | event=progress_tick    | t= 7.25s | paused=False | loop=0 | totalPlayed= 8.20s | monitor= 8.20s | sec_7
+2026-11-05T21:38:55.168320 | event=progress_tick    | t= 8.04s | paused=False | loop=0 | totalPlayed= 9.00s | monitor= 9.00s | sec_8
+2026-11-05T21:38:56.147273 | event=progress_tick    | t= 9.10s | paused=False | loop=0 | totalPlayed=10.06s | monitor=10.06s | sec_9
+2026-11-05T21:38:57.933544 | event=loop_boundary    | t= 0.00s | paused=False | loop=1 | totalPlayed=10.91s | monitor=11.33s | loop_1_transition_from_9.95_to_0.00
+2026-11-05T21:38:57.934115 | event=progress_tick    | t= 0.00s | paused=False | loop=1 | totalPlayed=11.33s | monitor=11.34s | sec_0
+2026-11-05T21:38:57.934465 | event=canplay          | t= 0.01s | paused=False | loop=1 | totalPlayed=11.33s | monitor=11.34s | 
+2026-11-05T21:38:57.934788 | event=playing          | t= 0.02s | paused=False | loop=1 | totalPlayed=11.33s | monitor=11.34s | 
+2026-11-05T21:38:58.711307 | event=progress_tick    | t= 1.14s | paused=False | loop=1 | totalPlayed=12.65s | monitor=12.65s | sec_1
+2026-11-05T21:39:00.017653 | event=progress_tick    | t= 2.22s | paused=False | loop=1 | totalPlayed=13.73s | monitor=13.73s | sec_2
+2026-11-05T21:39:01.089580 | event=canplay          | t= 2.91s | paused=False | loop=1 | totalPlayed=14.47s | monitor=14.47s | 
+2026-11-05T21:39:01.090536 | event=playing          | t= 2.91s | paused=False | loop=1 | totalPlayed=14.47s | monitor=14.47s | 
+2026-11-05T21:39:01.235522 | event=progress_tick    | t= 3.19s | paused=False | loop=1 | totalPlayed=14.75s | monitor=14.76s | sec_3
+2026-11-05T21:39:01.953396 | event=progress_tick    | t= 4.22s | paused=False | loop=1 | totalPlayed=15.81s | monitor=15.81s | sec_4
+2026-11-05T21:39:02.810242 | event=progress_tick    | t= 5.04s | paused=False | loop=1 | totalPlayed=16.61s | monitor=16.61s | sec_5
+2026-11-05T21:39:03.782503 | event=progress_tick    | t= 6.10s | paused=False | loop=1 | totalPlayed=17.68s | monitor=17.68s | sec_6
+2026-11-05T21:39:04.837322 | event=progress_tick    | t= 7.18s | paused=False | loop=1 | totalPlayed=18.77s | monitor=18.77s | sec_7
+2026-11-05T21:39:05.908680 | event=progress_tick    | t= 8.24s | paused=False | loop=1 | totalPlayed=19.83s | monitor=19.83s | sec_8
+2026-11-05T21:39:06.746335 | event=progress_tick    | t= 9.06s | paused=False | loop=1 | totalPlayed=20.62s | monitor=20.62s | sec_9
+2026-11-05T21:39:07.826795 | event=progress_tick    | t=10.03s | paused=False | loop=1 | totalPlayed=21.70s | monitor=21.70s | sec_10
+2026-11-05T21:39:09.013196 | event=loop_boundary    | t= 0.00s | paused=False | loop=2 | totalPlayed=21.70s | monitor=22.31s | loop_2_transition_from_10.03_to_0.00
+2026-11-05T21:39:09.014073 | event=progress_tick    | t= 0.00s | paused=False | loop=2 | totalPlayed=22.31s | monitor=22.32s | sec_0
+2026-11-05T21:39:09.022259 | event=canplay          | t= 0.03s | paused=False | loop=2 | totalPlayed=22.31s | monitor=22.34s | 
+2026-11-05T21:39:09.132022 | event=playing          | t= 0.03s | paused=False | loop=2 | totalPlayed=22.31s | monitor=22.34s | 
+2026-11-05T21:39:10.186825 | event=canplay          | t= 0.99s | paused=False | loop=2 | totalPlayed=23.54s | monitor=23.60s | 
+2026-11-05T21:39:10.373697 | event=playing          | t= 1.03s | paused=False | loop=2 | totalPlayed=23.54s | monitor=23.64s | 
+2026-11-05T21:39:10.535953 | event=progress_tick    | t= 1.03s | paused=False | loop=2 | totalPlayed=23.82s | monitor=23.82s | sec_1
+2026-11-05T21:39:10.869504 | event=progress_tick    | t= 2.07s | paused=False | loop=2 | totalPlayed=24.88s | monitor=24.88s | sec_2
+2026-11-05T21:39:11.529605 | event=manual_pause     | t= 2.39s | paused=True  | loop=2 | totalPlayed=25.14s | monitor=25.18s | button_clicked
+2026-11-05T21:39:11.602767 | event=pause            | t= 2.39s | paused=True  | loop=2 | totalPlayed=25.14s | monitor=25.30s | 
+2026-11-05T21:39:23.473755 | event=manual_resume    | t= 2.39s | paused=False | loop=2 | totalPlayed=25.14s | monitor=37.36s | button_clicked
+2026-11-05T21:39:23.593287 | event=play             | t= 2.39s | paused=False | loop=2 | totalPlayed=25.14s | monitor=37.41s | 
+2026-11-05T21:39:24.156692 | event=playing          | t= 2.73s | paused=False | loop=2 | totalPlayed=25.14s | monitor=37.72s | 
+2026-11-05T21:39:24.316516 | event=progress_tick    | t= 3.19s | paused=False | loop=2 | totalPlayed=25.60s | monitor=38.22s | sec_3
+2026-11-05T21:39:25.213112 | event=progress_tick    | t= 4.22s | paused=False | loop=2 | totalPlayed=26.60s | monitor=39.22s | sec_4
+2026-11-05T21:39:26.213986 | event=progress_tick    | t= 5.05s | paused=False | loop=2 | totalPlayed=27.44s | monitor=40.06s | sec_5
+2026-11-05T21:39:27.102239 | event=progress_tick    | t= 6.05s | paused=False | loop=2 | totalPlayed=28.51s | monitor=41.13s | sec_6
+2026-11-05T21:39:28.123734 | event=progress_tick    | t= 7.10s | paused=False | loop=2 | totalPlayed=29.57s | monitor=42.19s | sec_7
+2026-11-05T21:39:29.183002 | event=progress_tick    | t= 8.17s | paused=False | loop=2 | totalPlayed=30.63s | monitor=43.25s | sec_8
+2026-11-05T21:39:30.253511 | event=progress_tick    | t= 9.23s | paused=False | loop=2 | totalPlayed=31.69s | monitor=44.31s | sec_9
+2026-11-05T21:39:31.103948 | event=progress_tick    | t=10.02s | paused=False | loop=2 | totalPlayed=32.48s | monitor=45.10s | sec_10
+2026-11-05T21:39:31.679886 | event=loop_boundary    | t= 0.00s | paused=False | loop=3 | totalPlayed=32.48s | monitor=45.39s | loop_3_transition_from_10.02_to_0.00
+2026-11-05T21:39:31.702629 | event=progress_tick    | t= 0.00s | paused=False | loop=3 | totalPlayed=32.77s | monitor=45.39s | sec_0
+2026-11-05T21:39:31.741559 | event=canplay          | t= 0.01s | paused=False | loop=3 | totalPlayed=32.77s | monitor=45.39s | 
+2026-11-05T21:39:31.742028 | event=playing          | t= 0.01s | paused=False | loop=3 | totalPlayed=32.77s | monitor=45.39s | 
+2026-11-05T21:39:32.752677 | event=progress_tick    | t= 1.18s | paused=False | loop=3 | totalPlayed=34.13s | monitor=46.75s | sec_1
+2026-11-05T21:39:33.785345 | event=progress_tick    | t= 2.22s | paused=False | loop=3 | totalPlayed=35.20s | monitor=47.81s | sec_2
+2026-11-05T21:39:34.822363 | event=progress_tick    | t= 3.03s | paused=False | loop=3 | totalPlayed=35.99s | monitor=48.60s | sec_3
+2026-11-05T21:39:35.642904 | event=progress_tick    | t= 4.10s | paused=False | loop=3 | totalPlayed=37.06s | monitor=49.68s | sec_4
+2026-11-05T21:39:36.738342 | event=progress_tick    | t= 5.18s | paused=False | loop=3 | totalPlayed=38.13s | monitor=50.75s | sec_5

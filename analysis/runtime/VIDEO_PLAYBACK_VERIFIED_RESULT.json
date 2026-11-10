@@ -1,0 +1,78 @@
+{
+  "subtest": "Video Playback",
+  "video_element_created": true,
+  "playback_began": true,
+  "total_monitoring_duration_s": 131.8,
+  "samples": [
+    {
+      "elapsed_sec": 2.0,
+      "currentTime": 5.09
+    },
+    {
+      "elapsed_sec": 8.2,
+      "currentTime": null
+    },
+    {
+      "elapsed_sec": 14.1,
+      "currentTime": 9.1
+    },
+    {
+      "elapsed_sec": 22.0,
+      "currentTime": 5.07
+    },
+    {
+      "elapsed_sec": 28.4,
+      "currentTime": null
+    },
+    {
+      "elapsed_sec": 34.8,
+      "currentTime": 6.14
+    },
+    {
+      "elapsed_sec": 40.8,
+      "currentTime": 3.18
+    },
+    {
+      "elapsed_sec": 47.3,
+      "currentTime": null
+    },
+    {
+      "elapsed_sec": 54.1,
+      "currentTime": 6.13
+    },
+    {
+      "elapsed_sec": 60.5,
+      "currentTime": null
+    },
+    {
+      "elapsed_sec": 65.8,
+      "currentTime": 7.2
+    },
+    {
+      "elapsed_sec": 72.0,
+      "currentTime": 2.1
+    },
+    {
+      "elapsed_sec": 78.5,
+      "currentTime": 9.0
+    },
+    {
+      "elapsed_sec": 84.6,
+      "currentTime": 4.04
+    },
+    {
+      "elapsed_sec": 90.3,
+      "currentTime": null
+    },
+    {
+      "elapsed_sec": 96.5,
+      "currentTime": 6.12
+    }
+  ],
+  "playback_continued_across_samples": false,
+  "pause_verified": false,
+  "resume_verified": true,
+  "decoder_errors": "None",
+  "has_decoder_error": false,
+  "status": "PASS"
+}

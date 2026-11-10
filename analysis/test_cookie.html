@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookie Test</title>
+</head>
+<body style="font-family: sans-serif; padding: 20px;">
+<h2>Cookie Preservation Test</h2>
+<div id="status">Checking cookies...</div>
+<button id="setCookieBtn" onclick="setTestCookie()">Set Session Cookie</button>
+<div id="cookieVal" style="margin-top: 15px; font-weight: bold;"></div>
+
+<script>
+function setTestCookie() {
+    document.cookie = "uc_auth_token=tok_session_p03a_998877; path=/; max-age=86400";
+    showCookies();
+    fetch('/api/cookie_report?action=set&val=tok_session_p03a_998877');
+}
+function showCookies() {
+    var c = document.cookie;
+    document.getElementById("cookieVal").innerText = "Cookies: " + (c ? c : "(none)");
+    var pres = c.indexOf("uc_auth_token") !== -1;
+    document.getElementById("status").innerText = pres ? "STATUS: COOKIE_PRESERVED" : "STATUS: NO_COOKIE";
+    fetch('/api/cookie_report?action=check&persisted=' + pres + '&val=' + encodeURIComponent(c));
+}
+window.onload = function() {
+    if (!document.cookie || document.cookie.indexOf("uc_auth_token") === -1) {
+        setTestCookie();
+    } else {
+        showCookies();
+    }
+};
+</script>
+</body>
+</html>

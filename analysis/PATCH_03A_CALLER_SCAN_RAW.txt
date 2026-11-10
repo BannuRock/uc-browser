@@ -1,0 +1,81 @@
+# RAW STATIC SCAN RESULTS FOR PATCH-03A
+# Total smali files scanned: 95606
+# Scan duration: 1320.30s
+
+================================================================================
+PATTERN: UTTracker_send (Total hits: 21)
+================================================================================
+smali_classes7/aj0/b.smali:625: invoke-virtual {v3, v4}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes7/nq/b.smali:128: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes7/qc0/h.smali:128: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3011: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3067: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3134: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAppLaunch.smali:304: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTEventTracker.smali:588: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTEventTracker.smali:892: invoke-virtual {v0, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:1804: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2094: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2939: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:3491: invoke-virtual {p2, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTMI1010_2001Event.smali:188: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTPageHitHelper.smali:7833: invoke-virtual {v9, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTSystemLaunch.smali:130: invoke-virtual {v0, v1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker$1.smali:11: value = Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/anti_cheat/AntiCheatTracker.smali:438: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/crashhandler/UTMiniCrashHandler.smali:501: invoke-virtual {v1, v2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/exposure/TrackerFrameLayout.smali:2346: invoke-virtual {p0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/scene/UTSceneTracker.smali:372: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: transferLog (Total hits: 8)
+================================================================================
+smali_classes2/v2/a.smali:629: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes7/vg0/u.smali:427: invoke-virtual {v0, v2}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:883: invoke-virtual {v3, v1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:2684: .method public transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:331: .method public transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:352: invoke-virtual {v0, p1}, Lcom/ut/mini/core/UTLogTransferMain;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker.smali:1567: invoke-virtual {p2, p1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:102: .method public transferLog(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: UTAnalytics_transferLog (Total hits: 2)
+================================================================================
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:883: invoke-virtual {v3, v1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker.smali:1567: invoke-virtual {p2, p1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: AnalyticsMgr_send (Total hits: 0)
+================================================================================
+
+================================================================================
+PATTERN: v2_e_L (Total hits: 0)
+================================================================================
+
+================================================================================
+PATTERN: UTTracker_pageAppear (Total hits: 4)
+================================================================================
+smali_classes8/com/ut/mini/UTTracker.smali:2048: invoke-virtual {p0, p1, v0, v1}, Lcom/ut/mini/UTTracker;->pageAppear(Ljava/lang/Object;Ljava/lang/String;Z)V
+smali_classes8/com/ut/mini/UTTracker.smali:2059: invoke-virtual {p0, p1, p2, v0}, Lcom/ut/mini/UTTracker;->pageAppear(Ljava/lang/Object;Ljava/lang/String;Z)V
+smali_classes8/com/ut/mini/UTTracker.smali:2085: invoke-virtual {p0, p1, v0, v1}, Lcom/ut/mini/UTTracker;->pageAppear(Ljava/lang/Object;Ljava/lang/String;Z)V
+smali_classes8/com/ut/mini/UTTracker.smali:2096: invoke-virtual {p0, p1, p2, v0}, Lcom/ut/mini/UTTracker;->pageAppear(Ljava/lang/Object;Ljava/lang/String;Z)V
+
+================================================================================
+PATTERN: UTTracker_pageDisAppear (Total hits: 2)
+================================================================================
+smali_classes7/nq/b.smali:184: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->pageDisAppear(Ljava/lang/Object;)V
+smali_classes7/qc0/h.smali:184: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->pageDisAppear(Ljava/lang/Object;)V
+
+================================================================================
+PATTERN: UTTracker_update (Total hits: 8)
+================================================================================
+smali_classes7/aj0/b.smali:871: invoke-virtual {v3, v0, v1}, Lcom/ut/mini/UTTracker;->updatePageUtparam(Ljava/lang/Object;Ljava/lang/String;)V
+smali_classes7/aj0/b.smali:943: invoke-virtual {v3, v1}, Lcom/ut/mini/UTTracker;->updateNextPageUtparam(Ljava/lang/String;)V
+smali_classes7/nq/b.smali:212: invoke-virtual {v0, p1, p2}, Lcom/ut/mini/UTTracker;->updatePageProperties(Ljava/lang/Object;Ljava/util/Map;)V
+smali_classes7/nq/b.smali:240: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->updateNextPageProperties(Ljava/util/Map;)V
+smali_classes7/qc0/h.smali:212: invoke-virtual {v0, p1, p2}, Lcom/ut/mini/UTTracker;->updatePageProperties(Ljava/lang/Object;Ljava/util/Map;)V
+smali_classes7/qc0/h.smali:240: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->updateNextPageProperties(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/core/WVUserTrack.smali:476: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->updateNextPageUtparam(Ljava/lang/String;)V
+smali_classes8/com/ut/mini/mtop/UTMtopConfigExtend$1.smali:135: invoke-virtual {p3, p1}, Lcom/ut/mini/UTTracker;->updateNextPageUtparam(Ljava/lang/String;)V
+

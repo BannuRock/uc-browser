@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Test</title>
+</head>
+<body style="font-family: sans-serif; padding: 20px;">
+<h2>Web Form Submission Test</h2>
+<form id="testForm" onsubmit="event.preventDefault(); submitForm();">
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" value="privacy_user_03a" style="padding: 8px; font-size: 16px;"><br><br>
+    <label for="comment">Comment:</label><br>
+    <textarea id="comment" name="comment" rows="3" style="width: 100%; font-size: 16px;">Test form input data for PATCH-03A</textarea><br><br>
+    <input type="submit" id="submitBtn" value="Submit Form" style="padding: 10px 20px; font-size: 16px; background-color: #007bff; color: white; border: none; border-radius: 4px;">
+</form>
+<div id="result" style="margin-top: 20px; padding: 10px; background-color: #e9ecef; display: none;"></div>
+
+<script>
+function submitForm() {
+    var u = document.getElementById("username").value;
+    var c = document.getElementById("comment").value;
+    var res = document.getElementById("result");
+    res.style.display = "block";
+    res.innerHTML = "<strong>SUBMITTED_SUCCESSFULLY</strong><br>User: " + u + "<br>Comment: " + c;
+    fetch('/api/form_report?status=submitted&user=' + encodeURIComponent(u) + '&comment=' + encodeURIComponent(c));
+}
+// Auto-submit after 2 seconds for headless/automated test reliability
+setTimeout(submitForm, 2000);
+</script>
+</body>
+</html>

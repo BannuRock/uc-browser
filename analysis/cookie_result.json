@@ -1,0 +1,14 @@
+{
+  "query": {
+    "action": [
+      "check"
+    ],
+    "persisted": [
+      "true"
+    ],
+    "val": [
+      "uc_auth_token=tok_session_p03a_998877"
+    ]
+  },
+  "cookie_header": "uc_auth_token=tok_session_p03a_998877"
+}

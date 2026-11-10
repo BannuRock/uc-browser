@@ -1,0 +1,1025 @@
+{
+  "original_apk": {
+    "size": 251578660,
+    "categories": {
+      "root": {
+        "count": 36,
+        "file_size": 90031227,
+        "compress_size": 40031695,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "META-INF": {
+        "count": 53,
+        "file_size": 2124338,
+        "compress_size": 722996,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "assets": {
+        "count": 3066,
+        "file_size": 64424062,
+        "compress_size": 29388722,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "com": {
+        "count": 3,
+        "file_size": 41645,
+        "compress_size": 41576,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "google": {
+        "count": 10,
+        "file_size": 52375,
+        "compress_size": 21562,
+        "methods": [
+          8
+        ]
+      },
+      "junit": {
+        "count": 2,
+        "file_size": 1847,
+        "compress_size": 1847,
+        "methods": [
+          0
+        ]
+      },
+      "kotlin": {
+        "count": 8,
+        "file_size": 32063,
+        "compress_size": 11134,
+        "methods": [
+          8
+        ]
+      },
+      "lib": {
+        "count": 120,
+        "file_size": 294534774,
+        "compress_size": 171788656,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "mozilla": {
+        "count": 1,
+        "file_size": 225312,
+        "compress_size": 73896,
+        "methods": [
+          8
+        ]
+      },
+      "okhttp3": {
+        "count": 2,
+        "file_size": 41612,
+        "compress_size": 41543,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "org": {
+        "count": 130,
+        "file_size": 236883,
+        "compress_size": 100583,
+        "methods": [
+          8
+        ]
+      },
+      "res": {
+        "count": 4962,
+        "file_size": 11235805,
+        "compress_size": 7616548,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "src": {
+        "count": 10,
+        "file_size": 52375,
+        "compress_size": 21562,
+        "methods": [
+          8
+        ]
+      }
+    }
+  },
+  "canary_apk": {
+    "size": 377479663,
+    "categories": {
+      "root": {
+        "count": 36,
+        "file_size": 99605235,
+        "compress_size": 42200908,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "res": {
+        "count": 4962,
+        "file_size": 11230649,
+        "compress_size": 7622325,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "assets": {
+        "count": 3066,
+        "file_size": 64424062,
+        "compress_size": 29388722,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "lib": {
+        "count": 120,
+        "file_size": 294534774,
+        "compress_size": 294534774,
+        "methods": [
+          0
+        ]
+      },
+      "com": {
+        "count": 3,
+        "file_size": 41645,
+        "compress_size": 41576,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "google": {
+        "count": 10,
+        "file_size": 52375,
+        "compress_size": 21562,
+        "methods": [
+          8
+        ]
+      },
+      "junit": {
+        "count": 2,
+        "file_size": 1847,
+        "compress_size": 1847,
+        "methods": [
+          0
+        ]
+      },
+      "kotlin": {
+        "count": 8,
+        "file_size": 32063,
+        "compress_size": 11134,
+        "methods": [
+          8
+        ]
+      },
+      "META-INF": {
+        "count": 53,
+        "file_size": 2112571,
+        "compress_size": 722167,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "mozilla": {
+        "count": 1,
+        "file_size": 225312,
+        "compress_size": 73896,
+        "methods": [
+          8
+        ]
+      },
+      "okhttp3": {
+        "count": 2,
+        "file_size": 41612,
+        "compress_size": 41543,
+        "methods": [
+          8,
+          0
+        ]
+      },
+      "org": {
+        "count": 130,
+        "file_size": 236883,
+        "compress_size": 100583,
+        "methods": [
+          8
+        ]
+      },
+      "src": {
+        "count": 10,
+        "file_size": 52375,
+        "compress_size": 21562,
+        "methods": [
+          8
+        ]
+      }
+    }
+  },
+  "top_diffs": [
+    {
+      "path": "lib/arm64-v8a/libgojni.so",
+      "delta_compressed": 20503967,
+      "original": {
+        "file_size": 30821816,
+        "compress_size": 10317849,
+        "compress_type": 8,
+        "crc": 4235633404
+      },
+      "canary": {
+        "file_size": 30821816,
+        "compress_size": 30821816,
+        "compress_type": 0,
+        "crc": 4235633404
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libgojni.so",
+      "delta_compressed": 18441000,
+      "original": {
+        "file_size": 28972340,
+        "compress_size": 10531340,
+        "compress_type": 8,
+        "crc": 1930470936
+      },
+      "canary": {
+        "file_size": 28972340,
+        "compress_size": 28972340,
+        "compress_type": 0,
+        "crc": 1930470936
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libapp.so",
+      "delta_compressed": 14961085,
+      "original": {
+        "file_size": 25155480,
+        "compress_size": 10194395,
+        "compress_type": 8,
+        "crc": 3570550138
+      },
+      "canary": {
+        "file_size": 25155480,
+        "compress_size": 25155480,
+        "compress_type": 0,
+        "crc": 3570550138
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libapp.so",
+      "delta_compressed": 14542933,
+      "original": {
+        "file_size": 25400044,
+        "compress_size": 10857111,
+        "compress_type": 8,
+        "crc": 2100550515
+      },
+      "canary": {
+        "file_size": 25400044,
+        "compress_size": 25400044,
+        "compress_type": 0,
+        "crc": 2100550515
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libflutter.so",
+      "delta_compressed": 5831292,
+      "original": {
+        "file_size": 10366296,
+        "compress_size": 4535004,
+        "compress_type": 8,
+        "crc": 1407755819
+      },
+      "canary": {
+        "file_size": 10366296,
+        "compress_size": 10366296,
+        "compress_type": 0,
+        "crc": 1407755819
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libffmpeg.so",
+      "delta_compressed": 5566831,
+      "original": {
+        "file_size": 10633320,
+        "compress_size": 5066489,
+        "compress_type": 8,
+        "crc": 1132874511
+      },
+      "canary": {
+        "file_size": 10633320,
+        "compress_size": 10633320,
+        "compress_type": 0,
+        "crc": 1132874511
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libunet.so",
+      "delta_compressed": 4672309,
+      "original": {
+        "file_size": 8142368,
+        "compress_size": 3470059,
+        "compress_type": 8,
+        "crc": 3762656453
+      },
+      "canary": {
+        "file_size": 8142368,
+        "compress_size": 8142368,
+        "compress_type": 0,
+        "crc": 3762656453
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libffmpeg.so",
+      "delta_compressed": 4051791,
+      "original": {
+        "file_size": 9049000,
+        "compress_size": 4997209,
+        "compress_type": 8,
+        "crc": 595256890
+      },
+      "canary": {
+        "file_size": 9049000,
+        "compress_size": 9049000,
+        "compress_type": 0,
+        "crc": 595256890
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libu3player.so",
+      "delta_compressed": 3793967,
+      "original": {
+        "file_size": 6285888,
+        "compress_size": 2491921,
+        "compress_type": 8,
+        "crc": 2812283997
+      },
+      "canary": {
+        "file_size": 6285888,
+        "compress_size": 6285888,
+        "compress_type": 0,
+        "crc": 2812283997
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libflutter.so",
+      "delta_compressed": 2645909,
+      "original": {
+        "file_size": 6225044,
+        "compress_size": 3579135,
+        "compress_type": 8,
+        "crc": 651343202
+      },
+      "canary": {
+        "file_size": 6225044,
+        "compress_size": 6225044,
+        "compress_type": 0,
+        "crc": 651343202
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libclouddrive_upload.so",
+      "delta_compressed": 2400868,
+      "original": {
+        "file_size": 4097784,
+        "compress_size": 1696916,
+        "compress_type": 8,
+        "crc": 1195441510
+      },
+      "canary": {
+        "file_size": 4097784,
+        "compress_size": 4097784,
+        "compress_type": 0,
+        "crc": 1195441510
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libu3player.so",
+      "delta_compressed": 2284751,
+      "original": {
+        "file_size": 4841680,
+        "compress_size": 2556929,
+        "compress_type": 8,
+        "crc": 1892414196
+      },
+      "canary": {
+        "file_size": 4841680,
+        "compress_size": 4841680,
+        "compress_type": 0,
+        "crc": 1892414196
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libpag.so",
+      "delta_compressed": 2175757,
+      "original": {
+        "file_size": 3621688,
+        "compress_size": 1445931,
+        "compress_type": 8,
+        "crc": 1325314681
+      },
+      "canary": {
+        "file_size": 3621688,
+        "compress_size": 3621688,
+        "compress_type": 0,
+        "crc": 1325314681
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libunet.so",
+      "delta_compressed": 1849056,
+      "original": {
+        "file_size": 4750148,
+        "compress_size": 2901092,
+        "compress_type": 8,
+        "crc": 3738781045
+      },
+      "canary": {
+        "file_size": 4750148,
+        "compress_size": 4750148,
+        "compress_type": 0,
+        "crc": 3738781045
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libpag.so",
+      "delta_compressed": 1209529,
+      "original": {
+        "file_size": 2454884,
+        "compress_size": 1245355,
+        "compress_type": 8,
+        "crc": 609424723
+      },
+      "canary": {
+        "file_size": 2454884,
+        "compress_size": 2454884,
+        "compress_type": 0,
+        "crc": 609424723
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libclouddrive_upload.so",
+      "delta_compressed": 1027688,
+      "original": {
+        "file_size": 2395432,
+        "compress_size": 1367744,
+        "compress_type": 8,
+        "crc": 3941131825
+      },
+      "canary": {
+        "file_size": 2395432,
+        "compress_size": 2395432,
+        "compress_type": 0,
+        "crc": 3941131825
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libsgmainso-6.6.230703.so",
+      "delta_compressed": 929642,
+      "original": {
+        "file_size": 1823708,
+        "compress_size": 894066,
+        "compress_type": 8,
+        "crc": 302609414
+      },
+      "canary": {
+        "file_size": 1823708,
+        "compress_size": 1823708,
+        "compress_type": 0,
+        "crc": 302609414
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libmarsulog.so",
+      "delta_compressed": 820227,
+      "original": {
+        "file_size": 1206424,
+        "compress_size": 386197,
+        "compress_type": 8,
+        "crc": 3285198455
+      },
+      "canary": {
+        "file_size": 1206424,
+        "compress_size": 1206424,
+        "compress_type": 0,
+        "crc": 3285198455
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libpars.so",
+      "delta_compressed": 751902,
+      "original": {
+        "file_size": 1181968,
+        "compress_size": 430066,
+        "compress_type": 8,
+        "crc": 2532654492
+      },
+      "canary": {
+        "file_size": 1181968,
+        "compress_size": 1181968,
+        "compress_type": 0,
+        "crc": 2532654492
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libsigner.so",
+      "delta_compressed": 698371,
+      "original": {
+        "file_size": 1304840,
+        "compress_size": 606469,
+        "compress_type": 8,
+        "crc": 1505101960
+      },
+      "canary": {
+        "file_size": 1304840,
+        "compress_size": 1304840,
+        "compress_type": 0,
+        "crc": 1505101960
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libffavc.so",
+      "delta_compressed": 692971,
+      "original": {
+        "file_size": 1161456,
+        "compress_size": 468485,
+        "compress_type": 8,
+        "crc": 1581379863
+      },
+      "canary": {
+        "file_size": 1161456,
+        "compress_size": 1161456,
+        "compress_type": 0,
+        "crc": 1581379863
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libadsurgeqjs.so",
+      "delta_compressed": 671007,
+      "original": {
+        "file_size": 1133344,
+        "compress_size": 462337,
+        "compress_type": 8,
+        "crc": 1721154878
+      },
+      "canary": {
+        "file_size": 1133344,
+        "compress_size": 1133344,
+        "compress_type": 0,
+        "crc": 1721154878
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libBrowserShell_UC.so",
+      "delta_compressed": 630635,
+      "original": {
+        "file_size": 1013960,
+        "compress_size": 383325,
+        "compress_type": 8,
+        "crc": 649066141
+      },
+      "canary": {
+        "file_size": 1013960,
+        "compress_size": 1013960,
+        "compress_type": 0,
+        "crc": 649066141
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libapplovin-native-crash-reporter.so",
+      "delta_compressed": 608203,
+      "original": {
+        "file_size": 860200,
+        "compress_size": 251997,
+        "compress_type": 8,
+        "crc": 652035852
+      },
+      "canary": {
+        "file_size": 860200,
+        "compress_size": 860200,
+        "compress_type": 0,
+        "crc": 652035852
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libsgmainso-6.6.230703.so",
+      "delta_compressed": 607975,
+      "original": {
+        "file_size": 1321288,
+        "compress_size": 713313,
+        "compress_type": 8,
+        "crc": 1116207528
+      },
+      "canary": {
+        "file_size": 1321288,
+        "compress_size": 1321288,
+        "compress_type": 0,
+        "crc": 1116207528
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libsigner.so",
+      "delta_compressed": 601360,
+      "original": {
+        "file_size": 1128516,
+        "compress_size": 527156,
+        "compress_type": 8,
+        "crc": 1816833522
+      },
+      "canary": {
+        "file_size": 1128516,
+        "compress_size": 1128516,
+        "compress_type": 0,
+        "crc": 1816833522
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libffavc.so",
+      "delta_compressed": 570389,
+      "original": {
+        "file_size": 979696,
+        "compress_size": 409307,
+        "compress_type": 8,
+        "crc": 3305901371
+      },
+      "canary": {
+        "file_size": 979696,
+        "compress_size": 979696,
+        "compress_type": 0,
+        "crc": 3305901371
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libadsurgeqjs.so",
+      "delta_compressed": 554562,
+      "original": {
+        "file_size": 1019932,
+        "compress_size": 465370,
+        "compress_type": 8,
+        "crc": 1107113844
+      },
+      "canary": {
+        "file_size": 1019932,
+        "compress_size": 1019932,
+        "compress_type": 0,
+        "crc": 1107113844
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libweapon.so",
+      "delta_compressed": 428475,
+      "original": {
+        "file_size": 742032,
+        "compress_size": 313557,
+        "compress_type": 8,
+        "crc": 569236236
+      },
+      "canary": {
+        "file_size": 742032,
+        "compress_size": 742032,
+        "compress_type": 0,
+        "crc": 569236236
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libdatawings.so",
+      "delta_compressed": 427535,
+      "original": {
+        "file_size": 682136,
+        "compress_size": 254601,
+        "compress_type": 8,
+        "crc": 1974747400
+      },
+      "canary": {
+        "file_size": 682136,
+        "compress_size": 682136,
+        "compress_type": 0,
+        "crc": 1974747400
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libNoahParser.so",
+      "delta_compressed": 418732,
+      "original": {
+        "file_size": 671048,
+        "compress_size": 252316,
+        "compress_type": 8,
+        "crc": 1791804320
+      },
+      "canary": {
+        "file_size": 671048,
+        "compress_size": 671048,
+        "compress_type": 0,
+        "crc": 1791804320
+      }
+    },
+    {
+      "path": "classes7.dex",
+      "delta_compressed": 413521,
+      "original": {
+        "file_size": 11440320,
+        "compress_size": 5182606,
+        "compress_type": 8,
+        "crc": 4050995463
+      },
+      "canary": {
+        "file_size": 13749788,
+        "compress_size": 5596127,
+        "compress_type": 8,
+        "crc": 2598409617
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libpars.so",
+      "delta_compressed": 393037,
+      "original": {
+        "file_size": 710408,
+        "compress_size": 317371,
+        "compress_type": 8,
+        "crc": 225138279
+      },
+      "canary": {
+        "file_size": 710408,
+        "compress_size": 710408,
+        "compress_type": 0,
+        "crc": 225138279
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libcrashsdk.so",
+      "delta_compressed": 392399,
+      "original": {
+        "file_size": 693264,
+        "compress_size": 300865,
+        "compress_type": 8,
+        "crc": 1615514293
+      },
+      "canary": {
+        "file_size": 693264,
+        "compress_size": 693264,
+        "compress_type": 0,
+        "crc": 1615514293
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libmmkv.so",
+      "delta_compressed": 381938,
+      "original": {
+        "file_size": 597000,
+        "compress_size": 215062,
+        "compress_type": 8,
+        "crc": 756216069
+      },
+      "canary": {
+        "file_size": 597000,
+        "compress_size": 597000,
+        "compress_type": 0,
+        "crc": 756216069
+      }
+    },
+    {
+      "path": "META-INF/CERT.SF",
+      "delta_compressed": -359928,
+      "original": {
+        "file_size": 1044163,
+        "compress_size": 359928,
+        "compress_type": 8,
+        "crc": 1189993863
+      },
+      "canary": null
+    },
+    {
+      "path": "META-INF/CANARY.SF",
+      "delta_compressed": 359464,
+      "original": null,
+      "canary": {
+        "file_size": 1038095,
+        "compress_size": 359464,
+        "compress_type": 8,
+        "crc": 889457149
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libsgmiddletierso-6.6.230703.so",
+      "delta_compressed": 326159,
+      "original": {
+        "file_size": 781668,
+        "compress_size": 455509,
+        "compress_type": 8,
+        "crc": 3089201687
+      },
+      "canary": {
+        "file_size": 781668,
+        "compress_size": 781668,
+        "compress_type": 0,
+        "crc": 3089201687
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libweapon.so",
+      "delta_compressed": 321761,
+      "original": {
+        "file_size": 626168,
+        "compress_size": 304407,
+        "compress_type": 8,
+        "crc": 2814439093
+      },
+      "canary": {
+        "file_size": 626168,
+        "compress_size": 626168,
+        "compress_type": 0,
+        "crc": 2814439093
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libapplovin-native-crash-reporter.so",
+      "delta_compressed": 308912,
+      "original": {
+        "file_size": 500664,
+        "compress_size": 191752,
+        "compress_type": 8,
+        "crc": 418865611
+      },
+      "canary": {
+        "file_size": 500664,
+        "compress_size": 500664,
+        "compress_type": 0,
+        "crc": 418865611
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libNoahParser.so",
+      "delta_compressed": 306572,
+      "original": {
+        "file_size": 522288,
+        "compress_size": 215716,
+        "compress_type": 8,
+        "crc": 1730961328
+      },
+      "canary": {
+        "file_size": 522288,
+        "compress_size": 522288,
+        "compress_type": 0,
+        "crc": 1730961328
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libtt_ugen_layout.so",
+      "delta_compressed": 291175,
+      "original": {
+        "file_size": 440672,
+        "compress_size": 149497,
+        "compress_type": 8,
+        "crc": 3916507584
+      },
+      "canary": {
+        "file_size": 440672,
+        "compress_size": 440672,
+        "compress_type": 0,
+        "crc": 3916507584
+      }
+    },
+    {
+      "path": "lib/arm64-v8a/libtun2socks.so",
+      "delta_compressed": 268977,
+      "original": {
+        "file_size": 401808,
+        "compress_size": 132831,
+        "compress_type": 8,
+        "crc": 907177862
+      },
+      "canary": {
+        "file_size": 401808,
+        "compress_size": 401808,
+        "compress_type": 0,
+        "crc": 907177862
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libcrashsdk.so",
+      "delta_compressed": 264513,
+      "original": {
+        "file_size": 516472,
+        "compress_size": 251959,
+        "compress_type": 8,
+        "crc": 3013618594
+      },
+      "canary": {
+        "file_size": 516472,
+        "compress_size": 516472,
+        "compress_type": 0,
+        "crc": 3013618594
+      }
+    },
+    {
+      "path": "classes.dex",
+      "delta_compressed": 262531,
+      "original": {
+        "file_size": 9450508,
+        "compress_size": 3720676,
+        "compress_type": 8,
+        "crc": 2837383678
+      },
+      "canary": {
+        "file_size": 10462740,
+        "compress_size": 3983207,
+        "compress_type": 8,
+        "crc": 771080189
+      }
+    },
+    {
+      "path": "lib/armeabi-v7a/libBrowserShell_UC.so",
+      "delta_compressed": 259905,
+      "original": {
+        "file_size": 550448,
+        "compress_size": 290543,
+        "compress_type": 8,
+        "crc": 3967531905
+      },
+      "canary": {
+        "file_size": 550448,
+        "compress_size": 550448,
+        "compress_type": 0,
+        "crc": 3967531905
+      }
+    },
+    {
+      "path": "classes6.dex",
+      "delta_compressed": 249411,
+      "original": {
+        "file_size": 9275212,
+        "compress_size": 3886138,
+        "compress_type": 8,
+        "crc": 2023398452
+      },
+      "canary": {
+        "file_size": 10423936,
+        "compress_size": 4135549,
+        "compress_type": 8,
+        "crc": 990539417
+      }
+    },
+    {
+      "path": "classes8.dex",
+      "delta_compressed": 233791,
+      "original": {
+        "file_size": 10365360,
+        "compress_size": 3954338,
+        "compress_type": 8,
+        "crc": 1586242218
+      },
+      "canary": {
+        "file_size": 11291400,
+        "compress_size": 4188129,
+        "compress_type": 8,
+        "crc": 537289904
+      }
+    },
+    {
+      "path": "classes3.dex",
+      "delta_compressed": 220955,
+      "original": {
+        "file_size": 9406700,
+        "compress_size": 3730462,
+        "compress_type": 8,
+        "crc": 3896620813
+      },
+      "canary": {
+        "file_size": 10238520,
+        "compress_size": 3951417,
+        "compress_type": 8,
+        "crc": 1137011642
+      }
+    },
+    {
+      "path": "classes4.dex",
+      "delta_compressed": 214098,
+      "original": {
+        "file_size": 8257528,
+        "compress_size": 3222267,
+        "compress_type": 8,
+        "crc": 2801496281
+      },
+      "canary": {
+        "file_size": 9199884,
+        "compress_size": 3436365,
+        "compress_type": 8,
+        "crc": 4287083569
+      }
+    }
+  ]
+}

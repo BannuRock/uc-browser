@@ -1,0 +1,249 @@
+<USER_REQUEST>
+# UC Browser Privacy Hardening — Phase 3.0
+# PATCH-02A: DataWings Event Ingestion Neutralization Canary
+
+## 1. Authorization and Objective
+
+The PATCH-02 investigation has been reviewed.
+
+Proceed with an isolated Canary implementation to suppress DataWings event ingestion and verify that browser functionality remains intact.
+
+Accepted baseline:
+- Package: `com.UCMobile.intl`
+- Version: `15.3.2.1408`
+- Original APK SHA-256: `9d163d638b9a8dbc0d3daf5fa8b0e5e23fd2e0c91ce3e41989bc9a804fae875e`
+- Accepted PATCH-01 Canary SHA-256: `811118dca1d85d33a38b38861bc3c1847c6d70b070f2899689c9c07711d649cc`
+
+The accepted PATCH-01 Canary is the only implementation baseline.
+
+## 2. Strict Patch Scope — PATCH-02A
+
+Modify exactly one method initially:
+
+File:
+`smali_classes7/com/uc/datawings/DataWings.smali`
+
+Method:
+`c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V`
+
+Proposed change:
+Insert an immediate `return-void` at the beginning of this method.
+
+Before editing:
+1. Re-read the complete method.
+2. Verify the method descriptor and return type.
+3. Verify register and local-variable declarations.
+4. Identify all callers across all DEX directories.
+5. Confirm that no caller depends on side effects or state changes produced by this method.
+6. Confirm that the existing internal mute flag and initialization paths are understood.
+7. Save the original method body and its SHA-256 or an exact text diff for rollback.
+
+If the method structure differs from the investigation report, STOP and report the discrepancy. Do not guess.
+
+## 3. Explicitly Prohibited Changes
+
+Do NOT modify:
+
+- `DataWings.e()`
+- `DataWings.d()`
+- `lr.e` central event router
+- `libdatawings.so`
+- `UploadEntrance`
+- `UploadService`
+- Any AndroidManifest component
+- Alibaba UserTrack
+- ACCS
+- TopOn
+- Unity Ads
+- Any other analytics or advertising SDK
+
+Do not modify any unrelated Smali classes.
+
+Do not remove or clear existing telemetry database records.
+
+Do not block network endpoints or IP ranges.
+
+Do not modify the original APK or accepted PATCH-01 Canary.
+
+## 4. Isolated Workspace and Build
+
+Create:
+
+`E:\OAI\UC-Browser-Lab\canary\PATCH-02A\workspace`
+
+Use the accepted PATCH-01 Canary as the baseline.
+
+Preserve:
+- Pristine original APK.
+- PATCH-01 source workspace.
+- PATCH-01 signed APK.
+- Previous evidence and reports.
+
+Apply the one-method change.
+
+Generate:
+- Exact unified diff.
+- Modified method before/after comparison.
+- Modified file SHA-256.
+- Complete patch inventory.
+
+Rebuild, zipalign and sign using the already verified toolchain.
+
+Investigate the known Apktool native-library compression issue. Do not silently accept the approximately 120 MB storage penalty without documenting it. Do not change native library contents.
+
+Record the final APK size, hash, signer, alignment and verification results.
+
+## 5. Pre-Patch and Post-Patch Privacy Verification
+
+Use the same controlled synthetic test scenarios as the investigation baseline.
+
+Capture:
+
+1. Fresh startup.
+2. Five-minute foreground idle.
+3. Synthetic search query.
+4. Local page navigation.
+5. External page navigation.
+6. Video playback.
+7. File download.
+8. Background transition.
+9. Clean restart.
+
+For every scenario record:
+- Timestamp.
+- Application UID.
+- Process names and PIDs where available.
+- Destination hostname and IP.
+- Port and protocol.
+- Socket state.
+- Available sent/received byte counters.
+- Attribution confidence.
+- Test action.
+
+Attempt process/socket inode attribution again. If unavailable, explicitly report UID-level evidence only.
+
+Do not equate every connection under the application UID with DataWings.
+
+## 6. DataWings-Specific Verification
+
+Verify the following separately:
+
+A. New event ingestion:
+- Confirm whether new calls to `DataWings.c()` occur.
+- Confirm that the modified method returns before event processing.
+- If feasible, instrument a test-only counter or equivalent non-invasive observation to count attempted calls and completed ingestion.
+- Verify that no new DataWings event records are created during the test window.
+
+B. Existing queued events:
+- Record the initial `workdb` state before testing.
+- Do not delete existing records.
+- Distinguish pre-existing queued events from events created after the patch.
+- Determine whether old queued events can still be uploaded through existing callbacks or background triggers.
+
+C. Upload behavior:
+- Determine whether DataWings upload requests still occur.
+- Attribute connections to the best supported process/component.
+- If a `track.uc.cn` connection remains, investigate its actual caller and purpose.
+- Do not assume that a connection to the same host necessarily represents a new browsing event.
+
+D. Other telemetry:
+- Confirm that UserTrack and ACCS remain unchanged.
+- Record their observed behavior separately.
+
+Do not claim zero telemetry across the whole application. The scope of this patch is DataWings ingestion only.
+
+## 7. Functional Regression Suite
+
+Run the following tests on the modified Canary:
+
+1. Cold startup and home screen.
+2. Search query execution.
+3. External website navigation.
+4. Local website navigation.
+5. Three-tab creation, switching and closing.
+6. Bookmark creation and persistence.
+7. History creation and retrieval.
+8. HTML5 video playback, pause, resume and seeking.
+9. File download and SHA-256 integrity.
+10. Foreground/background transition.
+11. Application force-stop and clean restart.
+12. Crash and ANR monitoring.
+
+Bookmarks and history must not be marked PASS without actual persistence and retrieval evidence.
+
+Use the accepted PATCH-01 baseline results for comparison.
+
+## 8. Rollback and Build Integrity
+
+Keep a copy of the unmodified PATCH-01 baseline.
+
+If any crash, ANR, navigation failure, search failure, video failure or download failure occurs:
+- Stop the test.
+- Preserve logs.
+- Restore the accepted PATCH-01 APK.
+- Record the incident and root cause.
+
+Do not make a second modification to compensate for the first patch.
+
+## 9. Required Deliverables
+
+Create:
+
+- `PATCH_02A_CHANGE_AUDIT.md`
+- `PATCH_02A_METHOD_CALLER_AUDIT.md`
+- `PATCH_02A_BUILD_INTEGRITY.md`
+- `PATCH_02A_RUNTIME_PRIVACY_RESULTS.md`
+- `PATCH_02A_FUNCTIONAL_REGRESSION_RESULTS.md`
+- `PATCH_02A_DATABASE_QUEUE_ANALYSIS.md`
+- `PATCH_02A_FINAL_ACCEPTANCE_REPORT.md`
+
+Include:
+- Raw JSON test results.
+- Relevant logcat captures.
+- Network observation records.
+- Screenshots and UI hierarchy captures.
+- Exact unified diff.
+- APK SHA-256 and signing verification.
+- Complete evidence manifest.
+- Missing-artifact audit.
+
+Update project memory:
+- `CURRENT_STATE.md`
+- `TODO.md`
+- `DECISIONS.md`
+- `PROJECT_HISTORY.md`
+- `SESSION_SUMMARY.md`
+
+## 10. Final Decision
+
+Choose one:
+
+- `PATCH_02A_ACCEPTED`
+- `PATCH_02A_ACCEPTED_WITH_LIMITATIONS`
+- `PATCH_02A_REQUIRES_FURTHER_WORK`
+- `PATCH_02A_REJECTED`
+
+Clearly distinguish:
+- New event ingestion suppression.
+- Existing queued event behavior.
+- Actual upload behavior.
+- UID-level network observations.
+- Confirmed process-level attribution.
+- Other SDK traffic.
+- Functional regression results.
+
+## 11. Stop Boundary
+
+This phase authorizes only PATCH-02A.
+
+Do not implement `DataWings.e()` suppression or remove UploadEntrance/UploadService.
+
+Do not begin UserTrack or ACCS modifications.
+
+Do not begin PATCH-03.
+
+Stop after producing the Canary APK and complete evidence package. Await independent review before making any further changes.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-05T23:19:58+05:30.
+</ADDITIONAL_METADATA>

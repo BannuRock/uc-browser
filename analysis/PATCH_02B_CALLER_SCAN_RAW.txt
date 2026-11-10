@@ -1,0 +1,11 @@
+=== EXHAUSTIVE CALLER SCAN REPORT: DataWings;->e()V ===
+Workspace: canary/PATCH-02A/workspace
+Total smali files scanned: 95629
+DEX directories scanned: smali, smali_classes2, smali_classes3, smali_classes4, smali_classes5, smali_classes6, smali_classes7, smali_classes8, smali_classes9
+Scan duration: 202.34s
+Total matches found: 1
+=====================================================
+
+Match #1:
+  File: smali_classes7/com/uc/datawings/UploadEntrance.smali:165
+  Line: invoke-virtual {v2}, Lcom/uc/datawings/DataWings;->e()V

@@ -1,0 +1,2078 @@
+{
+  "audit_metadata": {
+    "report_title": "PATCH-02A Endpoint Classification & Runtime Reconciliation Audit",
+    "generated_timestamp": "2026-11-09 12:35:21",
+    "target_package": "com.UCMobile.intl",
+    "target_uid": "10234",
+    "canary_apk_sha256": "291fc5f6d7b8bba685840cf7c9b62dc2f5f4b85a2c5f9d66a3ff2e7015a1289a",
+    "analyzed_raw_dataset": "analysis/runtime/PATCH_02A_PRIVACY_VERIFICATION_RESULTS.json",
+    "analyzed_raw_dataset_sha256": "d1785988c50ae8d2cc9526050e724073a864f3091701940b3b040c0597e16b23",
+    "evidentiary_disciplines": {
+      "transport_layer": "Sockets captured directly from /proc/net/tcp and /proc/net/tcp6 for UID 10234.",
+      "process_attribution_limit": "SELinux non-root restriction prevents reading /proc/<pid>/fd; PID attribution is inferred from AndroidManifest.xml and thread names.",
+      "zero_mitm_enforcement": "Zero TLS decryption performed. Payload contents are strictly classified as UNVERIFIED."
+    }
+  },
+  "reconciliation_summary": {
+    "total_unique_endpoints": 22,
+    "idle_scenario_contradiction_resolution": {
+      "root_cause_analysis": "The previous markdown report claimed zero telemetry connections during the 5-minute idle. This was false. The script's classifier failed on IPv4-mapped IPv6 string '::ffff:157.185.189.158', causing is_datawings_track to evaluate to False.",
+      "actual_idle_findings": "Connections to 157.185.189.158:443 (track.uc.cn), 157.185.188.1:80 (UC CDN), and 163.181.87.50:80 (UC backend) were OPEN in ESTABLISHED and CLOSE_WAIT states at all 5 checkpoints (60s, 120s, 180s, 240s, 300s).",
+      "attribution_implication": "These persistent sockets originate from unpatched background services (UploadService and ChannelService in com.UCMobile.intl:resident) running periodic flush/heartbeat loops, NOT from new user browsing events."
+    },
+    "video_test_telemetry_resolution": {
+      "source": "Local Python HTTP listener on 10.0.2.2:8895",
+      "emitter": "JavaScript heartbeat code in analysis/video_test.html",
+      "meaning": "Test harness playback progression verification (reporting current playback time, loop count, and pause state).",
+      "distinction": "100% test-harness instrumentation. ZERO relation to UC DataWings, UserTrack, or third-party telemetry."
+    }
+  },
+  "endpoint_inventory": {
+    "157.185.189.158:443": {
+      "owner": "UC Mobile / Alibaba Group (track.uc.cn)",
+      "purpose": "DataWings / Analytics TLS Endpoint",
+      "category": "TELEMETRY_UPLOAD_PIPELINE",
+      "process_attribution": "com.UCMobile.intl / UploadService (Inferred from Smali & static references)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED (Payload content unverified)",
+      "notes": "Maintained in ESTABLISHED/CLOSE_WAIT across idle and active scenarios due to unpatched background upload timers in UploadService."
+    },
+    "157.185.189.158:80": {
+      "owner": "UC Mobile / Alibaba Group (track.uc.cn)",
+      "purpose": "HTTP Handshake / Heartbeat Beacon",
+      "category": "TELEMETRY_UPLOAD_PIPELINE",
+      "process_attribution": "com.UCMobile.intl:resident (Inferred)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Plaintext HTTP connection to track.uc.cn."
+    },
+    "157.185.188.1:80": {
+      "owner": "UC Mobile / Alibaba CDN (image/asset/config servers)",
+      "purpose": "Web Portal Asset / Config Synchronization",
+      "category": "CONTENT_CDN_AND_CONFIG",
+      "process_attribution": "com.UCMobile.intl (Main process)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Persistent HTTP connection for home screen web portal widgets and newsfeed assets."
+    },
+    "157.185.188.1:443": {
+      "owner": "UC Mobile / Alibaba CDN",
+      "purpose": "Secure Web Portal Content / Cloud Config",
+      "category": "CONTENT_CDN_AND_CONFIG",
+      "process_attribution": "com.UCMobile.intl (Main process)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Active during navigation scenarios."
+    },
+    "163.181.87.50:80": {
+      "owner": "UC Mobile / Alibaba Infrastructure",
+      "purpose": "Portal Navigation / Newsfeed / Ad Assets",
+      "category": "CONTENT_CDN_AND_CONFIG",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Observed during idle and search scenarios."
+    },
+    "47.246.167.163:443": {
+      "owner": "Alibaba Group (ACCS - Aliyun Push Infrastructure)",
+      "purpose": "Persistent Push / Channel Service",
+      "category": "ACCS_PUSH_INFRASTRUCTURE",
+      "process_attribution": "com.UCMobile.intl:resident (ChannelService / AgooService)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Permanent keep-alive channel for push notifications, decoupled from DataWings."
+    },
+    "47.246.167.231:443": {
+      "owner": "Alibaba Group (ACCS - Aliyun Push Infrastructure)",
+      "purpose": "Persistent Push / Channel Service",
+      "category": "ACCS_PUSH_INFRASTRUCTURE",
+      "process_attribution": "com.UCMobile.intl:resident (ChannelService / AgooService)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Secondary ACCS socket."
+    },
+    "47.113.64.200:443": {
+      "owner": "Alibaba Cloud Computing (Aliyun Shenzhen)",
+      "purpose": "Cloud Acceleration / Gateway Services",
+      "category": "CLOUD_INFRASTRUCTURE",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Observed across all active scenarios."
+    },
+    "168.235.206.1:443": {
+      "owner": "Limelight / EdgeCast / Partner CDN",
+      "purpose": "Ad Network SDK Content / Partner Telemetry",
+      "category": "THIRD_PARTY_PARTNER_CDN",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Persistent socket maintained by advertising mediation SDKs (e.g. TopOn / AdMob / Pangle)."
+    },
+    "168.235.206.6:80": {
+      "owner": "Partner CDN",
+      "purpose": "Ad Creative Delivery / Tracking Beacon",
+      "category": "THIRD_PARTY_PARTNER_CDN",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Active across idle and active browsing."
+    },
+    "168.235.206.10:443": {
+      "owner": "Partner CDN",
+      "purpose": "Ad Creative Delivery",
+      "category": "THIRD_PARTY_PARTNER_CDN",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Transient CLOSE_WAIT state during idle."
+    },
+    "168.235.206.11:443": {
+      "owner": "Partner CDN",
+      "purpose": "Ad Creative Delivery",
+      "category": "THIRD_PARTY_PARTNER_CDN",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Transient CLOSE_WAIT state during idle."
+    },
+    "142.251.106.94:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Search / GMS Connectivity",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Legitimate web browsing traffic."
+    },
+    "142.251.126.97:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Search / GMS Connectivity",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Legitimate search query execution."
+    },
+    "142.251.152.7:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Web Search & Play Services",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Primary Google destination during search test."
+    },
+    "142.251.156.119:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Search / Fonts / Safe Browsing",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Search results rendering."
+    },
+    "192.178.193.95:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Web Traffic",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Search scenario."
+    },
+    "192.178.211.155:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Web Traffic",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Search scenario."
+    },
+    "192.179.20.94:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Web Traffic",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Search scenario."
+    },
+    "216.239.38.181:443": {
+      "owner": "Google LLC",
+      "purpose": "Google Infrastructure / 1e100.net",
+      "category": "SEARCH_AND_BROWSER_TRAFFIC",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "External navigation scenario."
+    },
+    "172.66.147.243:80": {
+      "owner": "Cloudflare Inc. (example.com)",
+      "purpose": "External Navigation Test Target",
+      "category": "USER_REQUESTED_NAVIGATION",
+      "process_attribution": "com.UCMobile.intl",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "ZERO_MITM_UNINSPECTED",
+      "notes": "Synthetic external navigation scenario (http://example.com)."
+    },
+    "10.0.2.2:8895": {
+      "owner": "Local Test Harness (Host Machine loopback via Android Emulator)",
+      "purpose": "Video Test Harness Telemetry Receiver",
+      "category": "TEST_HARNESS_INSTRUMENTATION",
+      "process_attribution": "com.UCMobile.intl (WebView JavaScript XHR)",
+      "evidentiary_basis": "DIRECT_OBSERVATION_TRANSPORT_LEVEL",
+      "payload_inspection_status": "INSPECTED_LOCAL_TEST_HARNESS",
+      "notes": "Generated by JavaScript inside video_test.html reporting playback timestamps to the local Python telemetry listener on port 8895. NOT a DataWings or UC telemetry endpoint."
+    }
+  },
+  "scenario_breakdown": {
+    "1_fresh_launch": {
+      "scenario_name": "Fresh Launch",
+      "duration_s": 15.45,
+      "traffic_bytes_delta": {
+        "rx_delta": 5498,
+        "tx_delta": 6579
+      },
+      "multi_snapshot": false,
+      "sockets_count": 0,
+      "sockets": []
+    },
+    "2_five_minute_idle": {
+      "scenario_name": "5-Minute Foreground Idle",
+      "duration_s": 301.42,
+      "traffic_bytes_delta": {
+        "rx_delta": 150014,
+        "tx_delta": 122466
+      },
+      "multi_snapshot": true,
+      "snapshots": [
+        {
+          "elapsed_s": 60,
+          "sockets_count": 20,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.231:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.163:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.11:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.163:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.189.158:443",
+              "state": "ESTABLISHED",
+              "category": "TELEMETRY_UPLOAD_PIPELINE"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "163.181.87.50:80",
+              "state": "ESTABLISHED",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "ESTABLISHED",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 120,
+          "sockets_count": 20,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.231:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.163:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.11:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.163:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.189.158:443",
+              "state": "CLOSE_WAIT",
+              "category": "TELEMETRY_UPLOAD_PIPELINE"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "163.181.87.50:80",
+              "state": "ESTABLISHED",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 180,
+          "sockets_count": 15,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.231:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.10:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.163:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.189.158:443",
+              "state": "CLOSE_WAIT",
+              "category": "TELEMETRY_UPLOAD_PIPELINE"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 240,
+          "sockets_count": 14,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.231:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.10:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.189.158:443",
+              "state": "CLOSE_WAIT",
+              "category": "TELEMETRY_UPLOAD_PIPELINE"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 300,
+          "sockets_count": 14,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "remote": "47.246.167.231:443",
+              "state": "ESTABLISHED",
+              "category": "ACCS_PUSH_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "47.113.64.200:443",
+              "state": "ESTABLISHED",
+              "category": "CLOUD_INFRASTRUCTURE"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.10:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP",
+              "remote": "168.235.206.1:443",
+              "state": "CLOSE_WAIT",
+              "category": "THIRD_PARTY_PARTNER_CDN"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.189.158:443",
+              "state": "CLOSE_WAIT",
+              "category": "TELEMETRY_UPLOAD_PIPELINE"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            },
+            {
+              "proto": "TCP6",
+              "remote": "157.185.188.1:80",
+              "state": "CLOSE_WAIT",
+              "category": "CONTENT_CDN_AND_CONFIG"
+            }
+          ]
+        }
+      ]
+    },
+    "3_synthetic_search": {
+      "scenario_name": "Synthetic Search Query",
+      "duration_s": 16.33,
+      "traffic_bytes_delta": {
+        "rx_delta": 1409042,
+        "tx_delta": 135586
+      },
+      "multi_snapshot": false,
+      "sockets_count": 23,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "4_local_navigation": {
+      "scenario_name": "Local Page Navigation",
+      "duration_s": 7.66,
+      "traffic_bytes_delta": {
+        "rx_delta": 62423,
+        "tx_delta": 33726
+      },
+      "multi_snapshot": false,
+      "sockets_count": 32,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "SYN_SENT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.106.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "5_external_navigation": {
+      "scenario_name": "External Page Navigation",
+      "duration_s": 9.37,
+      "traffic_bytes_delta": {
+        "rx_delta": 76712,
+        "tx_delta": 95288
+      },
+      "multi_snapshot": false,
+      "sockets_count": 34,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "216.239.38.181:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "category": "USER_REQUESTED_NAVIGATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.106.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "6_video_playback": {
+      "scenario_name": "Video Playback",
+      "duration_s": 12.92,
+      "traffic_bytes_delta": {
+        "rx_delta": 3770,
+        "tx_delta": 6890
+      },
+      "multi_snapshot": false,
+      "sockets_count": 40,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "216.239.38.181:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "category": "USER_REQUESTED_NAVIGATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "7_file_download": {
+      "scenario_name": "File Download",
+      "duration_s": 9.3,
+      "traffic_bytes_delta": {
+        "rx_delta": 1553,
+        "tx_delta": 2639
+      },
+      "multi_snapshot": false,
+      "sockets_count": 36,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "216.239.38.181:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "category": "USER_REQUESTED_NAVIGATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "category": "TEST_HARNESS_INSTRUMENTATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "8_background_transition": {
+      "scenario_name": "Background Transition",
+      "duration_s": 30.72,
+      "traffic_bytes_delta": {
+        "rx_delta": 1809,
+        "tx_delta": 3367
+      },
+      "multi_snapshot": false,
+      "sockets_count": 33,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.193.95:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "216.239.38.181:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "category": "USER_REQUESTED_NAVIGATION"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.163:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "category": "CLOUD_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.1:443",
+          "state": "CLOSE_WAIT",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "142.251.152.7:443",
+          "state": "ESTABLISHED",
+          "category": "SEARCH_AND_BROWSER_TRAFFIC"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "CLOSE_WAIT",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "category": "CONTENT_CDN_AND_CONFIG"
+        }
+      ]
+    },
+    "9_restart": {
+      "scenario_name": "Clean Restart",
+      "duration_s": 20.31,
+      "traffic_bytes_delta": {
+        "rx_delta": 15675,
+        "tx_delta": 13204
+      },
+      "multi_snapshot": false,
+      "sockets_count": 4,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "category": "THIRD_PARTY_PARTNER_CDN"
+        },
+        {
+          "proto": "TCP",
+          "remote": "47.246.167.231:443",
+          "state": "ESTABLISHED",
+          "category": "ACCS_PUSH_INFRASTRUCTURE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        },
+        {
+          "proto": "TCP6",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "category": "TELEMETRY_UPLOAD_PIPELINE"
+        }
+      ]
+    }
+  }
+}

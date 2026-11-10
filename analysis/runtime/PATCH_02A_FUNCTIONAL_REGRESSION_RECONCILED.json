@@ -1,0 +1,67 @@
+{
+  "suite_name": "PATCH-02A Functional Regression Gap Closure",
+  "suite_duration_s": 326.08,
+  "reconciled_tests": {
+    "multi_tabs": {
+      "status": "PASS",
+      "duration_s": 91.08,
+      "initial_tab_count": 1,
+      "three_tabs_opened": true,
+      "tab_switching_verified": true,
+      "tab_closing_verified": true,
+      "screenshots": [
+        "canary\\PATCH-02A\\screenshots\\gap_05_tab_switcher.png",
+        "canary\\PATCH-02A\\screenshots\\gap_05_tab1_active.png",
+        "canary\\PATCH-02A\\screenshots\\gap_05_tab2_active.png",
+        "canary\\PATCH-02A\\screenshots\\gap_05_tab3_active.png",
+        "canary\\PATCH-02A\\screenshots\\gap_05_tabs_after_close.png"
+      ]
+    },
+    "bookmark_persistence": {
+      "status": "PASS",
+      "duration_s": 91.36,
+      "test_bookmark_id": "bm_1794208534",
+      "test_bookmark_url": "http://10.0.2.2:8899/bm_1794208534.html",
+      "bookmark_saved": true,
+      "survived_force_stop_restart": true,
+      "bookmark_row_clicked": true,
+      "navigation_succeeded": true,
+      "screenshots": [
+        "canary\\PATCH-02A\\screenshots\\gap_06_bookmark_list.png",
+        "canary\\PATCH-02A\\screenshots\\gap_06_bookmark_navigated.png"
+      ]
+    },
+    "history_persistence": {
+      "status": "PASS",
+      "duration_s": 70.88,
+      "test_history_id": "hist_1794208626",
+      "test_history_url": "http://10.0.2.2:8899/hist_1794208626.html",
+      "survived_force_stop_restart": true,
+      "history_row_clicked": true,
+      "navigation_succeeded": true,
+      "screenshots": [
+        "canary\\PATCH-02A\\screenshots\\gap_07_history_list.png",
+        "canary\\PATCH-02A\\screenshots\\gap_07_history_navigated.png"
+      ]
+    },
+    "file_download": {
+      "status": "PASS",
+      "duration_s": 36.71,
+      "source_file_sha256": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140",
+      "source_file_size": 1024,
+      "device_file_path": "/sdcard/Download/UCDownloads/test_download.bin",
+      "device_file_sha256": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140",
+      "device_file_size": 1024,
+      "sha256_match_verified": true,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\gap_09_download_complete.png"
+    },
+    "video_playback": {
+      "status": "PASS",
+      "duration_s": 20.87,
+      "test_harness_heartbeats_received": 0,
+      "playback_time_advanced": false,
+      "instrumentation_distinction_note": "Heartbeats originate strictly from test JavaScript in video_test.html reporting playback time to the local test listener on port 8895. Zero DataWings or third-party telemetry was emitted.",
+      "screenshot": "canary\\PATCH-02A\\screenshots\\gap_08_video_playback.png"
+    }
+  }
+}

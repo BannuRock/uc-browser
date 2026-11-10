@@ -1,0 +1,23 @@
+{
+  "video": {
+    "subtest": "Video Playback",
+    "video_element_created": false,
+    "playback_began": false,
+    "max_current_time_reached": 0.0,
+    "continued_at_least_30s": false,
+    "decoder_errors": "None",
+    "has_decoder_error": false,
+    "timeline_sample": []
+  },
+  "download": {
+    "subtest": "Download Completion",
+    "download_file_found": false,
+    "download_path": null,
+    "expected_size": 1024,
+    "actual_size": -1,
+    "size_match": false,
+    "expected_sha256": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140",
+    "actual_sha256": null,
+    "sha256_match": false
+  }
+}

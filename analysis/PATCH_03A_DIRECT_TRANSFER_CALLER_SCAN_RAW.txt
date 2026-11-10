@@ -1,0 +1,153 @@
+# RAW SCAN RESULTS FOR DIRECT TRANSFER & BYPASS PATHS (PATCH-03A)
+# Total smali files scanned: 95612
+# Scan duration: 234.60s
+
+================================================================================
+PATTERN: w2_d_h (Total hits: 3)
+================================================================================
+smali_classes2/v2/a.smali:597: invoke-virtual {v2, v3}, Lw2/d;->h(Landroid/app/Application;)V
+smali_classes2/v2/a.smali:3031: invoke-virtual {v0, v2}, Lw2/d;->h(Landroid/app/Application;)V
+smali_classes5/r8/j.smali:1093: invoke-virtual {v3, v0}, Lw2/d;->h(Landroid/app/Application;)V
+
+================================================================================
+PATTERN: transferLog (Total hits: 5)
+================================================================================
+smali_classes2/v2/a.smali:629: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes7/vg0/u.smali:427: invoke-virtual {v0, v2}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:883: invoke-virtual {v3, v1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:352: invoke-virtual {v0, p1}, Lcom/ut/mini/core/UTLogTransferMain;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker.smali:1567: invoke-virtual {p2, p1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: L_Map (Total hits: 2)
+================================================================================
+smali_classes2/v2/f.smali:1848: invoke-virtual {v1, v0}, Lv2/a;->L(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics$5.smali:62: invoke-interface {v0, v1}, Lv2/g;->L(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: UTAnalyticsDelegate (Total hits: 33)
+================================================================================
+smali_classes2/v2/a.smali:108: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:116: invoke-virtual {v0}, Lcom/ut/mini/UTAnalyticsDelegate;->turnOnDebug()V
+smali_classes2/v2/a.smali:621: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:629: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes2/v2/a.smali:724: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:732: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->setChannel(Ljava/lang/String;)V
+smali_classes2/v2/a.smali:905: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:913: invoke-virtual {v0}, Lcom/ut/mini/UTAnalyticsDelegate;->saveCacheDataToLocal()V
+smali_classes2/v2/a.smali:1005: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:1013: invoke-virtual {v2}, Lcom/ut/mini/UTAnalyticsDelegate;->sessionTimeout()V
+smali_classes2/v2/a.smali:1597: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:1605: invoke-virtual {v2, p1, p2, p3, p4}, Lcom/ut/mini/UTAnalyticsDelegate;->updateUserAccount(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+smali_classes2/v2/a.smali:2401: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:2409: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->setAppVersion(Ljava/lang/String;)V
+smali_classes2/v2/a.smali:2938: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:2946: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->updateSessionProperties(Ljava/util/Map;)V
+smali_classes2/v2/a.smali:3097: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/v2/a.smali:3105: invoke-virtual {v2, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->setSessionProperties(Ljava/util/Map;)V
+smali_classes2/w2/d.smali:1843: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes2/w2/d.smali:1851: invoke-virtual {v0, p1}, Lcom/ut/mini/UTAnalyticsDelegate;->initUT(Landroid/app/Application;)V
+smali_classes7/vg0/u.smali:419: invoke-static {}, Lcom/ut/mini/UTAnalyticsDelegate;->getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes7/vg0/u.smali:427: invoke-virtual {v0, v2}, Lcom/ut/mini/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:1: .class public final Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:7: .field private static s_instance:Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:46: iput-object v0, p0, Lcom/ut/mini/UTAnalyticsDelegate;->mTrackerMap:Ljava/util/Map;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:53: .method public static declared-synchronized getInstance()Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:57: const-class v0, Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:65: sget-object v1, Lcom/ut/mini/UTAnalyticsDelegate;->s_instance:Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:73: new-instance v1, Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:77: invoke-direct {v1}, Lcom/ut/mini/UTAnalyticsDelegate;-><init>()V
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:82: sput-object v1, Lcom/ut/mini/UTAnalyticsDelegate;->s_instance:Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:98: sget-object v1, Lcom/ut/mini/UTAnalyticsDelegate;->s_instance:Lcom/ut/mini/UTAnalyticsDelegate;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:126: iput-object p1, p0, Lcom/ut/mini/UTAnalyticsDelegate;->mApplication:Landroid/app/Application;
+
+================================================================================
+PATTERN: UTLogTransferMain (Total hits: 12)
+================================================================================
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:344: invoke-static {}, Lcom/ut/mini/core/UTLogTransferMain;->getInstance()Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/UTAnalyticsDelegate.smali:352: invoke-virtual {v0, p1}, Lcom/ut/mini/core/UTLogTransferMain;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:1: .class public Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:7: .field private static mInstance:Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:23: .method public static getInstance()Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:27: sget-object v0, Lcom/ut/mini/core/UTLogTransferMain;->mInstance:Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:35: const-class v0, Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:43: sget-object v1, Lcom/ut/mini/core/UTLogTransferMain;->mInstance:Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:51: new-instance v1, Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:55: invoke-direct {v1}, Lcom/ut/mini/core/UTLogTransferMain;-><init>()V
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:60: sput-object v1, Lcom/ut/mini/core/UTLogTransferMain;->mInstance:Lcom/ut/mini/core/UTLogTransferMain;
+smali_classes8/com/ut/mini/core/UTLogTransferMain.smali:93: sget-object v0, Lcom/ut/mini/core/UTLogTransferMain;->mInstance:Lcom/ut/mini/core/UTLogTransferMain;
+
+================================================================================
+PATTERN: RepeatExposureQueueMgr (Total hits: 60)
+================================================================================
+smali_classes8/com/ut/mini/RepeatExposurePageMgr.smali:341: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposurePageMgr.smali:349: invoke-virtual {p1}, Lcom/ut/mini/RepeatExposureQueueMgr;->stop()V
+smali_classes8/com/ut/mini/RepeatExposurePageMgr.smali:358: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposurePageMgr.smali:366: invoke-virtual {p1}, Lcom/ut/mini/RepeatExposureQueueMgr;->start()V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$1.smali:11: value = Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$1.smali:30: .field final synthetic this$0:Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$1.smali:34: .method public constructor <init>(Lcom/ut/mini/RepeatExposureQueueMgr;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$1.smali:38: iput-object p1, p0, Lcom/ut/mini/RepeatExposureQueueMgr$1;->this$0:Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$RepeatExposurePageChangerMonitor.smali:11: value = Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$RepeatExposurePageChangerMonitor.smali:39: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$RepeatExposurePageChangerMonitor.smali:47: invoke-static {p1}, Lcom/ut/mini/RepeatExposureQueueMgr;->access$000(Lcom/ut/mini/RepeatExposureQueueMgr;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$RepeatExposurePageChangerMonitor.smali:59: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr$RepeatExposurePageChangerMonitor.smali:67: invoke-static {p1}, Lcom/ut/mini/RepeatExposureQueueMgr;->access$000(Lcom/ut/mini/RepeatExposureQueueMgr;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1: .class Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:31: .field private static mRepeatExposureQueueMgr:Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:87: sput-object v0, Lcom/ut/mini/RepeatExposureQueueMgr;->EMPTY_MAP:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:91: new-instance v0, Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:95: invoke-direct {v0}, Lcom/ut/mini/RepeatExposureQueueMgr;-><init>()V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:100: sput-object v0, Lcom/ut/mini/RepeatExposureQueueMgr;->mRepeatExposureQueueMgr:Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:119: iput-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:132: iput-object v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:145: iput-object v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:149: iput-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isOpenLog:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:161: invoke-direct {v1, p0}, Lcom/ut/mini/RepeatExposureQueueMgr$1;-><init>(Lcom/ut/mini/RepeatExposureQueueMgr;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:171: iput-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mSortMap:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:178: .method public static synthetic access$000(Lcom/ut/mini/RepeatExposureQueueMgr;)V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:182: invoke-direct {p0}, Lcom/ut/mini/RepeatExposureQueueMgr;->putClearEvent()V
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:190: .method public static getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:194: sget-object v0, Lcom/ut/mini/RepeatExposureQueueMgr;->mRepeatExposureQueueMgr:Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:238: iget-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mSortMap:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:247: iget-object p1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mSortMap:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:376: iget-object p1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mSortMap:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:434: iget-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:446: iget-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:450: sget-object v1, Lcom/ut/mini/RepeatExposureQueueMgr;->EMPTY_MAP:Ljava/util/Map;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:477: iget-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:509: iget-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:532: iget-boolean v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:554: iget-boolean v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isOpenLog:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:590: iget-object v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:627: iget-object v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:673: iget-object v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:689: iget-boolean v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isOpenLog:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:705: invoke-direct {p0, v1}, Lcom/ut/mini/RepeatExposureQueueMgr;->getMapHashCode(Ljava/util/Map;)I
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:753: invoke-direct {p0, v1}, Lcom/ut/mini/RepeatExposureQueueMgr;->getMapHashCode(Ljava/util/Map;)I
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:783: iget-object v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:796: iget-object v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:841: iget-object v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:889: iget-object v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:901: iget-boolean v1, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isOpenLog:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:913: iget-boolean v3, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:985: iget-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:996: iput-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1008: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1078: iget-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1089: iput-boolean v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->isRunning:Z
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1096: iget-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mQueueCache:Ljava/util/concurrent/BlockingQueue;
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:1105: iget-object v0, p0, Lcom/ut/mini/RepeatExposureQueueMgr;->mExposureSet:Ljava/util/HashSet;
+smali_classes8/com/ut/mini/UTTracker.smali:1528: invoke-static {}, Lcom/ut/mini/RepeatExposureQueueMgr;->getInstance()Lcom/ut/mini/RepeatExposureQueueMgr;
+smali_classes8/com/ut/mini/UTTracker.smali:1536: invoke-virtual {p2, p1}, Lcom/ut/mini/RepeatExposureQueueMgr;->putExposureEvent(Ljava/util/Map;)V
+
+================================================================================
+PATTERN: UploadMgr (Total hits: 0)
+================================================================================
+
+================================================================================
+PATTERN: UTAnalytics_transferLog (Total hits: 2)
+================================================================================
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:883: invoke-virtual {v3, v1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker.smali:1567: invoke-virtual {p2, p1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+

@@ -1,0 +1,340 @@
+{
+  "subtest": "Video Playback Revalidation Phase 3.3",
+  "timestamp_iso": "2026-11-05T21:39:37.613638",
+  "status": "PASS",
+  "metrics": {
+    "total_monitoring_duration_s": 54.71,
+    "actual_playback_duration_s": 38.13,
+    "clip_duration_s": 10.03,
+    "loops_observed": 3,
+    "continuous_progression_verified": true,
+    "loop_boundary_transition_verified": true,
+    "pause_verified": true,
+    "pause_stability_variance_s": 0.0,
+    "resume_verified": true,
+    "has_decoder_error": false,
+    "has_browser_crash": false
+  },
+  "pause_observations": [
+    {
+      "currentTime": 2.39,
+      "paused": true
+    },
+    {
+      "currentTime": 2.39,
+      "paused": true
+    },
+    {
+      "currentTime": 2.39,
+      "paused": true
+    },
+    {
+      "currentTime": 2.39,
+      "paused": true
+    },
+    {
+      "currentTime": 2.39,
+      "paused": true
+    }
+  ],
+  "resume_observations": [
+    {
+      "currentTime": 5.05,
+      "paused": false
+    },
+    {
+      "currentTime": 7.1,
+      "paused": false
+    },
+    {
+      "currentTime": 9.23,
+      "paused": false
+    },
+    {
+      "currentTime": 1.18,
+      "paused": false
+    }
+  ],
+  "loop_boundary_events": [
+    {
+      "server_timestamp": 1793894937.9335423,
+      "time_iso": "2026-11-05T21:38:57.933544",
+      "run_id": "1793894920",
+      "event": "loop_boundary",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 1,
+      "totalPlayed": 10.91,
+      "monitorSec": 11.33,
+      "extra": "loop_1_transition_from_9.95_to_0.00"
+    },
+    {
+      "server_timestamp": 1793894949.0131938,
+      "time_iso": "2026-11-05T21:39:09.013196",
+      "run_id": "1793894920",
+      "event": "loop_boundary",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 2,
+      "totalPlayed": 21.7,
+      "monitorSec": 22.31,
+      "extra": "loop_2_transition_from_10.03_to_0.00"
+    },
+    {
+      "server_timestamp": 1793894971.6798835,
+      "time_iso": "2026-11-05T21:39:31.679886",
+      "run_id": "1793894920",
+      "event": "loop_boundary",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 32.48,
+      "monitorSec": 45.39,
+      "extra": "loop_3_transition_from_10.02_to_0.00"
+    }
+  ],
+  "telemetry_timeline_sample": [
+    {
+      "server_timestamp": 1793894925.9181893,
+      "time_iso": "2026-11-05T21:38:45.918192",
+      "run_id": "1793894920",
+      "event": "play",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.0,
+      "monitorSec": 0.01,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894926.116004,
+      "time_iso": "2026-11-05T21:38:46.116008",
+      "run_id": "1793894920",
+      "event": "loadstart",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.0,
+      "monitorSec": 0.01,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894926.1438098,
+      "time_iso": "2026-11-05T21:38:46.143812",
+      "run_id": "1793894920",
+      "event": "loadedmetadata",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.0,
+      "monitorSec": 0.14,
+      "extra": "duration=10.026667"
+    },
+    {
+      "server_timestamp": 1793894926.5202088,
+      "time_iso": "2026-11-05T21:38:46.520211",
+      "run_id": "1793894920",
+      "event": "playing",
+      "currentTime": 0.07,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.0,
+      "monitorSec": 0.53,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894926.5243003,
+      "time_iso": "2026-11-05T21:38:46.524302",
+      "run_id": "1793894920",
+      "event": "canplay",
+      "currentTime": 0.05,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.0,
+      "monitorSec": 0.51,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894926.5788727,
+      "time_iso": "2026-11-05T21:38:46.578876",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 0.07,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 0.65,
+      "monitorSec": 0.65,
+      "extra": "sec_0"
+    },
+    {
+      "server_timestamp": 1793894927.6858938,
+      "time_iso": "2026-11-05T21:38:47.685896",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 1.09,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 1.73,
+      "monitorSec": 1.73,
+      "extra": "sec_1"
+    },
+    {
+      "server_timestamp": 1793894928.75095,
+      "time_iso": "2026-11-05T21:38:48.750952",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 2.13,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 2.78,
+      "monitorSec": 2.78,
+      "extra": "sec_2"
+    },
+    {
+      "server_timestamp": 1793894929.8812728,
+      "time_iso": "2026-11-05T21:38:49.881275",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 3.21,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 3.84,
+      "monitorSec": 3.84,
+      "extra": "sec_3"
+    },
+    {
+      "server_timestamp": 1793894930.6302166,
+      "time_iso": "2026-11-05T21:38:50.630219",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 4.01,
+      "paused": false,
+      "loopCount": 0,
+      "totalPlayed": 4.65,
+      "monitorSec": 4.64,
+      "extra": "sec_4"
+    },
+    {
+      "server_timestamp": 1793894971.1039462,
+      "time_iso": "2026-11-05T21:39:31.103948",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 10.02,
+      "paused": false,
+      "loopCount": 2,
+      "totalPlayed": 32.48,
+      "monitorSec": 45.1,
+      "extra": "sec_10"
+    },
+    {
+      "server_timestamp": 1793894971.6798835,
+      "time_iso": "2026-11-05T21:39:31.679886",
+      "run_id": "1793894920",
+      "event": "loop_boundary",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 32.48,
+      "monitorSec": 45.39,
+      "extra": "loop_3_transition_from_10.02_to_0.00"
+    },
+    {
+      "server_timestamp": 1793894971.7026272,
+      "time_iso": "2026-11-05T21:39:31.702629",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 0.0,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 32.77,
+      "monitorSec": 45.39,
+      "extra": "sec_0"
+    },
+    {
+      "server_timestamp": 1793894971.741557,
+      "time_iso": "2026-11-05T21:39:31.741559",
+      "run_id": "1793894920",
+      "event": "canplay",
+      "currentTime": 0.01,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 32.77,
+      "monitorSec": 45.39,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894971.7420268,
+      "time_iso": "2026-11-05T21:39:31.742028",
+      "run_id": "1793894920",
+      "event": "playing",
+      "currentTime": 0.01,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 32.77,
+      "monitorSec": 45.39,
+      "extra": ""
+    },
+    {
+      "server_timestamp": 1793894972.752675,
+      "time_iso": "2026-11-05T21:39:32.752677",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 1.18,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 34.13,
+      "monitorSec": 46.75,
+      "extra": "sec_1"
+    },
+    {
+      "server_timestamp": 1793894973.7853432,
+      "time_iso": "2026-11-05T21:39:33.785345",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 2.22,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 35.2,
+      "monitorSec": 47.81,
+      "extra": "sec_2"
+    },
+    {
+      "server_timestamp": 1793894974.8223605,
+      "time_iso": "2026-11-05T21:39:34.822363",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 3.03,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 35.99,
+      "monitorSec": 48.6,
+      "extra": "sec_3"
+    },
+    {
+      "server_timestamp": 1793894975.642902,
+      "time_iso": "2026-11-05T21:39:35.642904",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 4.1,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 37.06,
+      "monitorSec": 49.68,
+      "extra": "sec_4"
+    },
+    {
+      "server_timestamp": 1793894976.7383397,
+      "time_iso": "2026-11-05T21:39:36.738342",
+      "run_id": "1793894920",
+      "event": "progress_tick",
+      "currentTime": 5.18,
+      "paused": false,
+      "loopCount": 3,
+      "totalPlayed": 38.13,
+      "monitorSec": 50.75,
+      "extra": "sec_5"
+    }
+  ],
+  "decoder_errors": "None",
+  "crash_log": "None"
+}

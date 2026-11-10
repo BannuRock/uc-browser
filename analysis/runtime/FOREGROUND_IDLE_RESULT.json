@@ -1,0 +1,125 @@
+{
+  "test": "Five-Minute Foreground Idle",
+  "start_time": "2026-11-05T17:50:56.813835",
+  "end_time": "2026-11-05T17:55:58.878383",
+  "duration_seconds": 302.064548,
+  "samples": [
+    {
+      "elapsed_sec": 30,
+      "timestamp": "2026-11-05T17:51:26.886471",
+      "pids": [
+        "u0_a227       6461   542  113640384 764696 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 242480 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52224196 270332 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52305340 319444 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 60,
+      "timestamp": "2026-11-05T17:51:57.178500",
+      "pids": [
+        "u0_a227       6461   542  113619504 768324 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 242424 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52223060 270120 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52305340 319444 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 90,
+      "timestamp": "2026-11-05T17:52:27.356584",
+      "pids": [
+        "u0_a227       6461   542  113606940 770196 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 242424 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52223060 270120 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52305340 319416 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 120,
+      "timestamp": "2026-11-05T17:52:57.545723",
+      "pids": [
+        "u0_a227       6461   542  113602400 744468 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 233100 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52225348 259648 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52305340 309176 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 150,
+      "timestamp": "2026-11-05T17:53:27.715486",
+      "pids": [
+        "u0_a227       6461   542  113582784 730672 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 233100 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52225348 259648 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52305340 308892 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 180,
+      "timestamp": "2026-11-05T17:53:57.913155",
+      "pids": [
+        "u0_a227       6461   542  113583452 732512 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129968 232568 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52205604 259280 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52249892 309432 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 210,
+      "timestamp": "2026-11-05T17:54:28.166940",
+      "pids": [
+        "u0_a227       6461   542  113584588 734992 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129844 232824 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52205480 259280 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52268300 309964 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 240,
+      "timestamp": "2026-11-05T17:54:58.341447",
+      "pids": [
+        "u0_a227       6461   542  113585696 736400 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129844 233044 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52243316 263804 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52268300 309964 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 270,
+      "timestamp": "2026-11-05T17:55:28.534122",
+      "pids": [
+        "u0_a227       6461   542  113565956 738488 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129844 233044 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52243316 263804 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52268300 309852 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    },
+    {
+      "elapsed_sec": 300,
+      "timestamp": "2026-11-05T17:55:58.698886",
+      "pids": [
+        "u0_a227       6461   542  113567092 739384 0                   0 S com.UCMobile.intl",
+        "u0_a227       6532   542   52129844 232852 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+        "u0_a227       6715   542   52223572 263740 0                   0 S com.UCMobile.intl:resident",
+        "u0_a227       7430   542   52268300 309852 0                   0 S com.UCMobile.intl:DownloadService"
+      ],
+      "has_crash": false
+    }
+  ],
+  "final_meminfo_summary": [
+    "  Native Heap   113253   110596     2644    24814   114148   164204   149188     9552",
+    "  Dalvik Heap    65518    65356      132     2631    66692    85869    61293    24576",
+    "        TOTAL   567215   348528    58156    96132   739856   250073   210481    34128",
+    "         Native Heap:   110596                         114148",
+    "           TOTAL PSS:   567215            TOTAL RSS:   739856       TOTAL SWAP PSS:    96132"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "audit_metadata": {
+    "audit_phase": "PATCH-03A Follow-up UserTrack Bypass & Historical Queue Audit",
+    "timestamp_iso": "2026-11-10T02:56:00+05:30",
+    "target_package": "com.UCMobile.intl",
+    "target_version_name": "15.3.2.1408",
+    "target_version_code": 50534,
+    "baseline_apk_path": "canary/PATCH-03A/UC-Browser-canary-signed.apk",
+    "baseline_apk_sha256": "b6f788336d5eae74c6bc4ab10640bff6c7659753c3ec53286ab7d5bf90c72c3d",
+    "code_modifications_allowed": false,
+    "code_modifications_performed": false
+  },
+  "file_count_reconciliation": {
+    "true_workspace_smali_count": 95612,
+    "true_workspace_total_file_count": 104259,
+    "previous_reported_smali_counts": {
+      "count_95606": {
+        "source": "verify_patch03a_static.py and verify_workspace_diff.py",
+        "explanation": "Script filtered directories with 'build' in name via 'if \"build\" in root:', which inadvertently excluded 6 Smali files inside directories named 'builder' (org/checkerframework/checker/builder and com/unity3d/.../builder). 95612 - 6 = 95606."
+      },
+      "count_95629": {
+        "source": "Initial static inventory in Phase 1.0",
+        "explanation": "Included 17 intermediate smali files generated under apktool-decoded/build/... during an earlier direct compilation pass. 95612 + 17 = 95629."
+      }
+    },
+    "reconciliation_status": "RESOLVED_AUDITED"
+  },
+  "direct_bypass_audit": {
+    "target_call_site": "smali_classes7/vg0/u.smali:427",
+    "target_method": "handleMessage(Landroid/os/Message;)V",
+    "target_switch_case": ":pswitch_3 (Message.what = 25)",
+    "target_destination": "Lcom/ut/mini/internal/UTAnalyticsDelegate;->transferLog(Ljava/util/Map;)V",
+    "event_id": 1021,
+    "event_name": "UT_INIT",
+    "instantiation_path": "smali_classes2/w2/d.smali:1941 (Variables.h(Application))",
+    "trigger_condition": {
+      "configuration_key": "manufacture_config:preLoad",
+      "reader_method": "Lj3/a;->b(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;",
+      "retail_build_behavior": "Key is absent on standard non-OEM retail builds. Resulting map is empty (size 0), causing execution to abort before invoking transferLog.",
+      "oem_preload_build_behavior": "Executes on devices where UC Browser is pre-installed in /system/app or vendor partition with manufacture_config. Bypasses UTTracker.send(Map) entirely."
+    },
+    "payload_fields": [
+      "_devId",
+      "_brand",
+      "_model",
+      "_os",
+      "_osVersion",
+      "_resolution",
+      "_carrier",
+      "_access",
+      "_utdid",
+      "_appkey"
+    ],
+    "total_dex_transfer_log_callers": 1,
+    "bypass_status": "AUDITED_CONDITIONALLY_ACTIVE_ON_OEM_ONLY"
+  },
+  "database_schema_and_queue_audit": {
+    "database_name": "ut.db",
+    "storage_path": "/data/user/0/com.UCMobile.intl/databases/ut.db",
+    "physical_size_bytes": 40960,
+    "page_size_bytes": 4096,
+    "total_pages_allocated": 10,
+    "journal_mode": "ROLLBACK_JOURNAL",
+    "journal_file": "ut.db-journal",
+    "journal_size_bytes": 0,
+    "discovered_table_count": 11,
+    "discovered_tables": [
+      "log",
+      "utap_system",
+      "onlineconfig",
+      "timestamp_config",
+      "stat_register_temp",
+      "alarm_temp",
+      "counter_temp",
+      "stat_temp",
+      "ap_alarm",
+      "ap_counter",
+      "ap_stat"
+    ],
+    "primary_event_queue_table": "log",
+    "log_table_columns": [
+      "_id",
+      "priority",
+      "time",
+      "content"
+    ],
+    "purge_trigger": "Li3/p;->g(List, Z)Z on ACK -> h3/b.c(List) -> y2/a.e(List)",
+    "purge_sql": "DELETE FROM log WHERE _id IN (...)"
+  },
+  "uploader_pipeline_audit": {
+    "manager_class": "smali_classes2/i3/u.smali (Li3/u; - UploadMgr)",
+    "worker_class": "smali_classes2/i3/w.smali (Li3/w; - UploadWorker)",
+    "extractor_class": "smali_classes2/i3/p.smali (Li3/p; - UploadLogFromDB)",
+    "timer_intervals_ms": {
+      "foreground": 30000,
+      "background": 300000
+    },
+    "trigger_sources": [
+      "Application startup via Variables.h",
+      "Periodic foreground timer (30s)",
+      "Periodic background timer (300s)",
+      "Network connectivity state change via Variables.n",
+      "Remote config update via Variables.a"
+    ],
+    "query_clause": "SELECT * FROM log ORDER BY priority DESC , time DESC LIMIT 100",
+    "primary_endpoint": {
+      "host": "adashx.m.taobao.com",
+      "port": 443,
+      "protocol": "SPDY v3 / ACCS SSL",
+      "agent_class": "org.android.spdy.SpdyAgent"
+    },
+    "fallback_endpoint": {
+      "url": "https://h-adashx.ut.taobao.com/upload",
+      "protocol": "HTTPS POST",
+      "trigger": "Tnet SPDY timeout or session failure"
+    },
+    "idle_test_zero_socket_explanation": "In PATCH-03A, UTTracker.send(Map) is suppressed, so no new rows enter the 'log' table. Because the clean test installation had an empty 'log' table, UploadLogFromDB.f() evaluated 'logs.size() == 0', logged 'logs is null', and returned immediately without opening any network sockets."
+  },
+  "access_boundary_status": {
+    "device_root": false,
+    "app_debuggable": false,
+    "run_as_command_status": "DENIED (package not debuggable)",
+    "direct_cat_status": "DENIED (Permission denied)",
+    "dumpsys_dbinfo_status": "PERMITTED (System service reflection)",
+    "determinations": {
+      "db_file_size": "CONCLUSIVE (40,960 bytes)",
+      "db_journal_size": "CONCLUSIVE (0 bytes)",
+      "db_connection_pool_dormancy": "CONCLUSIVE (0 statements executed, unheld)",
+      "network_socket_count_to_alibaba": "CONCLUSIVE (0 sockets observed)",
+      "internal_sqlite_row_count": "INCONCLUSIVE (Access boundary restricted from non-root shell)"
+    }
+  },
+  "next_patch_candidate_recommendation": {
+    "proposed_patch_id": "PATCH-03B",
+    "objective": "Neutralize Alibaba UserTrack background upload engine to prevent historical queue uploads and bypass path dispatches",
+    "target_file": "smali_classes2/i3/u.smali",
+    "target_method": ".method public final declared-synchronized c()V",
+    "proposed_modification": "Replace implementation with immediate 'return-void'",
+    "alternative_target_file": "smali_classes2/i3/p.smali",
+    "alternative_target_method": ".method public final f()V",
+    "alternative_modification": "Replace implementation with immediate 'return-void'",
+    "technical_justification": "Neutralizing UploadMgr.c() prevents UploadWorker from being scheduled and suppresses all 5 upload trigger sources (timers, network reconnects, startup, and config updates) with zero impact on UI or browser page rendering."
+  }
+}

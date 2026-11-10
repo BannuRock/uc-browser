@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Test Page Alpha</title><meta name="viewport" content="width=device-width, initial-scale=1.0"></head>
+<body style="font-family:sans-serif; padding:20px; background:#f0f8ff;">
+<h1>Test Page Alpha</h1>
+<p id="content">This is local test page Alpha for UC Browser privacy validation.</p>
+<div id="query_param"></div>
+<hr>
+<h3>Direct Download Test Link</h3>
+<p><a id="dl_link" href="http://10.0.2.2:8895/test_download.bin" style="display:inline-block; padding:15px 30px; font-size:20px; background:#28a745; color:white; text-decoration:none; border-radius:8px;">DOWNLOAD TEST FILE</a></p>
+<script>
+const params = new URLSearchParams(window.location.search);
+if (params.has('q')) {
+    document.getElementById('query_param').innerText = "Search query: " + params.get('q');
+}
+</script>
+</body>
+</html>

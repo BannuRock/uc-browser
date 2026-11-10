@@ -1,0 +1,350 @@
+{
+  "timestamp": "2026-11-05T20:18:18.893851",
+  "cold_start": [
+    {
+      "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+      "Status": "ok",
+      "LaunchState": "COLD",
+      "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+      "TotalTime": "6698",
+      "WaitTime": "6734"
+    },
+    {
+      "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+      "Status": "ok",
+      "LaunchState": "COLD",
+      "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+      "TotalTime": "4716",
+      "WaitTime": "4767"
+    },
+    {
+      "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+      "Status": "ok",
+      "LaunchState": "COLD",
+      "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+      "TotalTime": "4926",
+      "WaitTime": "4931"
+    }
+  ],
+  "startup_initializers": {
+    "InitializationProvider": false,
+    "ProcessLifecycleInitializer": false,
+    "EmojiCompatInitializer": false,
+    "ProfileInstallerInitializer": false,
+    "AdsSdkInitializer_detected": false,
+    "UnityAds_initialized_early": false
+  },
+  "startup_sample_log": "--------- beginning of main\n11-05 20:18:49.688  1169  1169 V BaseDepthController: Applying blur: 0 to Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#367)/@0x81d791c applyImmediately: false\n11-05 20:18:49.689  1169  1169 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{4d3e12c V.ED..... ........ 0,0-1344,2992 #7f0a049d app:id/workspace}, com.android.launcher3.Hotseat{71b4925 V.ED..... ........ 0,2425-1344,2992 #7f0a01ee app:id/hotseat}]\n11-05 20:18:49.763  1169  1178 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 1166KB AllocSpace bytes, 4(208KB) LOS objects, 49% free, 5686KB/11MB, paused 465us,5.020ms total 347.270ms\n11-05 20:18:49.775  1169  1182 W System  : A resource failed to call release. \n11-05 20:18:49.775  1169  1182 W System  : A resource failed to call release. \n11-05 20:18:49.775  1169  1182 W System  : A resource failed to call release. \n11-05 20:18:49.817   753   910 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]\n11-05 20:18:49.831  1169  1169 V BaseDepthController: Applying blur: 0 to Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#367)/@0x81d791c applyImmediately: false\n11-05 20:18:49.831  1169  1169 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{4d3e12c V.ED..... ........ 0,0-1344,2992 #7f0a049d app:id/workspace}, com.android.launcher3.Hotseat{71b4925 V.ED..... ........ 0,2425-1344,2992 #7f0a01ee app:id/hotseat}]\n11-05 20:18:49.832   753  1223 I ImeTracker: system_server:8931adb9: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false\n11-05 20:18:49.835   753   776 I ImeTracker: system_server:8931adb9: onCancelled at PHASE_SERVER_SHOULD_HIDE\n11-05 20:18:49.854  1169  1169 V BaseDepthController: Applying blur: 0 to Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#367)/@0x81d791c applyImmediately: false\n11-05 20:18:49.855  1169  1169 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{4d3e12c V.ED..... ........ 0,0-1344,2992 #7f0a049d app:id/workspace}, com.android.launcher3.Hotseat{71b4925 V.ED..... ........ 0,2425-1344,2992 #7f0a01ee app:id/hotseat}]\n--------- beginning of system\n11-05 20:18:49.897   753  1656 E TaskPersister: File error accessing recents directory (directory doesn't exist?).\n11-05 20:18:49.967  1169  1169 V BaseDepthController: Applying blur: 0 to Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#367)/@0x81d791c applyImmediately: false\n11-05 20:18:49.968  1169  1169 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{4d3e12c V.ED..... ........ 0,0-1344,2992 #7f0a049d app:id/workspace}, com.android.launcher3.Hotseat{71b4925 V.ED..... ........ 0,2425-1344,2992 #7f0a01ee app:id/hotseat}]\n11-05 20:18:50.034  1169  1169 V BaseDepthController: Applying blur: 0 to Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#367)/@0x81d791c applyImmediately: false\n11-05 20:18:50.035  1169  1169 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{4d3e12c V.ED..... ........ 0,0-1344,2992 #7f0a049d app:id/workspace}, com.android.launcher3.Hotseat{71b4925 V.ED..... ........ 0,2425-",
+  "navigation": {
+    "process_count": 3,
+    "processes": [
+      "u0_a228      14331   542   52660540 468828 0                   0 D com.UCMobile.intl",
+      "u0_a228      14402   542   52156680 270744 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+      "u0_a228      14588   542   51501192 190836 0                   0 S com.UCMobile.intl:resident"
+    ]
+  },
+  "omnibox": {
+    "has_crash": false
+  },
+  "tabs": {
+    "process_count": 3
+  },
+  "storage": {
+    "databases_found": false,
+    "raw_listing": ""
+  },
+  "video": {
+    "media_log_lines": 3
+  },
+  "download": {
+    "download_dir": "total 137420\n-rw-rw---- 1 u0_a207 media_rw   354134 2026-09-22 21:28 01_Cultivation_Table_Visible_Expanded.png\n-rw-rw---- 1 u0_a207 media_rw   208825 2026-09-30 21:05 01_Info_LingHan_FandomStyle.png\n-rw-rw---- 1 u0_a207 media_rw    85480 2026-09-24 01:07 01_Shadow_Slave_Single_Nav.png\n-rw-rw---- 1 u0_a207 media_rw   270468 2026-09-23 02:21 01_Sunny_Memories_Rendered.png\n-rw-rw---- 1 u0_a207 media_rw    85881 2026-09-24 01:07 02_Alchemy_Emperor_Single_Nav.png\n-rw-rw---- 1 u0_a207 media_rw   355951 2026-09-22 21:28 02_Cultivation_Table_Toggled_Hide_Show.png\n-rw-rw---- 1 u0_a207 media_rw   141965 2026-09-30 21:05 02_Info_ShadowSlave.png\n-rw-rw---- 1 u0_a207 media_rw   136991 2026-09-24 01:07 03_Alchemy_Black_Tower_Gaps.png\n-rw-rw---- 1 u0_a207 media_rw   264579 2026-09-22 21:28 03_LingHan_Alchemy_Collapsible_Table.png\n-rw-rw---- 1 u0_a207 media_rw   191591 2026-09-30 21:05 03_MiniPreview_Nephis.png\n-rw-rw---- 1 u0_a207 media_rw   548640 2026-09-22 21:28 04_Info_Sheet_Image_And_CultivationPower.png\n-rw-rw---- 1 u0_a207 media_rw    88096 2026-09-24 01:07 04_Ling_Han_Cultivation_Power_AST.png\n-rw-rw---- 1 u0_a207 media_rw   171212 2026-09-30 21:06 04_MiniPreview_Cassia.png\n-rw-rw---- 1 u0_a207 media_rw   122375 2026-09-22 21:28 05_Codex_Bookmark_Active_And_Home_List.png\n-rw-rw---- 1 u0_a207 media_rw   327842 2026-09-30 21:06 05_MiniPreview_LingHan.png\n-rw-rw---- 1 u0_a207 media_rw   261892 2026-09-24 01:08 05_Text_Selection_Mini_Preview.png\n-rw-rw---- 1 u0_a207 media_rw   303780 2026-09-22 21:29 06_ChapterReader_Unified_Codex_Entry.png\n-rw-rw---- 1 u0_a207 media_rw   520900 2026-09-30 21:06 06_MiniPreview_ShowMore_DirectArticle.png\n-rw-rw---- 1 u0_a207 media_rw    71072 2026-09-24 01:08 06_Mini_Preview_Show_More_Direct_Article.png\n-rw-rw---- 1 u0_a207 media_rw    86203 2026-09-30 21:06 07_Alchemy_Gap_Before.png\n-rw-rw---- 1 u0_a207 media_rw    92046 2026-09-24 01:08 07_Sunny_Memories_Content_Tabber.png\n-rw-rw---- 1 u0_a207 media_rw   129120 2026-09-22 21:29 07_Text_Selection_Codex_Lookup.png\n-rw-rw---- 1 u0_a207 media_rw    86203 2026-09-30 21:06 08_Alchemy_Gap_After.png\n-rw-rw---- 1 u0_a207 media_rw   307943 2026-09-30 21:07 09_OfflineDictionary_Pronunciation.png\n-rw-rw---- 1 u0_a207 media_rw   514063 2026-09-30 21:07 10_OnlineDictionary_Latency.png\n-rw-rw---- 1 u0_a207 media_rw 21095749 2026-09-26 16:45 Alchemy Emperor of the Divine Dao.epub\n-rw-rw---- 1 u0_a207 media_rw 65371535 2026-09-19 22:49 QuickNovel-debug.apk\n-rw-rw---- 1 u0_a207 media_rw 11295217 2026-09-10 18:05 Shadow Slave.epub\ndrwxrws--- 3 u0_a207 media_rw     4096 2026-11-05 17:48 UCDownloads\n-rw-rw---- 1 u0_a207 media_rw 26841312 2026-09-10 19:25 app-debug (2).apk\n-rw-rw---- 1 u0_a207 media_rw  1884324 2026-09-24 00:58 current_state.png\n-rw-rw---- 1 u0_a207 media_rw   151682 2026-09-19 23:39 evidence_alchemy_wiki_home.png\n-rw-rw---- 1 u0_a207 media_rw   205991 2026-09-12 14:47 evidence_article_cassie.png\n-rw-rw---- 1 u0_a207 media_rw   246478 2026-09-12 14:46 evidence_article_sunny.png\n-rw-rw---- 1 u0_a207 media_rw   271389 2026-09-12 14:47 evidence_article_sunny_info.png\n-rw-rw---- 1 u0_a207 media_rw   285255 2026-09-12 14:47 evidence_article_sunny_toc.png\n-rw-rw---- 1 u0_a207 media_rw   307133 2026-09-12 14:47 evidence_dictionary_offline.png\n-rw-rw---- 1 u0_a207 media_rw   232150 2026-09-19 23:39 evidence_info_sheet_image_and_collapsible.png\n-rw-rw---- 1 u0_a207 media_rw    46166 2026-09-19 23:39 evidence_ling_han_article_window.png\n-rw-rw---- 1 u0_a207 media_rw   357167 2026-09-19 23:39 evidence_ling_han_contents_modal.png\n-rw-rw---- 1 u0_a207 media_rw   232150 2026-09-19 23:39 evidence_ling_han_infobox_modal.png\n-rw-rw---- 1 u0_a207 media_rw   296342 2026-09-19 23:39 evidence_ling_han_more_menu.png\n-rw-rw---- 1 u0_a207 media_rw   112393 2026-09-19 23:39 evidence_offline_search_results.png\n-rw-rw---- 1 u0_a207 media_rw   124005 2026-09-19 23:39 evidence_second_article_structure.png\n-rw-rw---- 1 u0_a207 media_rw    97120 2026-09-12 14:46 evidence_wiki_home_screen.png\n-rw-rw---- 1 u0_a207 media_rw   730954 2026-09-16 13:32 test_screen.png\n-rw-rw---- 1 u0_a207 media_rw   730872 2026-09-16 13:33 test_screen2.png\n-rw-rw---- 1 u0_a207 media_rw  1885261 2026-09-16 13:33 test_screen3.png\n-rw-rw---- 1 u0_a207 media_rw  1883025 2026-09-12 14:40 test_shell.png",
+    "fixture_sha256": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140"
+  },
+  "topon_check": {
+    "topon_activity_detected": false,
+    "unity_on_demand_detected": false,
+    "conclusion": "INCONCLUSIVE (No live ad campaign dispatched by ad network in offline testbed environment; static audit verified on-demand path in TopOn adapter)"
+  },
+  "net_before_idle": {
+    "tcp": "sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     \n   0: 1002000A:D3F8 7B236822:01BB 08 00000000:00000000 00:00000000 00000000 10166        0 23441 1 0000000000000000 26 4 30 10 -1                    \n   1: 1002000A:91D2 9EBDB99D:01BB 09 00000001:00000000 04:00002ABD 00000000     0        7 0 2 0000000000000000 104 4 28 10 -1                       \n   2: 1002000A:C1E8 83A5F62F:01BB 06 00000000:00000000 03:00001011 00000000     0        0 0 3 0000000000000000                                      \n   3: 1002000A:A25E 906EF62F:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 312058 1 0000000000000000 26 4 30 10 -1                   \n   4: 1002000A:CFB2 0198FB8E:01BB 08 00000000:00000082 00:00000000 00000000 10158        0 143687 1 0000000000000000 23 4 28 10 -1                   \n   5: 1002000A:C1E6 83A5F62F:01BB 06 00000000:00000000 03:00000FCC 00000000     0        0 0 3 0000000000000000                                      \n   6: 1002000A:E47C 9D6AFB8E:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 70922 1 0000000000000000 25 4 28 10 -1                    \n   7: 1002000A:A00E 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 19450 1 0000000000000000 24 4 28 10 -1                    \n   8: 1002000A:A270 906EF62F:01BB 01 00000000:000034E6 00:00000000 00000000 10228        0 312062 1 0000000000000000 24 4 30 10 -1                   \n   9: 1002000A:C1E0 83A5F62F:01BB 06 00000000:00000000 03:00000F7E 00000000     0        0 0 3 0000000000000000                                      \n  10: 1002000A:9B64 3257B5A3:0050 08 00000000:00000000 00:00000000 00000000 10228        0 309217 1 0000000000000000 24 4 22 10 -1                   \n  11: 1002000A:A26E 906EF62F:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 312061 1 0000000000000000 24 4 30 10 -1                   \n  12: 1002000A:A266 906EF62F:01BB 01 00000000:000034E4 00:00000000 00000000 10228        0 312059 1 0000000000000000 24 4 30 10 -1                   \n  13: 1002000A:8444 5BD16597:01BB 01 00000000:00000000 00:00000000 00000000 10155        0 59022 1 0000000000000000 22 4 28 10 -1                    \n  14: 1002000A:AD44 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 16842 1 0000000000000000 24 4 28 10 -1                    \n  15: 1002000A:E228 0475D9AC:01BB 01 00000000:00000000 00:00000000 00000000 10155        0 305818 1 0000000000000000 24 4 28 10 -1                   \n  16: 1002000A:8B84 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 16848 1 0000000000000000 24 4 28 10 -1                    \n  17: 1002000A:D48C 089BFB8E:01BB 08 00000000:00000082 00:00000000 00000000 10154        0 18307 1 0000000000000000 24 4 28 10 -1                    \n  18: 1002000A:A268 906EF62F:01BB 01 00000000:000034E5 00:00000000 00000000 10228        0 312060 1 0000000000000000 24 4 32 10 -1",
+    "tcp6": "sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode\n   0: 00000000000000000000000000000000:15B3 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 10274 1 0000000000000000 100 0 0 10 0\n   1: 0000000000000000FFFF00001002000A:E714 0000000000000000FFFF00009EBDB99D:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 311524 1 0000000000000000 98 4 26 10 -1\n   2: 0000000000000000FFFF00001002000A:DD42 0000000000000000FFFF00009BD3B2C0:01BB 06 00000000:00000000 03:0000040D 00000000     0        0 0 3 0000000000000000\n   3: 0000000000000000FFFF00001002000A:BE68 0000000000000000FFFF0000A3A7F62F:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 312470 1 0000000000000000 23 4 26 10 -1\n   4: 0000000000000000FFFF00001002000A:CB74 0000000000000000FFFF0000AF79523B:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 309797 2 0000000000000000 83 0 0 10 -1\n   5: 0000000000000000FFFF00001002000A:E24E 0000000000000000FFFF0000BC14B3C0:146C 01 00000000:00000000 00:00000000 00000000 10155        0 15941 1 0000000000000000 124 4 31 2 2\n   6: 0000000000000000FFFF00001002000A:9354 0000000000000000FFFF000001BCB99D:0050 01 00000000:00000000 00:00000000 00000000 10228        0 312462 1 0000000000000000 108 4 30 10 -1\n   7: 0000000000000000FFFF00001002000A:A00E 0000000000000000FFFF00009EBDB99D:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 310582 1 0000000000000000 93 4 30 10 -1\n   8: 0000000000000000FFFF00001002000A:9E5C 0000000000000000FFFF000009CC97B9:01BB 08 00000000:00000019 00:00000000 00000000 10228        0 312512 1 0000000000000000 49 4 30 10 -1\n   9: 0000000000000000FFFF00001002000A:E53E 0000000000000000FFFF00009EBDB99D:01BB 06 00000000:00000000 03:0000042E 00000000     0        0 0 3 0000000000000000\n  10: 0000000000000000FFFF00001002000A:BBE0 0000000000000000FFFF00009B24EFD8:01BB 08 00000000:00000001 00:00000000 00000000 10154        0 241833 1 0000000000000000 24 4 30 10 -1\n  11: 0000000000000000FFFF00001002000A:C24E 0000000000000000FFFF0000AF79523B:01BB 01 00000000:00000000 00:00000000 00000000 10228        0 312027 1 0000000000000000 20 0 0 2 -1\n  12: 0000000000000000FFFF00001002000A:D00E 0000000000000000FFFF00009EBDB99D:01BB 06 00000000:00000000 03:00000B72 00000000     0        0 0 3 0000000000000000\n  13: 0000000000000000FFFF00001002000A:9218 0000000000000000FFFF00000471D9AC:01BB 06 00000000:00000000 03:0000040E 00000000     0        0 0 3 0000000000000000"
+  },
+  "foreground_idle": {
+    "duration_seconds": 301.307822,
+    "samples": [
+      {
+        "elapsed_sec": 30,
+        "timestamp": "2026-11-05T20:19:52.258064",
+        "pids": [
+          "u0_a228      14331   542  112034452 614520 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52165948 265736 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52086192 245044 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 60,
+        "timestamp": "2026-11-05T20:20:22.383672",
+        "pids": [
+          "u0_a228      14331   542  111945592 615648 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52278372 279340 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52216500 264668 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 90,
+        "timestamp": "2026-11-05T20:20:52.523809",
+        "pids": [
+          "u0_a228      14331   542  111813076 615824 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52242636 280568 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52216500 264796 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 120,
+        "timestamp": "2026-11-05T20:21:22.655834",
+        "pids": [
+          "u0_a228      14331   542  111760668 612364 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52187340 281768 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52253208 273164 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 150,
+        "timestamp": "2026-11-05T20:21:52.782641",
+        "pids": [
+          "u0_a228      14331   542  111760668 612188 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52187340 280280 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52216312 273552 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 180,
+        "timestamp": "2026-11-05T20:22:22.906972",
+        "pids": [
+          "u0_a228      14331   542  111742216 612444 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52169024 280612 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52179780 273800 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 210,
+        "timestamp": "2026-11-05T20:22:53.041570",
+        "pids": [
+          "u0_a228      14331   542  111742220 612444 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52169024 280612 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52179780 273628 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 240,
+        "timestamp": "2026-11-05T20:23:23.165352",
+        "pids": [
+          "u0_a228      14331   542  111742220 612444 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52169024 280728 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52179780 273836 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 270,
+        "timestamp": "2026-11-05T20:23:53.298406",
+        "pids": [
+          "u0_a228      14331   542  111739948 612444 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52169024 280856 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52179780 273660 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 300,
+        "timestamp": "2026-11-05T20:24:23.433691",
+        "pids": [
+          "u0_a228      14331   542  111723564 612444 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52169024 280456 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52179780 273744 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "has_crash": false
+      }
+    ],
+    "meminfo_summary": [
+      "Native Heap    33491    12908        0       35    75660    92424    83314     4591",
+      "Dalvik Heap    39418    39264        0      102    40880    59858    35282    24576",
+      "TOTAL   311890   181564    42724      320   612828   152282   118596    29167",
+      "Native Heap:    12908                          75660",
+      "TOTAL PSS:   311890            TOTAL RSS:   612828       TOTAL SWAP PSS:      320"
+    ]
+  },
+  "background_idle": {
+    "duration_seconds": 602.205914,
+    "samples": [
+      {
+        "elapsed_sec": 60,
+        "timestamp": "2026-11-05T20:25:26.715496",
+        "pids": [
+          "u0_a228      14331   542  111737832 601592 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 278080 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52141692 274136 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 120,
+        "timestamp": "2026-11-05T20:26:26.970404",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 277964 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52141696 274400 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 180,
+        "timestamp": "2026-11-05T20:27:27.180287",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211020 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 240,
+        "timestamp": "2026-11-05T20:28:27.381016",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 300,
+        "timestamp": "2026-11-05T20:29:27.628252",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 360,
+        "timestamp": "2026-11-05T20:30:27.882248",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 420,
+        "timestamp": "2026-11-05T20:31:28.118053",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 480,
+        "timestamp": "2026-11-05T20:32:28.360892",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 540,
+        "timestamp": "2026-11-05T20:33:28.574225",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      },
+      {
+        "elapsed_sec": 600,
+        "timestamp": "2026-11-05T20:34:28.754814",
+        "pids": [
+          "u0_a228      14331   542  111736696 468728 0                   0 S com.UCMobile.intl",
+          "u0_a228      14402   542   52132072 211148 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess",
+          "u0_a228      14588   542   52143968 210008 0                   0 S com.UCMobile.intl:resident",
+          "u0_a228      14842 14331   69778100 365080 0                   0 S com.UCMobile.intl",
+          "u0_a228      14865 14331   69801152 398084 0                   0 S com.UCMobile.intl"
+        ],
+        "services": 7,
+        "has_crash": false
+      }
+    ],
+    "meminfo_summary": [
+      "Native Heap    20848     1204      640    10115    59876    87376    76713     6213",
+      "Dalvik Heap      335      124       72    33370     1764    42938    34746     8192",
+      "TOTAL   285646    64972    26620   108592   474944   130314   111459    14405",
+      "Native Heap:     1204                          59876",
+      "TOTAL PSS:   285646            TOTAL RSS:   474944       TOTAL SWAP PSS:   108592"
+    ]
+  },
+  "net_after_idle": {
+    "tcp": "sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     \n   0: 1002000A:D3F8 7B236822:01BB 08 00000000:00000000 00:00000000 00000000 10166        0 23441 1 0000000000000000 26 4 30 10 -1                    \n   1: 1002000A:CFB2 0198FB8E:01BB 08 00000000:00000082 00:00000000 00000000 10158        0 143687 1 0000000000000000 23 4 28 10 -1                   \n   2: 1002000A:E47C 9D6AFB8E:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 70922 1 0000000000000000 25 4 28 10 -1                    \n   3: 1002000A:A00E 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 19450 1 0000000000000000 24 4 28 10 -1                    \n   4: 1002000A:9B64 3257B5A3:0050 08 00000000:00000000 00:00000000 00000000 10228        0 309217 1 0000000000000000 24 4 22 10 -1                   \n   5: 1002000A:E406 3257B5A3:0050 08 00000000:00000001 00:00000000 00000000 10228        0 314976 1 0000000000000000 25 4 0 10 -1                    \n   6: 1002000A:8444 5BD16597:01BB 01 00000000:00000000 00:00000000 00000000 10155        0 59022 1 0000000000000000 22 4 28 10 -1                    \n   7: 1002000A:AD44 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 16842 1 0000000000000000 24 4 28 10 -1                    \n   8: 1002000A:E228 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 305818 1 0000000000000000 24 4 28 10 -1                   \n   9: 1002000A:8B84 0475D9AC:01BB 08 00000000:00000082 00:00000000 00000000 10155        0 16848 1 0000000000000000 24 4 28 10 -1                    \n  10: 1002000A:D48C 089BFB8E:01BB 08 00000000:00000082 00:00000000 00000000 10154        0 18307 1 0000000000000000 24 4 28 10 -1",
+    "tcp6": "sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode\n   0: 00000000000000000000000000000000:15B3 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000  2000        0 10274 1 0000000000000000 100 0 0 10 0\n   1: 0000C0FE0000000036A354EB5E65BBAF:8F9C 60480120000444480000000000000000:01BB 02 00000001:00000000 01:00000049 00000000 10181        0 320578 2 0000000000000000 100 0 0 10 -1\n   2: 0000000000000000FFFF00001002000A:BE68 0000000000000000FFFF0000A3A7F62F:01BB 08 00000000:00000019 00:00000000 00000000 10228        0 312470 1 0000000000000000 22 4 28 10 -1\n   3: 0000000000000000FFFF00001002000A:E24E 0000000000000000FFFF0000BC14B3C0:146C 01 00000000:00000000 00:00000000 00000000 10155        0 15941 1 0000000000000000 114 4 31 2 2\n   4: 0000000000000000FFFF00001002000A:9354 0000000000000000FFFF000001BCB99D:0050 08 00000000:00000001 00:00000000 00000000 10228        0 312462 1 0000000000000000 108 4 28 10 -1\n   5: 0000000000000000FFFF00001002000A:A00E 0000000000000000FFFF00009EBDB99D:01BB 08 00000000:00000001 00:00000000 00000000 10228        0 310582 1 0000000000000000 89 4 28 10 -1\n   6: 0000000000000000FFFF00001002000A:9E5C 0000000000000000FFFF000009CC97B9:01BB 08 00000000:00000000 00:00000000 00000000 10228        0 312512 1 0000000000000000 47 4 30 10 -1"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "suite_name": "PATCH-02A Functional Regression Suite (12 Tests)",
+  "patch": "DataWings.c(...) immediate return-void",
+  "total_tests": 12,
+  "all_tests_passed": false,
+  "suite_duration_s": 267.88,
+  "test_results": {
+    "1_cold_startup": {
+      "status": "PASS",
+      "duration_s": 18.26,
+      "process_running": true,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\01_cold_startup.png"
+    },
+    "2_search_query": {
+      "status": "PASS_WITH_RESERVATION",
+      "duration_s": 20.96,
+      "search_url": "https://www.google.com/search?q=patch02a_functional_regression_test",
+      "ui_contains_search_indicators": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\02_search_query.png"
+    },
+    "3_external_navigation": {
+      "status": "PASS_WITH_RESERVATION",
+      "duration_s": 15.99,
+      "url": "http://example.com",
+      "content_detected": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\03_external_nav.png"
+    },
+    "4_local_navigation": {
+      "status": "PASS_WITH_RESERVATION",
+      "duration_s": 15.51,
+      "url": "http://10.0.2.2:8899/tab1_page.html",
+      "content_detected": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\04_local_nav.png"
+    },
+    "5_multi_tabs": {
+      "status": "INCONCLUSIVE",
+      "duration_s": 35.91,
+      "tab1_present": false,
+      "tab2_present": false,
+      "tab3_present": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\05_tab_switcher.png"
+    },
+    "6_bookmark_persistence": {
+      "status": "INCONCLUSIVE",
+      "duration_s": 63.5,
+      "bookmark_id": "bm_1793903697",
+      "persisted_in_list": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\06_bookmark_persisted.png"
+    },
+    "7_history_retrieval": {
+      "status": "INCONCLUSIVE",
+      "duration_s": 26.39,
+      "history_id": "hist_1793903761",
+      "retrieved_in_list": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\07_history_retrieved.png"
+    },
+    "8_video_playback": {
+      "status": "PASS",
+      "duration_s": 18.26,
+      "telemetry_events_received": 7,
+      "playback_verified": true,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\08_video_playback.png"
+    },
+    "9_file_download": {
+      "status": "PASS_WITH_RESERVATION",
+      "duration_s": 16.55,
+      "original_sha256": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140",
+      "downloaded_sha256": null,
+      "hash_verified": false,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\09_download_complete.png"
+    },
+    "10_fg_bg_transition": {
+      "status": "PASS",
+      "duration_s": 13.21,
+      "process_survived": true,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\10_fg_bg_transition.png"
+    },
+    "11_clean_restart": {
+      "status": "PASS",
+      "duration_s": 19.64,
+      "process_running": true,
+      "screenshot": "canary\\PATCH-02A\\screenshots\\11_clean_restart.png"
+    },
+    "12_crash_anr_monitoring": {
+      "status": "PASS",
+      "fatal_exceptions_count": 0,
+      "anr_count": 0,
+      "zero_crashes_verified": true
+    }
+  }
+}

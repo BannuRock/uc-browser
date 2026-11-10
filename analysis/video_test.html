@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Test Page Phase 3.3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="background:#111; color:#eee; font-family:sans-serif; text-align:center; padding:10px;">
+    <h2>Controlled HTML5 Video Playback - Phase 3.3</h2>
+    
+    <video id="vid" controls autoplay playsinline loop width="480" height="270" style="border: 3px solid #4CAF50; display:block; margin: 0 auto;">
+        <source src="http://10.0.2.2:8895/test_video.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <div style="margin: 15px auto;">
+        <button id="btn_pause" onclick="doPause()" style="font-size:22px; font-weight:bold; background:#e74c3c; color:white; padding:12px 24px; border:none; border-radius:6px; margin:5px; width:220px; height:60px;">PAUSE</button>
+        <button id="btn_resume" onclick="doResume()" style="font-size:22px; font-weight:bold; background:#2ecc71; color:white; padding:12px 24px; border:none; border-radius:6px; margin:5px; width:220px; height:60px;">RESUME</button>
+    </div>
+
+    <div id="status_box" style="margin: 15px auto; max-width:600px; background:#222; border:1px solid #555; padding:12px; font-family:monospace; font-size:16px; color:#00ffcc; text-align:left;">
+        [VIDEO_STATUS] Initializing...
+    </div>
+
+    <script>
+        const v = document.getElementById('vid');
+        const sbox = document.getElementById('status_box');
+        
+        let loopCount = 0;
+        let lastReportedSec = -1;
+        let lastCurrentTime = 0.0;
+        let totalPlayAccumSec = 0.0;
+        let lastTimestamp = Date.now();
+        const testStartTimestamp = Date.now();
+
+        const runId = new URLSearchParams(window.location.search).get('run_id') || 'default';
+
+        function sendTelemetry(eventType, extra) {
+            const now = Date.now();
+            const monitorSec = ((now - testStartTimestamp) / 1000).toFixed(2);
+            const curr = v.currentTime ? v.currentTime.toFixed(2) : "0.00";
+            const state = v.paused ? "PAUSED" : "PLAYING";
+            
+            const statusStr = `[VIDEO_STATUS] event=${eventType} t=${curr}s state=${state} loop=${loopCount} total_played=${totalPlayAccumSec.toFixed(2)}s monitor=${monitorSec}s`;
+            sbox.innerText = statusStr;
+            document.title = statusStr;
+
+            // Send to HTTP beacon server with run_id
+            const url = `http://10.0.2.2:8895/telemetry?run_id=${encodeURIComponent(runId)}&event=${encodeURIComponent(eventType)}&t=${curr}&paused=${v.paused}&loop=${loopCount}&total=${totalPlayAccumSec.toFixed(2)}&monitor=${monitorSec}&extra=${encodeURIComponent(extra || '')}`;
+            try {
+                fetch(url).catch(e => {});
+            } catch(e) {}
+            console.log('[VIDEOTELEMETRY] ' + statusStr);
+        }
+
+        function doPause() {
+            v.pause();
+            sendTelemetry('manual_pause', 'button_clicked');
+        }
+
+        function doResume() {
+            v.play();
+            sendTelemetry('manual_resume', 'button_clicked');
+        }
+
+        v.addEventListener('loadstart', () => sendTelemetry('loadstart'));
+        v.addEventListener('loadedmetadata', () => sendTelemetry('loadedmetadata', `duration=${v.duration}`));
+        v.addEventListener('canplay', () => sendTelemetry('canplay'));
+        v.addEventListener('play', () => sendTelemetry('play'));
+        v.addEventListener('playing', () => sendTelemetry('playing'));
+        v.addEventListener('pause', () => sendTelemetry('pause'));
+
+        v.addEventListener('timeupdate', () => {
+            const now = Date.now();
+            const dt = (now - lastTimestamp) / 1000;
+            lastTimestamp = now;
+
+            const curr = v.currentTime;
+            // Check loop boundary: if current time drops significantly below previous current time
+            if (curr < lastCurrentTime - 2.0 && lastCurrentTime > 7.0) {
+                loopCount++;
+                sendTelemetry('loop_boundary', `loop_${loopCount}_transition_from_${lastCurrentTime.toFixed(2)}_to_${curr.toFixed(2)}`);
+            }
+
+            if (!v.paused && dt > 0 && dt < 2.0) {
+                totalPlayAccumSec += dt;
+            }
+            lastCurrentTime = curr;
+
+            const sec = Math.floor(curr);
+            if (sec !== lastReportedSec) {
+                lastReportedSec = sec;
+                sendTelemetry('progress_tick', `sec_${sec}`);
+            }
+        });
+
+        v.addEventListener('error', (e) => {
+            sendTelemetry('error', v.error ? v.error.message : 'unknown');
+        });
+
+        // Autoplay initiation
+        window.addEventListener('DOMContentLoaded', () => {
+            v.muted = true; // muted guarantees autoplay permission
+            v.play().catch(e => {
+                sendTelemetry('autoplay_blocked', e.toString());
+            });
+        });
+    </script>
+</body>
+</html>

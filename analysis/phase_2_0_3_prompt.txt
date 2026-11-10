@@ -1,0 +1,314 @@
+<USER_REQUEST>
+# UC Browser Privacy Hardening — Phase 2.0.3: Final PATCH-01 Safety Audit
+
+## Context
+
+We have completed Phase 2.0.2 for UC Browser APK:
+
+- Package: `com.UCMobile.intl`
+- Version: `15.3.2.1408`
+- Original APK: `original/UC-Browser.apk`
+- Original SHA-256: `9d163d638b9a8dbc0d3daf5fa8b0e5e23fd2e0c91ce3e41989bc9a804fae875e`
+- Decoded workspace: `apktool-decoded/`
+- Candidate patch: Remove only the AndroidX Startup metadata entry for `com.unity3d.services.core.configuration.AdsSdkInitializer`.
+
+Phase 2.0.2 established that `AdsSdkInitializer.create()` does not directly invoke `UnityAds.initialize()`. It sets Unity client properties and attempts to install the Google Play Services Cronet provider. The TopOn adapter has a separate on-demand `UnityAds.initialize()` invocation.
+
+The previous review identified remaining evidence gaps. This phase must resolve them before PATCH-01 is authorized.
+
+## ABSOLUTE RULES
+
+1. Audit only. Do not modify the original APK, decoded manifest, Smali, resources, native libraries, or any APK files.
+2. Do not rebuild, sign, install, or patch an APK.
+3. Do not delete or disable any SDK, provider, service, initializer, or native library.
+4. Preserve TLS validation and certificate pinning. Do not use MITM interception.
+5. Do not infer execution from class presence, or transmission from serialization alone.
+6. Do not mark a requirement PASS without the underlying evidence.
+7. Preserve all previous reports. Create new reports or clearly versioned corrections.
+8. Verify the original APK SHA-256 before and after the audit.
+
+---
+
+## Task 1 — Cronet Dependency and Collateral-Impact Audit
+
+This is the highest-priority task.
+
+PATCH-01 suppresses the AndroidX Startup invocation of `AdsSdkInitializer.create()`. That method attempts:
+
+`CronetProviderInstaller.installProvider(context)`
+
+Determine whether suppressing this call could affect other application components.
+
+Search every DEX/Smali directory for:
+
+- `CronetProviderInstaller`
+- `CronetEngine`
+- `org.chromium.net`
+- `Cronet`
+- `ProviderInstaller`
+- Any other Cronet provider installation or initialization entry points.
+
+For every match, record:
+
+- Exact class and method.
+- Exact Smali file and line range.
+- Whether it is a definition, reference, invocation, or actual runtime call.
+- Calling method and caller chain, where traceable.
+- Owning SDK or subsystem.
+- Whether the component appears to depend on the provider installed by `AdsSdkInitializer`.
+
+Investigate whether Google Play Services Cronet provider installation is shared by any other SDK or application subsystem.
+
+Distinguish:
+- Cronet provider installation.
+- Cronet engine construction.
+- Actual Cronet network requests.
+- Browser networking through Chromium, UNet, OkHttp, or other independent stacks.
+
+Do not assume that because the browser uses Chromium, no other SDK uses Cronet.
+
+**Deliverable:** `analysis/patches/PATCH_01_CRONET_DEPENDENCY_AUDIT.md`
+
+Conclude with one of:
+- NO_IDENTIFIED_COLLATERAL_DEPENDENCY
+- POSSIBLE_COLLATERAL_DEPENDENCY
+- CONFIRMED_COLLATERAL_DEPENDENCY
+- INSUFFICIENT_EVIDENCE
+
+Explain the evidence for the conclusion.
+
+## Task 2 — Prove AndroidX Startup Discovery Behavior
+
+Inspect the original merged/decoded AndroidManifest.xml and the complete AndroidX Startup initialization configuration.
+
+Determine:
+
+1. Whether the Unity initializer is registered through the expected metadata entry.
+2. Whether any other manifest component or initializer can instantiate `AdsSdkInitializer`.
+3. Whether AndroidX Startup discovers initializers through any alternative route.
+4. Whether removing the single metadata entry leaves EmojiCompat, ProcessLifecycle, and WorkManager initializers registered.
+5. Whether the Startup provider itself remains registered.
+
+Provide exact manifest line references and Smali call references.
+
+Do not claim that absence of logcat output proves absence of execution.
+
+**Deliverable:** `analysis/patches/PATCH_01_STARTUP_DISCOVERY_AUDIT.md`
+
+## Task 3 — Complete the TopOn Waterfall Failure Trace
+
+Phase 2.0.2 traced:
+
+`UnityAdsATInitManager.initSDK()` → `MediationInitCallback.onFail()` → `UnityAdsATInterstitialAdapter$1.onFail()` → `ATCustomLoadListener.onAdLoadError()`.
+
+The previous report claims that AnyThink advances to the next ad network. Prove this rather than assuming it.
+
+Trace the implementation of `ATCustomLoadListener.onAdLoadError()` into the AnyThink waterfall manager.
+
+Find the exact code responsible for:
+- Marking the current network as failed.
+- Updating the waterfall state.
+- Selecting the next network.
+- Scheduling or triggering the next adapter.
+- Handling exhaustion of the waterfall.
+- Retrying or not retrying the failed network.
+
+If the complete implementation is obfuscated or unavailable, state that explicitly.
+
+Where possible, identify whether the behavior is shared across interstitial, banner, and rewarded-video adapters or differs by format.
+
+**Deliverable:** `analysis/patches/TOPON_WATERFALL_FAILURE_TRACE.md`
+
+Use these evidence classifications:
+- CALLBACK_HANDOFF_CONFIRMED
+- WATERFALL_ADVANCEMENT_STATICALLY_CONFIRMED
+- WATERFALL_ADVANCEMENT_RUNTIME_CONFIRMED
+- WATERFALL_ADVANCEMENT_UNPROVEN
+
+Do not call a callback handoff proof of waterfall progression.
+
+## Task 4 — Strengthen the DataWings Search-Query Evidence
+
+The existing report traces:
+
+Omnibox → SearchEngineHelper → navigation listener → `oi0.a.b.page` → serialization → SQLite workdb → UploadService → `track.uc.cn`.
+
+The remaining question is whether the same identifiable search event reaches the upload queue.
+
+Use a controlled test query with a unique marker, for example:
+
+`UC_PRIVACY_AUDIT_20261105_ABC123`
+
+Trace this exact query through the following stages:
+
+1. Search input and constructed URL.
+2. Navigation listener receiving the URL.
+3. Event object creation.
+4. Assignment to the `page` field.
+5. Sampling/downsampling decision.
+6. Serialization.
+7. SQLite event insertion.
+8. Upload queue selection and removal/acknowledgement, if observable.
+9. Upload destination and runtime socket evidence.
+
+Use a controlled emulator test if necessary, but do not decrypt TLS.
+
+If the database record cannot be inspected or the same event cannot be correlated with the upload operation, do not claim event-specific upload proof.
+
+Clearly distinguish:
+- STATIC_DATAFLOW_CONFIRMED
+- SERIALIZATION_CONFIRMED
+- DATABASE_EVENT_CONFIRMED
+- UPLOAD_QUEUE_SELECTION_CONFIRMED
+- DESTINATION_SOCKET_CONFIRMED
+- EVENT_SPECIFIC_WIRE_TRANSMISSION_NOT_VERIFIED
+
+Do not combine independent observations into a stronger conclusion than they support.
+
+**Deliverable:** `analysis/trackers/DATAWINGS_QUERY_EVENT_CORRELATION_AUDIT.md`
+
+## Task 5 — Reconcile Background Process and Raw Evidence
+
+The Phase 2.0.2 report claims a 602.75-second background idle test and references:
+
+`analysis/runtime/BACKGROUND_IDLE_RESULT.json`
+
+The supplied evidence package did not include this JSON.
+
+Retrieve the actual JSON from the workspace and verify:
+
+- Start and end timestamps.
+- Actual elapsed duration.
+- Every sampling timestamp.
+- Sampling interval consistency.
+- Process IDs and process count at every sample.
+- Bound service count at every sample.
+- CPU and memory measurements.
+- Crash, ANR and LMK observations.
+
+Also reconcile the following discrepancy:
+
+- Background report: four application processes, including `:DownloadService`.
+- Master readiness report: three baseline processes.
+
+Determine whether `:DownloadService` was already present in the original baseline or was created by a previous download test. Document the exact scenario and process state.
+
+Do not modify historical timestamps or fabricate missing raw data.
+
+**Deliverables:**
+- `analysis/runtime/BACKGROUND_IDLE_EVIDENCE_RECONCILIATION.md`
+- Include the original `BACKGROUND_IDLE_RESULT.json` in the final evidence package.
+
+## Task 6 — Correct PATCH-01 Verification Criteria
+
+Review `PATCH_01_FINAL_READINESS.md`.
+
+Correct any criteria that rely solely on:
+- Zero logcat lines.
+- Absence of a network socket that did not exist in the original baseline.
+- Assumptions about SDK behavior without direct evidence.
+
+Define separate checks for:
+
+A. Manifest-level suppression of AndroidX Startup discovery.
+
+B. Whether `AdsSdkInitializer.create()` is actually invoked.
+
+C. Whether Cronet provider installation is attempted through another route.
+
+D. Whether TopOn can still invoke Unity Ads initialization on-demand.
+
+E. Whether normal browser networking and essential SDK networking remain functional.
+
+F. Whether other AndroidX Startup initializers remain operational.
+
+G. Whether browser features remain functional after the candidate patch.
+
+For each check, specify:
+- Exact test procedure.
+- Expected result.
+- Evidence artifact.
+- Failure condition.
+- Whether the check is static or runtime.
+
+Do not require the complete absence of every Unity-related log line: the TopOn on-demand path remains present in the original code.
+
+**Deliverable:** `analysis/patches/PATCH_01_VERIFICATION_PROTOCOL_V2.md`
+
+## Task 7 — Evidence Package Completeness
+
+Create a manifest listing every report and raw artifact referenced by the Phase 2 readiness documents.
+
+Identify:
+- Present files.
+- Missing files.
+- Referenced but outdated files.
+- Files that contain only summaries rather than raw evidence.
+
+Include at minimum:
+- Original APK hash evidence.
+- Background idle JSON.
+- Foreground idle JSON.
+- Updated feature test matrix.
+- Updated network evidence.
+- Unity initializer audit.
+- Cronet dependency audit.
+- TopOn waterfall trace.
+- DataWings query correlation audit.
+- PATCH-01 scope and limitations.
+- PATCH-01 verification protocol.
+
+Do not silently claim a raw artifact is available when only its Markdown summary is present.
+
+**Deliverable:** `analysis/PHASE_2_0_3_EVIDENCE_PACKAGE_MANIFEST.md`
+
+## Task 8 — Final Independent Go / No-Go Recommendation
+
+Create:
+
+`analysis/patches/PATCH_01_PHASE_2_0_3_FINAL_DECISION.md`
+
+Evaluate PATCH-01 against:
+
+1. Exactness of the proposed one-line manifest modification.
+2. AndroidX Startup discovery behavior.
+3. Cronet collateral-dependency risk.
+4. TopOn on-demand Unity initialization.
+5. TopOn failure handling.
+6. Browser networking dependencies.
+7. Regression-test completeness.
+8. Evidence quality and reproducibility.
+9. Rollback readiness.
+
+Use one final decision:
+
+- GO_FOR_CONTROLLED_CANARY
+- CONDITIONAL_GO
+- NO_GO
+- INSUFFICIENT_EVIDENCE
+
+A GO decision only authorizes a separate controlled canary phase. It does not authorize removing other advertising SDKs, telemetry systems, providers, services, or native libraries.
+
+If any critical dependency remains unresolved, choose NO_GO or INSUFFICIENT_EVIDENCE.
+
+---
+
+## Final response requirements
+
+Return:
+
+1. A concise summary of new findings.
+2. A table of each task with PASS / PARTIAL / FAIL.
+3. The Cronet dependency conclusion.
+4. The actual TopOn waterfall conclusion.
+5. The exact DataWings evidence level.
+6. The background process-count reconciliation.
+7. Missing evidence artifacts.
+8. Final PATCH-01 decision and reasons.
+9. Original APK SHA-256 before and after the audit.
+
+**STOP after producing the reports. Do not modify or rebuild the APK. Wait for explicit authorization.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-05T18:51:04+05:30.
+</ADDITIONAL_METADATA>

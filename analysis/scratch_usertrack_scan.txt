@@ -1,0 +1,125 @@
+
+=== call_nq_g_a (5 hits) ===
+smali_classes7/com/uc/browser/shortcut/uninstall/UninstallQuestionnaireWindow.smali:2174: invoke-virtual {v3, v1, v5, v4}, Lnq/g;->a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+smali_classes7/lr/e.smali:1084: invoke-virtual {v2, v10, v8, v6}, Lnq/g;->a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+smali_classes7/lr/e.smali:1457: invoke-virtual {v3, v10, v2, v6}, Lnq/g;->a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+smali_classes7/lr/e.smali:1638: invoke-virtual {v2, v14, v6, v3}, Lnq/g;->a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+smali_classes7/nq/g.smali:249: invoke-virtual {p0, v0, p1, p2}, Lnq/g;->a(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+
+=== call_nq_g_b (8 hits) ===
+smali/com/UCMobile/model/j.smali:286: invoke-virtual {p1, p2, p4}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes2/a2/a.smali:556: invoke-virtual {v0, v3, v2}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes2/a2/a.smali:1218: invoke-virtual {v2, v3, v0}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/eg0/d.smali:277: invoke-virtual {v10, v11, v5}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/eg0/d.smali:317: invoke-virtual {v10, v2, v3}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/eg0/d.smali:564: invoke-virtual {v10, v1, v4}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/og0/d0.smali:739: invoke-virtual {v3, v5, p1}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/yr/c.smali:1231: invoke-virtual {p1, p0, v0}, Lnq/g;->b(Ljava/lang/String;Ljava/util/HashMap;)V
+
+=== call_nq_g_c (8 hits) ===
+smali_classes7/cc0/a.smali:219: invoke-virtual/range {v2 .. v8}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/cc0/a.smali:399: invoke-virtual/range {v0 .. v6}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/com/uc/browser/anr/b.smali:533: invoke-virtual/range {v0 .. v6}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/fs/f.smali:289: invoke-virtual/range {v3 .. v9}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/ge0/k.smali:4036: invoke-virtual/range {v20 .. v26}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/nc0/b.smali:209: invoke-virtual/range {v1 .. v7}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/oe0/e.smali:974: invoke-virtual/range {v14 .. v20}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes7/vr/f1.smali:1856: invoke-virtual/range {v2 .. v8}, Lnq/g;->c(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/HashMap;)V
+
+=== call_nq_g_d (2 hits) ===
+smali_classes7/com/uc/business/vnet/util/l.smali:3374: invoke-virtual/range {v0 .. v7}, Lnq/g;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+smali_classes7/lr/e.smali:1164: invoke-virtual/range {v14 .. v21}, Lnq/g;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+
+=== call_nq_g_e (2 hits) ===
+smali_classes7/nq/g.smali:610: invoke-virtual {p0, p1, v0}, Lnq/g;->e(Lrq/c;Ljava/util/HashMap;)V
+smali_classes7/qc0/g.smali:120: invoke-virtual {v1, p0, v0}, Lnq/g;->e(Lrq/c;Ljava/util/HashMap;)V
+
+=== call_nq_g_f (2 hits) ===
+smali_classes7/qc0/g.smali:371: invoke-virtual {v0, v4, v1}, Lnq/g;->f(Lrq/c;[Ljava/lang/String;)V
+smali_classes7/vu/b.smali:602: invoke-virtual {v1, v0, v2}, Lnq/g;->f(Lrq/c;[Ljava/lang/String;)V
+
+=== call_nq_g_g (9 hits) ===
+smali/com/UCMobile/model/b.smali:688: invoke-static {v2}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/ae0/u.smali:136: invoke-static {v2}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/com/uc/business/udrive/upload/a.smali:1064: invoke-static {p1}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/ne0/c.smali:928: invoke-static {p3}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/t10/a.smali:618: invoke-static {v3}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/vr/d1.smali:1293: invoke-static {v5}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/vr/d1.smali:1433: invoke-static {v2}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/vr/v.smali:50: invoke-static {p1}, Lnq/g;->g(Ljava/util/HashMap;)V
+smali_classes7/vr/x.smali:533: invoke-static {p0}, Lnq/g;->g(Ljava/util/HashMap;)V
+
+=== call_UTTracker_send (21 hits) ===
+smali_classes7/aj0/b.smali:625: invoke-virtual {v3, v4}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes7/nq/b.smali:128: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes7/qc0/h.smali:128: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3011: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3067: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAnalytics.smali:3134: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTAppLaunch.smali:304: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTEventTracker.smali:588: invoke-virtual {v0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTEventTracker.smali:892: invoke-virtual {v0, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:1804: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2094: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2939: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTHybridHelper.smali:3491: invoke-virtual {p2, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTMI1010_2001Event.smali:188: invoke-virtual {p1, p2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTPageHitHelper.smali:7833: invoke-virtual {v9, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTSystemLaunch.smali:130: invoke-virtual {v0, v1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker$1.smali:11: value = Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/anti_cheat/AntiCheatTracker.smali:438: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/crashhandler/UTMiniCrashHandler.smali:501: invoke-virtual {v1, v2}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/exposure/TrackerFrameLayout.smali:2346: invoke-virtual {p0, p1}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/scene/UTSceneTracker.smali:372: invoke-virtual {p1, v0}, Lcom/ut/mini/UTTracker;->send(Ljava/util/Map;)V
+
+=== call_getDefaultTracker (44 hits) ===
+smali_classes7/aj0/b.smali:609: invoke-virtual {v3}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/aj0/b.smali:863: invoke-virtual {v3}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/aj0/b.smali:935: invoke-virtual {v3}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:36: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:64: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:92: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:120: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:148: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:176: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:204: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:232: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/nq/b.smali:260: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:36: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:64: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:92: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:120: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:148: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:176: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:204: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:232: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes7/qc0/h.smali:260: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTAnalytics.smali:3003: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTAnalytics.smali:3059: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTAnalytics.smali:3089: invoke-virtual {p0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTAppLaunch.smali:288: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTEventTracker.smali:572: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTEventTracker.smali:884: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTHybridHelper.smali:1784: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2074: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTHybridHelper.smali:2868: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTHybridHelper.smali:3426: invoke-virtual {p2}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTHybridHelper.smali:4740: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTMI1010_2001Event.smali:168: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTPageHitHelper.smali:5597: invoke-virtual {v2}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTPageHitHelper.smali:6099: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTPageHitHelper.smali:7991: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/UTSystemLaunch.smali:114: invoke-virtual {v0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/anti_cheat/AntiCheatTracker.smali:422: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/core/WVUserTrack.smali:402: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/core/WVUserTrack.smali:468: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/crashhandler/UTMiniCrashHandler.smali:481: invoke-virtual {v1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/exposure/TrackerFrameLayout.smali:2330: invoke-virtual {p0}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/mtop/UTMtopConfigExtend$1.smali:127: invoke-virtual {p3}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+smali_classes8/com/ut/mini/scene/UTSceneTracker.smali:356: invoke-virtual {p1}, Lcom/ut/mini/UTAnalytics;->getDefaultTracker()Lcom/ut/mini/UTTracker;
+
+=== call_getTracker (0 hits) ===
+
+=== call_transferLog (2 hits) ===
+smali_classes8/com/ut/mini/RepeatExposureQueueMgr.smali:883: invoke-virtual {v3, v1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V
+smali_classes8/com/ut/mini/UTTracker.smali:1567: invoke-virtual {p2, p1}, Lcom/ut/mini/UTAnalytics;->transferLog(Ljava/util/Map;)V

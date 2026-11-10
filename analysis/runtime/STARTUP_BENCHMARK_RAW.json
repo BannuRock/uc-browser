@@ -1,0 +1,282 @@
+{
+  "timestamp": "2026-11-05T20:44:46.452300",
+  "device": "emulator-5554",
+  "model": "sdk_gphone64_x86_64",
+  "api": "36",
+  "target_component": "com.UCMobile.intl/com.UCMobile.main.UCMobile",
+  "canary": {
+    "init_run": {
+      "TotalTime": "4945",
+      "WaitTime": "4948",
+      "LaunchState": "COLD",
+      "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+      "has_crash": false
+    },
+    "trials": [
+      {
+        "trial_number": 1,
+        "TotalTime": "5439",
+        "WaitTime": "5457",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 2,
+        "TotalTime": "5204",
+        "WaitTime": "5311",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 3,
+        "TotalTime": "4486",
+        "WaitTime": "4503",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 4,
+        "TotalTime": "4708",
+        "WaitTime": "4716",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 5,
+        "TotalTime": "5104",
+        "WaitTime": "5125",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 6,
+        "TotalTime": "4279",
+        "WaitTime": "4288",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 7,
+        "TotalTime": "5243",
+        "WaitTime": "5303",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 8,
+        "TotalTime": "4923",
+        "WaitTime": "4929",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 9,
+        "TotalTime": "5101",
+        "WaitTime": "5112",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      },
+      {
+        "trial_number": 10,
+        "TotalTime": "5103",
+        "WaitTime": "5215",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "has_crash": false
+      }
+    ]
+  },
+  "original": {
+    "init_run": {
+      "raw_duration_sec": 6.984,
+      "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+      "Status": "ok",
+      "LaunchState": "COLD",
+      "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+      "TotalTime": "6773",
+      "WaitTime": "6836",
+      "has_crash": false,
+      "pids": [
+        "u0_a231      19843   542   52306120 327576 0                   0 R com.UCMobile.intl",
+        "u0_a231      19928   542   51873572 239088 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+      ]
+    },
+    "trials": [
+      {
+        "raw_duration_sec": 5.418,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "5320",
+        "WaitTime": "5322",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      20217   542   52438580 340696 0                   0 S com.UCMobile.intl",
+          "u0_a231      20293   542   52081412 255584 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 1
+      },
+      {
+        "raw_duration_sec": 4.215,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4079",
+        "WaitTime": "4113",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      20506   542   52377212 317492 0                   0 R com.UCMobile.intl",
+          "u0_a231      20578   542   51766328 223376 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 2
+      },
+      {
+        "raw_duration_sec": 4.808,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4699",
+        "WaitTime": "4708",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      20772   542   52418332 307200 0                   0 S com.UCMobile.intl",
+          "u0_a231      20844   542   51984980 236804 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 3
+      },
+      {
+        "raw_duration_sec": 4.733,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4641",
+        "WaitTime": "4661",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      21042   542   52301908 318836 0                   0 R com.UCMobile.intl",
+          "u0_a231      21111   542   51895468 224828 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 4
+      },
+      {
+        "raw_duration_sec": 4.354,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4210",
+        "WaitTime": "4217",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      21303   542   52363032 327944 0                   0 S com.UCMobile.intl",
+          "u0_a231      21376   542   51920756 232196 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 5
+      },
+      {
+        "raw_duration_sec": 4.222,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4107",
+        "WaitTime": "4143",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      21573   542   52187356 317360 0                   0 R com.UCMobile.intl",
+          "u0_a231      21647   542   51947576 230476 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 6
+      },
+      {
+        "raw_duration_sec": 4.886,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4770",
+        "WaitTime": "4773",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      21847   542   52302776 311112 0                   0 S com.UCMobile.intl",
+          "u0_a231      21918   542   51932700 234780 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 7
+      },
+      {
+        "raw_duration_sec": 4.263,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4174",
+        "WaitTime": "4180",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      22123   542   52367632 327988 0                   0 S com.UCMobile.intl",
+          "u0_a231      22192   542   51690192 219648 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 8
+      },
+      {
+        "raw_duration_sec": 5.461,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "5364",
+        "WaitTime": "5378",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      22389   542   52314460 309872 0                   0 S com.UCMobile.intl",
+          "u0_a231      22460   542   52088552 248356 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 9
+      },
+      {
+        "raw_duration_sec": 4.95,
+        "Starting": "Intent { cmp=com.UCMobile.intl/com.UCMobile.main.UCMobile }",
+        "Status": "ok",
+        "LaunchState": "COLD",
+        "Activity": "com.UCMobile.intl/com.uc.browser.InnerUCMobile",
+        "TotalTime": "4738",
+        "WaitTime": "4865",
+        "has_crash": false,
+        "pids": [
+          "u0_a231      22674   542   52450508 335896 0                   0 R com.UCMobile.intl",
+          "u0_a231      22751   542   51902208 241960 0                   0 S com.UCMobile.intl:RemoteBackgroundProcess"
+        ],
+        "trial_number": 10
+      }
+    ]
+  },
+  "canary_stats": {
+    "count": 10,
+    "min": 4279,
+    "max": 5439,
+    "mean": 4959.0,
+    "median": 5102.0,
+    "stdev": 362.62
+  },
+  "original_stats": {
+    "count": 10,
+    "min": 4079,
+    "max": 5364,
+    "mean": 4610.2,
+    "median": 4670.0,
+    "stdev": 472.41
+  }
+}

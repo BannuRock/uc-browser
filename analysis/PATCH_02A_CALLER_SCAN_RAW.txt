@@ -1,0 +1,173 @@
+=== EXHAUSTIVE CALLER SCAN RAW OUTPUT ===
+Target Method: ->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+Workspace: canary/PATCH-02A/workspace
+Scan Timestamp: 2026-11-09 12:30:39
+DEX Directories: smali, smali_classes2, smali_classes3, smali_classes4, smali_classes5, smali_classes6, smali_classes7, smali_classes8, smali_classes9
+==================================================
+
+MATCH #1:
+File: smali_classes7/ah0/d0.smali:2513
+Invocation: invoke-virtual {v7, v10, v8, v0, v9}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+Context:
+    
+        .line 1196
+        const/4 v9, 0x1
+    
+        .line 1197
+        invoke-virtual {v7, v10, v8, v0, v9}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+    
+        .line 1198
+        .line 1199
+        .line 1200
+        const-string v0, "dwsnormal"
+--------------------------------------------------
+MATCH #2:
+File: smali_classes7/ah0/d0.smali:2614
+Invocation: invoke-virtual {v7, v1, v8, v0, v2}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+Context:
+    
+        .line 1253
+        const/4 v8, 0x0
+    
+        .line 1254
+        invoke-virtual {v7, v1, v8, v0, v2}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+    
+        .line 1255
+        .line 1256
+        .line 1257
+        :pswitch_12
+--------------------------------------------------
+MATCH #3:
+File: smali_classes7/com/uc/base/wa/adapter/WaApplication.smali:640
+Invocation: invoke-virtual {v0, p1, p2}, Lcom/uc/datawings/upload/c;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+Context:
+        .line 1
+        sget-object v0, Lcom/uc/base/wa/adapter/WaApplication;->f:Lmr/f;
+    
+        .line 2
+        .line 3
+        invoke-virtual {v0, p1, p2}, Lcom/uc/datawings/upload/c;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+    
+        .line 4
+        .line 5
+        .line 6
+        move-result-object p1
+--------------------------------------------------
+MATCH #4:
+File: smali_classes7/com/uc/datawings/e.smali:265
+Invocation: invoke-super {p0, p1, p2}, Lcom/uc/datawings/upload/c;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+Context:
+        :goto_0
+        return-object p1
+    
+        .line 56
+        :cond_3
+        invoke-super {p0, p1, p2}, Lcom/uc/datawings/upload/c;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+    
+        .line 57
+        .line 58
+        .line 59
+        move-result-object p1
+--------------------------------------------------
+MATCH #5:
+File: smali_classes7/com/uc/datawings/match/MatcherHelper.smali:804
+Invocation: invoke-static {p0}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+Context:
+        .line 18
+        if-ne v0, v1, :cond_0
+    
+        .line 19
+        .line 20
+        invoke-static {p0}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+    
+        .line 21
+        .line 22
+        .line 23
+        :cond_0
+--------------------------------------------------
+MATCH #6:
+File: smali_classes7/com/uc/datawings/upload/b.smali:148
+Invocation: invoke-static {v1}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+Context:
+        .line 44
+        if-ne v4, v5, :cond_2
+    
+        .line 45
+        .line 46
+        invoke-static {v1}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+    
+        .line 47
+        .line 48
+        .line 49
+        :cond_2
+--------------------------------------------------
+MATCH #7:
+File: smali_classes7/com/uc/datawings/upload/RequestManager$a.smali:622
+Invocation: invoke-virtual {v7, v1, v6}, Lcom/uc/datawings/upload/RequestAdapter;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+Context:
+        .line 253
+        iget-object v7, v0, Lcom/uc/datawings/upload/RequestManager;->b:Lcom/uc/datawings/upload/RequestAdapter;
+    
+        .line 254
+        .line 255
+        invoke-virtual {v7, v1, v6}, Lcom/uc/datawings/upload/RequestAdapter;->c(Ljava/lang/String;[B)Lcom/uc/datawings/DataWingsEnv$a$b;
+    
+        .line 256
+        .line 257
+        .line 258
+        move-result-object v11
+--------------------------------------------------
+MATCH #8:
+File: smali_classes7/lr/e.smali:4216
+Invocation: invoke-virtual {v2, v0, v7, v1, v15}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+Context:
+        .line 1186
+        .line 1187
+        const/4 v15, 0x0
+    
+        .line 1188
+        invoke-virtual {v2, v0, v7, v1, v15}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+    
+        .line 1189
+        .line 1190
+        .line 1191
+        if-eqz v8, :cond_3b
+--------------------------------------------------
+MATCH #9:
+File: smali_classes7/pi0/c.smali:549
+Invocation: invoke-static {p0}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+Context:
+        goto :goto_2
+    
+        .line 15
+        :cond_0
+        :try_start_0
+        invoke-static {p0}, Lcom/uc/datawings/match/MatcherHelper;->c(Lcom/uc/datawings/DataWingsEnv;)[B
+    
+        .line 16
+        .line 17
+        .line 18
+        move-result-object v4
+--------------------------------------------------
+MATCH #10:
+File: smali_classes7/vg0/h0.smali:581
+Invocation: invoke-virtual {v1, v0, v4, v5, v11}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+Context:
+        .line 185
+        .line 186
+        const/4 v11, 0x1
+    
+        .line 187
+        invoke-virtual {v1, v0, v4, v5, v11}, Lcom/uc/datawings/DataWings;->c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+    
+        .line 188
+        .line 189
+        .line 190
+        return-void
+--------------------------------------------------
+
+SUMMARY:
+Total DEX Directories Scanned: 9
+Total Smali Files Scanned: 95629
+Total Call Sites Found: 10
+Scan Duration: 1723.73 seconds

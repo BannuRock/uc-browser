@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "found_file": null,
+  "dev_size": null,
+  "expected_size": 1024,
+  "dev_sha": null,
+  "expected_sha": "2c152daeee5666590a467e354fc4ce0c4b24697e75816cc1afecd91701027140",
+  "sha_match": false,
+  "persisted_across_restart": false,
+  "screenshots": [
+    "analysis/screenshots/p03a_dl_init.png",
+    "analysis/screenshots/p03a_dl_prompt.png",
+    "analysis/screenshots/p03a_dl_after.png"
+  ]
+}

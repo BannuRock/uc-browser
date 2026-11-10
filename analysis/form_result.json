@@ -1,0 +1,15 @@
+{
+  "query": {
+    "status": [
+      "submitted"
+    ],
+    "user": [
+      "privacy_user_03a"
+    ],
+    "comment": [
+      "Test form input data for PATCH-03A"
+    ]
+  },
+  "user": "privacy_user_03a",
+  "comment": "Test form input data for PATCH-03A"
+}

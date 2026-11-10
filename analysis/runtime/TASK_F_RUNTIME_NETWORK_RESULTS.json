@@ -1,0 +1,2325 @@
+{
+  "target_package": "com.UCMobile.intl",
+  "target_uid": "10234",
+  "start_time": "2026-11-05 22:24:14",
+  "scenarios": {
+    "1_fresh_launch": {
+      "duration_s": 10.71,
+      "processes": [
+        {
+          "pid": "9503",
+          "name": "com.UCMobile.intl"
+        },
+        {
+          "pid": "9572",
+          "name": "com.UCMobile.intl:RemoteBackgroundProcess"
+        },
+        {
+          "pid": "9746",
+          "name": "com.UCMobile.intl:resident"
+        }
+      ],
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "SYN_SENT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "ESTABLISHED",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "2_five_minute_idle": {
+      "duration_s": 300.65,
+      "snapshots": [
+        {
+          "elapsed_s": 60,
+          "sockets_count": 15,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:58324",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1289888"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:53126",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "inode": "1295862"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:39062",
+              "remote": "47.246.167.138:443",
+              "state": "ESTABLISHED",
+              "inode": "1295853"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36654",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1287666"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:35100",
+              "remote": "47.246.165.133:443",
+              "state": "ESTABLISHED",
+              "inode": "1291549"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:59456",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1295859"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:43546",
+              "remote": "168.235.205.6:443",
+              "state": "ESTABLISHED",
+              "inode": "1295848"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36046",
+              "remote": "168.235.206.11:443",
+              "state": "ESTABLISHED",
+              "inode": "1293730"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:43534",
+              "remote": "168.235.205.6:443",
+              "state": "ESTABLISHED",
+              "inode": "1295846"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:48950",
+              "remote": "47.246.165.151:443",
+              "state": "ESTABLISHED",
+              "inode": "1295860"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:43554",
+              "remote": "168.235.205.6:443",
+              "state": "ESTABLISHED",
+              "inode": "1295849"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:42972",
+              "remote": "[::ffff:163.181.87.50]:80",
+              "state": "ESTABLISHED",
+              "inode": "1293711"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:35074",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "ESTABLISHED",
+              "inode": "1297564"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:38932",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1291542"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:58670",
+              "remote": "[::ffff:157.185.189.158]:443",
+              "state": "ESTABLISHED",
+              "inode": "1289838"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 120,
+          "sockets_count": 15,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:58324",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1289888"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:37144",
+              "remote": "47.246.165.152:443",
+              "state": "ESTABLISHED",
+              "inode": "1313069"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41732",
+              "remote": "163.181.87.50:80",
+              "state": "ESTABLISHED",
+              "inode": "1313056"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36654",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1287666"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:35100",
+              "remote": "47.246.165.133:443",
+              "state": "ESTABLISHED",
+              "inode": "1291549"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41848",
+              "remote": "168.235.206.11:443",
+              "state": "ESTABLISHED",
+              "inode": "1304575"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:47204",
+              "remote": "47.246.165.151:443",
+              "state": "ESTABLISHED",
+              "inode": "1313053"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36448",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "inode": "1313054"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49292",
+              "remote": "168.235.205.6:443",
+              "state": "ESTABLISHED",
+              "inode": "1313058"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49334",
+              "remote": "168.235.205.6:443",
+              "state": "ESTABLISHED",
+              "inode": "1304576"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:42972",
+              "remote": "[::ffff:163.181.87.50]:80",
+              "state": "ESTABLISHED",
+              "inode": "1293711"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:35074",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1297564"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:60732",
+              "remote": "[::ffff:47.246.165.228]:443",
+              "state": "ESTABLISHED",
+              "inode": "1308684"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:38932",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1291542"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:58670",
+              "remote": "[::ffff:157.185.189.158]:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1289838"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 180,
+          "sockets_count": 15,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:58324",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1289888"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:37144",
+              "remote": "47.246.165.152:443",
+              "state": "ESTABLISHED",
+              "inode": "1313069"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41732",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1313056"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36654",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1287666"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:35100",
+              "remote": "47.246.165.133:443",
+              "state": "ESTABLISHED",
+              "inode": "1291549"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41848",
+              "remote": "168.235.206.11:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304575"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:47204",
+              "remote": "47.246.165.151:443",
+              "state": "ESTABLISHED",
+              "inode": "1313053"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36448",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "inode": "1313054"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49292",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1313058"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49334",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304576"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:42972",
+              "remote": "[::ffff:163.181.87.50]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1293711"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:35074",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1297564"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:60732",
+              "remote": "[::ffff:47.246.165.228]:443",
+              "state": "ESTABLISHED",
+              "inode": "1308684"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:38932",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1291542"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:58670",
+              "remote": "[::ffff:157.185.189.158]:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1289838"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 240,
+          "sockets_count": 12,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:58324",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1289888"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41732",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1313056"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36654",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1287666"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41848",
+              "remote": "168.235.206.11:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304575"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36448",
+              "remote": "168.235.206.6:80",
+              "state": "ESTABLISHED",
+              "inode": "1313054"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49292",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1313058"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49334",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304576"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:42972",
+              "remote": "[::ffff:163.181.87.50]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1293711"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:35074",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1297564"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:60732",
+              "remote": "[::ffff:47.246.165.228]:443",
+              "state": "ESTABLISHED",
+              "inode": "1308684"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:38932",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1291542"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:58670",
+              "remote": "[::ffff:157.185.189.158]:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1289838"
+            }
+          ]
+        },
+        {
+          "elapsed_s": 300,
+          "sockets_count": 11,
+          "sockets": [
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:58324",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1289888"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41732",
+              "remote": "163.181.87.50:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1313056"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:36654",
+              "remote": "168.235.206.6:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1287666"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:41848",
+              "remote": "168.235.206.11:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304575"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49292",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1313058"
+            },
+            {
+              "proto": "TCP",
+              "local": "10.0.2.16:49334",
+              "remote": "168.235.205.6:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1304576"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:42972",
+              "remote": "[::ffff:163.181.87.50]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1293711"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:35074",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1297564"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:60732",
+              "remote": "[::ffff:47.246.165.228]:443",
+              "state": "ESTABLISHED",
+              "inode": "1308684"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:38932",
+              "remote": "[::ffff:157.185.188.1]:80",
+              "state": "CLOSE_WAIT",
+              "inode": "1291542"
+            },
+            {
+              "proto": "TCP6",
+              "local": "[::ffff:10.0.2.16]:58670",
+              "remote": "[::ffff:157.185.189.158]:443",
+              "state": "CLOSE_WAIT",
+              "inode": "1289838"
+            }
+          ]
+        }
+      ],
+      "final_sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:41732",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1313056"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:41848",
+          "remote": "168.235.206.11:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1304575"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49292",
+          "remote": "168.235.205.6:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1313058"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49334",
+          "remote": "168.235.205.6:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1304576"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:42972",
+          "remote": "[::ffff:163.181.87.50]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1293711"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:35074",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1297564"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "3_synthetic_search": {
+      "query": "privacy+audit+synthetic+token+12345",
+      "search_url": "https://www.google.com/search?q=privacy+audit+synthetic+token+12345",
+      "duration_s": 12.36,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:52926",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1337297"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "ESTABLISHED",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:52920",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1337281"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:52916",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1337278"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42060",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1338713"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:42972",
+          "remote": "[::ffff:163.181.87.50]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1293711"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:35074",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1297564"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "4_local_navigation": {
+      "url": "http://10.0.2.2:8899/tab1_page.html",
+      "duration_s": 8.48,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51346",
+          "remote": "47.246.165.151:443",
+          "state": "ESTABLISHED",
+          "inode": "1341547"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:57700",
+          "remote": "23.63.84.186:443",
+          "state": "ESTABLISHED",
+          "inode": "1340540"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53796",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1338915"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37634",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1340593"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37596",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331725"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "ESTABLISHED",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51884",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "inode": "1338897"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49184",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "inode": "1331767"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:57694",
+          "remote": "23.63.84.186:443",
+          "state": "ESTABLISHED",
+          "inode": "1340533"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53264",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1331788"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54554",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1340505"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37624",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331742"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51898",
+          "remote": "192.179.20.94:443",
+          "state": "ESTABLISHED",
+          "inode": "1340598"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37630",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1338888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53810",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1331777"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35408",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "inode": "1331703"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53278",
+          "remote": "157.185.189.158:443",
+          "state": "SYN_SENT",
+          "inode": "1331793"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53252",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1331783"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60806",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1341496"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60808",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1331684"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54584",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1338865"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:35074",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1297564"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "5_external_navigation": {
+      "url": "http://example.com",
+      "duration_s": 10.44,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:46102",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "inode": "1341617"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51346",
+          "remote": "47.246.165.151:443",
+          "state": "ESTABLISHED",
+          "inode": "1341547"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:57700",
+          "remote": "23.63.84.186:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1340540"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53796",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1338915"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37634",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1340593"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37596",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331725"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51884",
+          "remote": "192.179.20.94:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1338897"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49184",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "inode": "1331767"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:57694",
+          "remote": "23.63.84.186:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1340533"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54554",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1340505"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51624",
+          "remote": "47.246.165.133:443",
+          "state": "ESTABLISHED",
+          "inode": "1338949"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36602",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "inode": "1341611"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37624",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331742"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51898",
+          "remote": "192.179.20.94:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1340598"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37630",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1338888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60716",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "inode": "1331826"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53810",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1331777"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60720",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "inode": "1341605"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53278",
+          "remote": "157.185.189.158:443",
+          "state": "ESTABLISHED",
+          "inode": "1331793"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60806",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1341496"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60808",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1331684"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54584",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1338865"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:35074",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1297564"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "6_video_playback": {
+      "url": "http://10.0.2.2:8899/video_test.html",
+      "duration_s": 15.34,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:46102",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "inode": "1341617"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35084",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "inode": "1332175"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51346",
+          "remote": "47.246.165.151:443",
+          "state": "ESTABLISHED",
+          "inode": "1341547"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53796",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1338915"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37634",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1340593"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37596",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331725"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35834",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "inode": "1347159"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49184",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "inode": "1331767"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35094",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "inode": "1345729"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54554",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1340505"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51624",
+          "remote": "47.246.165.133:443",
+          "state": "ESTABLISHED",
+          "inode": "1338949"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36602",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "inode": "1341611"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37624",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331742"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37630",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1338888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60716",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "inode": "1331826"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53810",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1331777"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60808",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1331684"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54584",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1338865"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:35074",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1297564"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "7_file_download": {
+      "url": "http://10.0.2.2:8899/test_download.bin",
+      "duration_s": 10.47,
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:46102",
+          "remote": "157.185.188.1:80",
+          "state": "ESTABLISHED",
+          "inode": "1341617"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51346",
+          "remote": "47.246.165.151:443",
+          "state": "ESTABLISHED",
+          "inode": "1341547"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53796",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1338915"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37634",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1340593"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37596",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331725"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51656",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "inode": "1344084"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35834",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "inode": "1347159"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49184",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "inode": "1331767"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54554",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1340505"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51666",
+          "remote": "10.0.2.2:8895",
+          "state": "SYN_SENT",
+          "inode": "1347240"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51624",
+          "remote": "47.246.165.133:443",
+          "state": "ESTABLISHED",
+          "inode": "1338949"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37624",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331742"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37630",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1338888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60716",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "inode": "1331826"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53810",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1331777"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60808",
+          "remote": "47.113.64.200:80",
+          "state": "ESTABLISHED",
+          "inode": "1331684"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54584",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1338865"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "8_background_transition": {
+      "duration_s": 30.6,
+      "processes": [
+        {
+          "pid": "9503",
+          "name": "com.UCMobile.intl"
+        },
+        {
+          "pid": "9572",
+          "name": "com.UCMobile.intl:RemoteBackgroundProcess"
+        },
+        {
+          "pid": "9746",
+          "name": "com.UCMobile.intl:resident"
+        },
+        {
+          "pid": "10018",
+          "name": "com.UCMobile.intl"
+        },
+        {
+          "pid": "10027",
+          "name": "com.UCMobile.intl"
+        }
+      ],
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40606",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338754"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:46102",
+          "remote": "157.185.188.1:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1341617"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51346",
+          "remote": "47.246.165.151:443",
+          "state": "ESTABLISHED",
+          "inode": "1341547"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58324",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1289888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53796",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1338915"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37634",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1340593"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37596",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331725"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:42054",
+          "remote": "142.251.156.119:443",
+          "state": "ESTABLISHED",
+          "inode": "1337228"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44122",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337265"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60068",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1337183"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:35834",
+          "remote": "157.185.189.158:80",
+          "state": "ESTABLISHED",
+          "inode": "1347159"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58322",
+          "remote": "163.181.87.50:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1337189"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44034",
+          "remote": "47.246.165.150:443",
+          "state": "ESTABLISHED",
+          "inode": "1337207"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44120",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1338763"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60040",
+          "remote": "47.246.110.142:443",
+          "state": "ESTABLISHED",
+          "inode": "1337206"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49526",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340428"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49184",
+          "remote": "192.178.211.155:443",
+          "state": "ESTABLISHED",
+          "inode": "1331767"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:36654",
+          "remote": "168.235.206.6:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1287666"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49518",
+          "remote": "142.251.150.7:443",
+          "state": "ESTABLISHED",
+          "inode": "1340423"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:38538",
+          "remote": "142.250.143.157:443",
+          "state": "ESTABLISHED",
+          "inode": "1331556"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54554",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1340505"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51624",
+          "remote": "47.246.165.133:443",
+          "state": "ESTABLISHED",
+          "inode": "1338949"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37624",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1331742"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:37630",
+          "remote": "157.185.188.1:443",
+          "state": "ESTABLISHED",
+          "inode": "1338888"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40642",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1337309"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60716",
+          "remote": "172.66.147.243:80",
+          "state": "ESTABLISHED",
+          "inode": "1331826"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:51136",
+          "remote": "172.217.119.4:443",
+          "state": "ESTABLISHED",
+          "inode": "1337306"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:53810",
+          "remote": "142.250.206.174:443",
+          "state": "ESTABLISHED",
+          "inode": "1331777"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:58222",
+          "remote": "142.250.206.138:443",
+          "state": "ESTABLISHED",
+          "inode": "1340393"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:60808",
+          "remote": "47.113.64.200:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1331684"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:40656",
+          "remote": "172.217.160.67:443",
+          "state": "ESTABLISHED",
+          "inode": "1338789"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:54584",
+          "remote": "47.113.64.200:443",
+          "state": "ESTABLISHED",
+          "inode": "1338865"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:44126",
+          "remote": "142.251.126.97:443",
+          "state": "ESTABLISHED",
+          "inode": "1337268"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:60732",
+          "remote": "[::ffff:47.246.165.228]:443",
+          "state": "ESTABLISHED",
+          "inode": "1308684"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:38932",
+          "remote": "[::ffff:157.185.188.1]:80",
+          "state": "CLOSE_WAIT",
+          "inode": "1291542"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:58670",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "CLOSE_WAIT",
+          "inode": "1289838"
+        }
+      ]
+    },
+    "9_restart": {
+      "duration_s": 13.64,
+      "processes": [
+        {
+          "pid": "10808",
+          "name": "com.UCMobile.intl"
+        },
+        {
+          "pid": "10881",
+          "name": "com.UCMobile.intl:RemoteBackgroundProcess"
+        },
+        {
+          "pid": "11057",
+          "name": "com.UCMobile.intl:resident"
+        }
+      ],
+      "sockets": [
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:43804",
+          "remote": "47.246.165.133:443",
+          "state": "ESTABLISHED",
+          "inode": "1348254"
+        },
+        {
+          "proto": "TCP",
+          "local": "10.0.2.16:49692",
+          "remote": "168.235.206.6:80",
+          "state": "ESTABLISHED",
+          "inode": "1348154"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:46188",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "ESTABLISHED",
+          "inode": "1348138"
+        },
+        {
+          "proto": "TCP6",
+          "local": "[::ffff:10.0.2.16]:46206",
+          "remote": "[::ffff:157.185.189.158]:443",
+          "state": "SYN_SENT",
+          "inode": "1348246"
+        }
+      ]
+    }
+  },
+  "end_time": "2026-11-05 22:31:10"
+}

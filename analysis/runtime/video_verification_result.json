@@ -1,0 +1,15 @@
+{
+  "subtest": "Video Playback",
+  "video_element_created": false,
+  "playback_began": false,
+  "playback_progress_points_count": 0,
+  "max_current_time_s": 0.0,
+  "playback_duration_exceeded_30s": false,
+  "pause_detected": false,
+  "resume_detected": false,
+  "decoder_errors": "11-05 20:52:47.783   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)\n11-05 20:52:47.887   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)\n11-05 20:52:47.990   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)\n11-05 20:52:48.095   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)\n11-05 20:52:48.198   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)\n11-05 20:52:48.303   550 10669 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)",
+  "has_decoder_error": true,
+  "timeline": [
+    "11-05 20:52:52.533 25460 25460 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec"
+  ]
+}
