@@ -1,0 +1,11 @@
+--- canary/workspace/smali_classes7/com/uc/datawings/DataWings.smali	2026-11-03 02:04:49.967740900 +0530
++++ canary/PATCH-02A/workspace/smali_classes7/com/uc/datawings/DataWings.smali	2026-11-05 23:28:39.270375400 +0530
+@@ -468,6 +468,8 @@
+ 
+ .method public final c(ILcom/uc/datawings/DataWings$a;Ljava/util/HashMap;Z)V
+     .locals 7
++    return-void
++
+ 
+     .line 1
+     iget-boolean v0, p0, Lcom/uc/datawings/DataWings;->a:Z

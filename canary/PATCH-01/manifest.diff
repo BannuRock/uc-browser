@@ -1,0 +1,17 @@
+--- apktool-decoded/AndroidManifest.xml
++++ canary/workspace/AndroidManifest.xml
+@@ -935,7 +935,6 @@
+         <service android:exported="false" android:name="com.alibaba.analytics.AnalyticsService" android:process=":RemoteBackgroundProcess"/>
+
+         <provider android:authorities="com.UCMobile.intl.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+
+             <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+
+-            <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer" android:value="androidx.startup"/>
+
+             <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+
+             <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+
+         </provider>
+
