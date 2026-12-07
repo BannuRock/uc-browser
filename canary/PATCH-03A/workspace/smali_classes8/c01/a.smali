@@ -1,0 +1,44 @@
+.class public abstract Lc01/a;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# static fields
+.field public static final a:Lah0/h;
+
+.field public static final b:Lcom/yandex/div2/gh0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lah0/h;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lah0/h;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lc01/a;->a:Lah0/h;
+
+    .line 7
+    .line 8
+    new-instance v0, Lcom/yandex/div2/gh0;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Lcom/yandex/div2/gh0;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lc01/a;->b:Lcom/yandex/div2/gh0;
+
+    .line 14
+    .line 15
+    return-void
+.end method
