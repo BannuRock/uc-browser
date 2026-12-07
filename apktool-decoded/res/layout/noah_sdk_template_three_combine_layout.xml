@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.noah.sdk.business.render.view.RoundFrameLayout android:id="@id/rl_stencil_native_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.noah.sdk.business.render.view.RoundFrameLayout android:id="@id/noah_fl_stencil_native_ad_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/noah_layout_stencil_native_tvtable" android:background="@drawable/noah_template_three_combine_bg" android:layout_width="match_parent" android:layout_height="48.0dp">
+        <com.noah.sdk.business.render.view.RoundFrameLayout android:id="@id/noah_cv_stencil_native_icon" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="14.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <TextView android:textSize="10.0dp" android:textStyle="bold" android:ellipsize="end" android:id="@id/noah_tv_stencil_native_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="42.0dp" android:layout_marginTop="15.0dp" android:text="dvksblbn" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" />
+            <TextView android:textSize="7.0dp" android:ellipsize="end" android:id="@id/noah_tv_stencil_native_source" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="8.0dp" android:text="avknavsv" android:maxLines="1" android:singleLine="true" />
+        </LinearLayout>
+        <TextView android:textSize="9.0dp" android:ellipsize="end" android:id="@id/noah_tv_stencil_native_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="42.0dp" android:layout_marginTop="32.0dp" android:layout_marginRight="8.0dp" android:text="hvoibdvoubodsu" android:maxLines="1" android:singleLine="true" />
+    </RelativeLayout>
+</com.noah.sdk.business.render.view.RoundFrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/noah_hc_rewardvideo_end_main" android:padding="10.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="25.0dp">
+        <com.noah.adn.huichuan.view.ui.widget.HCRoundedNetImageView android:layout_gravity="center_horizontal" android:id="@id/noah_end_app_bk_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="203.0dp" android:scaleType="centerCrop" />
+        <com.noah.adn.huichuan.view.ui.widget.HCRoundedNetImageView android:layout_gravity="center_horizontal" android:id="@id/noah_end_app_logo" android:layout_width="96.0dp" android:layout_height="96.0dp" android:layout_marginTop="24.0dp" android:scaleType="centerCrop" />
+        <TextView android:textSize="18.0dp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/noah_end_ad_title" android:paddingLeft="25.0dp" android:paddingRight="25.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:singleLine="true" />
+        <TextView android:textSize="15.0dp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/noah_end_ad_desc" android:paddingLeft="42.0dp" android:paddingRight="42.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:lines="2" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/noah_fl_download_apk" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="51.0dp">
+            <ProgressBar android:layout_gravity="center" android:id="@id/noah_end_hc_progressbar" android:layout_width="256.0dp" android:layout_height="44.0dp" android:layout_marginLeft="36.0dp" android:layout_marginRight="36.0dp" android:max="100" android:progress="100" android:progressDrawable="@drawable/noah_hor_progressbar_bg_new" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="18.0dp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/noah_end_download_tips" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/noah_reward_btn_expire" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

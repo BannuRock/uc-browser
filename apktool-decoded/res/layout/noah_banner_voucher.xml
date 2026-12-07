@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/noah_voucher_container" android:background="@drawable/noah_banner_voucher_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="left|center" android:orientation="horizontal" android:id="@id/noah_price_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0dp" android:textColor="#fc3f3e" android:layout_gravity="bottom" android:id="@id/noah_voucher_dollar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¥" />
+            <TextView android:textSize="24.0dp" android:textColor="#fc3f3e" android:layout_gravity="bottom" android:id="@id/noah_voucher_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="¥" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="left|center" android:orientation="vertical" android:id="@id/noah_voucher_desc" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0dp" android:textColor="#ffffff" android:layout_gravity="bottom" android:id="@id/noah_voucher_desc_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="8.0dp" android:textColor="#bfffffff" android:layout_gravity="bottom" android:id="@id/noah_voucher_desc_rule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:text="规则详见活动页" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="right|center" android:id="@id/noah_voucher_gold_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/noah_voucher_gold_icon" android:scaleType="centerCrop" />
+        <LinearLayout android:layout_gravity="right|bottom" android:orientation="horizontal" android:background="@drawable/noah_voucher_ad_mask" android:paddingLeft="2.0dp" android:paddingRight="8.0dp" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/noah_ad_adn_icon" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="1.0dp" android:scaleType="fitCenter" />
+            <TextView android:textSize="9.0dp" android:textColor="#ffffff" android:gravity="center" android:paddingLeft="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="广告" />
+        </LinearLayout>
+        <TextView android:textSize="9.0dp" android:textColor="#fc3f3e" android:id="@id/noah_voucher_ad_src" android:background="@drawable/noah_banner_voucher_ad_src" android:paddingLeft="10.0dp" android:paddingTop="4.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="18.0dp" />
+    </FrameLayout>
+</merge>

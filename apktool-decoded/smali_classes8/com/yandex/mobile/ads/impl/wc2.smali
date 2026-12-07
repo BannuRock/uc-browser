@@ -1,0 +1,61 @@
+.class public interface abstract Lcom/yandex/mobile/ads/impl/wc2;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a()V
+.end method
+
+.method public abstract a(Lcom/yandex/mobile/ads/impl/oc2;)V
+    .param p1    # Lcom/yandex/mobile/ads/impl/oc2;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract a(Lcom/yandex/mobile/ads/impl/zb2;)V
+    .param p1    # Lcom/yandex/mobile/ads/impl/zb2;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yandex/mobile/ads/impl/zb2<",
+            "TT;>;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract b()J
+.end method
+
+.method public abstract c()V
+.end method
+
+.method public abstract getAdPosition()J
+.end method
+
+.method public abstract getVolume()F
+.end method
+
+.method public abstract isPlayingAd()Z
+.end method
+
+.method public abstract pauseAd()V
+.end method
+
+.method public abstract resumeAd()V
+.end method

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/noah_tab_bottom_bar" android:background="@android:color/white" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#e0e0e0" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/noah_tab_noah" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/noah_tab_noah_icon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:contentDescription="Noah" />
+            <TextView android:textSize="13.0sp" android:textColor="#5b2fff" android:id="@id/noah_tab_noah_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Noah" />
+            <View android:id="@id/noah_tab_noah_indicator" android:background="#5b2fff" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="3.0dp" android:layout_marginTop="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/noah_tab_hc" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/noah_tab_hc_icon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:contentDescription="HC" />
+            <TextView android:textSize="13.0sp" android:textColor="#757575" android:id="@id/noah_tab_hc_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HC" />
+            <View android:id="@id/noah_tab_hc_indicator" android:background="#5b2fff" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="3.0dp" android:layout_marginTop="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/noah_tab_common" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/noah_tab_common_icon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:contentDescription="通用设置" />
+            <TextView android:textSize="13.0sp" android:textColor="#757575" android:id="@id/noah_tab_common_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="通用设置" />
+            <View android:id="@id/noah_tab_common_indicator" android:background="#5b2fff" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="3.0dp" android:layout_marginTop="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/noah_tab_mock" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/noah_tab_mock_icon" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:contentDescription="AIMock" />
+            <TextView android:textSize="13.0sp" android:textColor="#757575" android:id="@id/noah_tab_mock_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AIMock" />
+            <View android:id="@id/noah_tab_mock_indicator" android:background="#5b2fff" android:visibility="invisible" android:layout_width="20.0dp" android:layout_height="3.0dp" android:layout_marginTop="4.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

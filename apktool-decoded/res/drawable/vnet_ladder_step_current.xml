@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#fee0af" android:pathData="M0,10 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" android:fillAlpha="0.52" />
+    <path android:fillColor="@drawable/$vnet_ladder_step_current__0" android:pathData="M3.333,10 a6.667,6.667 0 1,0 13.334,0 a6.667,6.667 0 1,0 -13.334,0" />
+</vector>

@@ -1,0 +1,90 @@
+.class public final Lu9/b$c;
+.super Lkotlin/jvm/internal/Lambda;
+.source "ProGuard"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lu9/b;-><init>(Lia/g0;Lu9/a$c;Lo9/e;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo9/x;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lu9/b;
+
+
+# direct methods
+.method public constructor <init>(Lu9/b;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lu9/b$c;->a:Lu9/b;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lu9/b$c;->a:Lu9/b;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lu9/b;->a:Lu9/a$c;
+
+    .line 4
+    .line 5
+    iget-object v1, v1, Lu9/a$c;->l:Lu9/a$d;
+
+    .line 6
+    .line 7
+    iget-object v1, v1, Lu9/a$d;->i:Ljava/util/List;
+
+    .line 8
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lu9/b;->g:Lo9/x;
+
+    .line 12
+    .line 13
+    invoke-static {v1, v0}, Lu9/c;->a(Ljava/util/List;Lo9/x;)Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
+
+    .line 18
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 19
+    return-object v0
+.end method

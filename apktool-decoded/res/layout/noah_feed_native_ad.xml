@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/noah_feed_native_ad_0" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.noah.api.NativeAdView android:id="@id/native_ad_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:tag="binding_1" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="8.0dp" />
+</LinearLayout>

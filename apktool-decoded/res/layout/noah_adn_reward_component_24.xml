@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/noah_comp24_guide_panel" android:layout_width="261.0dp" android:layout_height="70.0dp">
+        <View android:layout_gravity="bottom" android:background="@drawable/noah_comp24_bg_panel" android:layout_width="match_parent" android:layout_height="61.0dp" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/noah_comp24_icon" android:layout_width="74.0dp" android:layout_height="40.0dp" android:scaleType="fitCenter" />
+        <TextView android:textSize="18.0sp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/noah_comp24_watch_text" android:layout_width="205.0dp" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" android:maxLines="1" android:fontFamily="sans-serif-medium" />
+    </FrameLayout>
+</FrameLayout>

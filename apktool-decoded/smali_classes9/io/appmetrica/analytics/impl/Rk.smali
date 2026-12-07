@@ -1,0 +1,92 @@
+.class public final Lio/appmetrica/analytics/impl/Rk;
+.super Lio/appmetrica/analytics/coreutils/internal/data/BaseProtobufStateSerializer;
+.source "ProGuard"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lio/appmetrica/analytics/coreutils/internal/data/BaseProtobufStateSerializer;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lio/appmetrica/analytics/impl/Pk;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lio/appmetrica/analytics/impl/Pk;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/Pk;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final a([B)Lio/appmetrica/analytics/impl/Pk;
+    .locals 1
+    .param p1    # [B
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 2
+    new-instance v0, Lio/appmetrica/analytics/impl/Pk;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/Pk;-><init>()V
+
+    invoke-static {v0, p1}, Lio/appmetrica/analytics/protobuf/nano/MessageNano;->mergeFrom(Lio/appmetrica/analytics/protobuf/nano/MessageNano;[B)Lio/appmetrica/analytics/protobuf/nano/MessageNano;
+
+    move-result-object p1
+
+    check-cast p1, Lio/appmetrica/analytics/impl/Pk;
+
+    return-object p1
+.end method
+
+.method public final defaultValue()Lio/appmetrica/analytics/protobuf/nano/MessageNano;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lio/appmetrica/analytics/impl/Pk;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/Pk;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final defaultValue()Ljava/lang/Object;
+    .locals 1
+
+    .line 2
+    new-instance v0, Lio/appmetrica/analytics/impl/Pk;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/Pk;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic toState([B)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lio/appmetrica/analytics/impl/Rk;->a([B)Lio/appmetrica/analytics/impl/Pk;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    return-object p1
+.end method

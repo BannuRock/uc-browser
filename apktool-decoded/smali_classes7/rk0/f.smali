@@ -1,0 +1,21 @@
+.class public final Lrk0/f;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# instance fields
+.field public a:Landroid/content/Context;
+
+.field public b:B
+
+.field public c:Landroid/graphics/drawable/Drawable;
+
+.field public d:Ljava/lang/CharSequence;
+
+.field public e:Landroid/view/View;
+
+.field public f:I
+
+.field public g:I
+
+.field public h:Lrk0/d$a;
