@@ -1,0 +1,76 @@
+.class public Lcom/adsurge/adn/u/b$f;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/adsurge/adn/u/b;->onAdClicked(Lcom/adsurge/adn/ads/AdSurgeAd;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/adsurge/adn/ads/AdSurgeAd;
+
+.field public final synthetic b:Lcom/adsurge/adn/u/b;
+
+
+# direct methods
+.method public constructor <init>(Lcom/adsurge/adn/u/b;Lcom/adsurge/adn/ads/AdSurgeAd;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/adsurge/adn/u/b$f;->b:Lcom/adsurge/adn/u/b;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/adsurge/adn/u/b$f;->a:Lcom/adsurge/adn/ads/AdSurgeAd;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/adsurge/adn/u/b$f;->b:Lcom/adsurge/adn/u/b;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lcom/adsurge/adn/u/b;->a:Lcom/adsurge/adn/ads/rewarded/RewardedAdListener;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lcom/adsurge/adn/u/b$f;->a:Lcom/adsurge/adn/ads/AdSurgeAd;
+
+    .line 8
+    .line 9
+    invoke-interface {v0, v1}, Lcom/adsurge/adn/ads/BaseAdListener;->onAdClicked(Lcom/adsurge/adn/ads/AdSurgeAd;)V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    return-void
+.end method
