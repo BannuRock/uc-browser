@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="contextmenu_icon_height">21.599976dp</dimen>
+    <dimen name="contextmenu_icon_padding">10.799988dp</dimen>
+    <dimen name="contextmenu_icon_width">21.599976dp</dimen>
+    <dimen name="contextmenu_item_height">43.19998dp</dimen>
+    <dimen name="contextmenu_item_text_padding_left">14.359985dp</dimen>
+    <dimen name="contextmenu_item_textsize">17.279999dp</dimen>
+    <dimen name="contextmenu_item_width">129.6dp</dimen>
+    <dimen name="contextmenu_item_width_max">162.0dp</dimen>
+    <dimen name="contextmenu_margin_left">5.399994dp</dimen>
+    <dimen name="contextmenu_margin_top">16.199982dp</dimen>
+    <dimen name="contextmenu_tips_point_radius">3.2399902dp</dimen>
+</resources>

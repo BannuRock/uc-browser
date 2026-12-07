@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/noah_rootContainer" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center|bottom" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/noah_infoContainer" android:background="@drawable/noah_hc_splash_shake_layout_bg" android:paddingTop="67.0dp" android:paddingBottom="44.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="滑动查看了解更多" android:lineHeight="22.0dp" />
+        <TextView android:textSize="16.0dp" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="互动跳转详情页面或第三方应用" android:alpha="0.7" android:lineHeight="22.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/noah_webContainer" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

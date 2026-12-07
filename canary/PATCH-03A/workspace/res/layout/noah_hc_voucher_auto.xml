@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/noah_hc_voucher_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="5.0" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/noah_hc_voucher_content" android:background="@drawable/noah_hc_voucher_content_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="6.0">
+            <FrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="3.0">
+                <TextView android:textSize="9.0dp" android:textStyle="bold" android:textColor="#fff7534f" android:gravity="center" android:id="@id/noah_hc_voucher_source" android:background="@drawable/noah_voucher_src_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="京东" />
+                <LinearLayout android:gravity="center|bottom" android:orientation="horizontal" android:id="@id/noah_hc_voucher_display_area" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center|top" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <TextView android:textColor="#999999" android:gravity="center|top" android:id="@id/noah_hc_voucher_description" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="9.0dp" android:textColor="#ff87634f" android:gravity="center|bottom" android:id="@id/noah_hc_voucher_note" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:text="实际获取金额和个人情况有关" android:layout_weight="7.0" />
+    </LinearLayout>
+</merge>
