@@ -1,0 +1,55 @@
+.class public final Ldk0/l;
+.super Lck0/c$a;
+.source "ProGuard"
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:I
+
+
+# direct methods
+.method public constructor <init>(II)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Ldk0/l;->a:I
+
+    .line 2
+    .line 3
+    iput p2, p0, Ldk0/l;->b:I
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Lck0/c$a;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getNormalColor()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ldk0/l;->b:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final getPressedColor()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ldk0/l;->a:I
+
+    .line 2
+    .line 3
+    return v0
+.end method

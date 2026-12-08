@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.noah.sdk.download.manager.view.roundimageview.RoundedImageView android:id="@id/noah_native_reward_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="12.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="#ff222222" android:ellipsize="end" android:id="@id/noah_native_reward_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:layout_constrainedWidth="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/noah_native_reward_coin_icon" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/noah_native_reward_coin_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="8.0dp" app:layout_constraintBottom_toBottomOf="@id/noah_native_reward_title" app:layout_constraintEnd_toStartOf="@id/noah_native_coin_text" app:layout_constraintStart_toEndOf="@id/noah_native_reward_title" app:layout_constraintTop_toTopOf="@id/noah_native_reward_title" />
+                <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#ed6d46" android:gravity="center" android:id="@id/noah_native_coin_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" app:layout_constraintBottom_toBottomOf="@id/noah_native_reward_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/noah_native_reward_coin_icon" app:layout_constraintTop_toTopOf="@id/noah_native_reward_title" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/noah_native_reward_admark" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/noah_native_reward_admark_logo" android:layout_width="12.0dp" android:layout_height="12.0dp" android:scaleType="centerCrop" />
+                <TextView android:textSize="8.0dp" android:textColor="#ff999999" android:id="@id/noah_native_reward_admark_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dp" android:textColor="#999999" android:ellipsize="end" android:gravity="center" android:id="@id/noah_native_click_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="13.0dp" android:textStyle="bold" android:textColor="#ffed6d46" android:ellipsize="end" android:gravity="center" android:id="@id/noah_native_reward_btn" android:layout_width="71.0dp" android:layout_height="30.0dp" />
+</LinearLayout>

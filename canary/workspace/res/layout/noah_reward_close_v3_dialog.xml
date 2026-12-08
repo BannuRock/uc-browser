@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/noah_dialog_rewardvideo_close_v3_main" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/noah_reward_close_v3_bg_image" android:layout_width="match_parent" android:layout_height="0.0dp" android:scaleType="fitXY" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/noah_reward_close_v3_content" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#6b2410" android:ellipsize="end" android:gravity="center" android:id="@id/noah_reward_close_v3_countdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="46.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="46.0dp" android:maxLines="2" />
+                <ImageView android:id="@id/noah_dialog_rewardvideo_v3_btn_cancel" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/noah_reward_close_v3_cancel_icon" android:layout_alignParentTop="true" android:layout_marginEnd="24.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="left" android:orientation="vertical" android:id="@id/noah_reward_close_v3_advertiser_card" android:background="@drawable/noah_reward_close_v3_card_bg" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="36.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="36.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/noah_reward_close_v3_advertiser_icon" android:layout_width="44.0dp" android:layout_height="44.0dp" android:scaleType="centerCrop" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#3d3d3d" android:ellipsize="end" android:id="@id/noah_reward_close_v3_advertiser_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                        <TextView android:textSize="12.0sp" android:textColor="#ff2424" android:id="@id/noah_reward_close_v3_detail_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="查看详情 >" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#555555" android:ellipsize="end" android:gravity="left|center" android:id="@id/noah_reward_close_v3_advertiser_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" android:alpha="0.5" />
+            </LinearLayout>
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/noah_dialog_rewardvideo_v3_btn_continue" android:background="@drawable/noah_reward_close_v3_primary_btn_bg" android:layout_width="match_parent" android:layout_height="59.0dp" android:layout_marginLeft="36.0dp" android:layout_marginTop="36.0dp" android:layout_marginRight="36.0dp" android:text="继续体验" />
+            <TextView android:textSize="14.0sp" android:textColor="#b3ffffff" android:layout_gravity="center_horizontal" android:id="@id/noah_dialog_rewardvideo_v3_btn_leave" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="残忍离开" />
+        </LinearLayout>
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/noah_reward_close_v3_retry_hint" android:background="@drawable/noah_reward_close_v3_retry_hint_bg" android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="点击重试可再来一次" />
+</LinearLayout>

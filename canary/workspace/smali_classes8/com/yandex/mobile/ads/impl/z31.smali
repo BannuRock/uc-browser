@@ -1,0 +1,15 @@
+.class public interface abstract Lcom/yandex/mobile/ads/impl/z31;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# virtual methods
+.method public abstract setMuted(Z)V
+.end method
+
+.method public abstract setOnClickListener(Landroid/view/View$OnClickListener;)V
+    .param p1    # Landroid/view/View$OnClickListener;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+.end method
