@@ -1,0 +1,40 @@
+.class final enum Lcom/google/zxing/qrcode/decoder/DataMask$2;
+.super Lcom/google/zxing/qrcode/decoder/DataMask;
+.source "ProGuard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/zxing/qrcode/decoder/DataMask;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4009
+    name = null
+.end annotation
+
+
+# virtual methods
+.method public final a(II)Z
+    .locals 0
+
+    .line 1
+    const/4 p2, 0x1
+
+    .line 2
+    and-int/2addr p1, p2
+
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    return p2
+
+    .line 6
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 7
+    return p1
+.end method

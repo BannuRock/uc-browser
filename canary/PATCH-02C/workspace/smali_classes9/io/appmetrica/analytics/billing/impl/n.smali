@@ -1,0 +1,164 @@
+.class public abstract synthetic Lio/appmetrica/analytics/billing/impl/n;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# static fields
+.field public static final synthetic a:[I
+
+.field public static final synthetic b:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    invoke-static {}, Lio/appmetrica/analytics/billinginterface/internal/ProductType;->values()[Lio/appmetrica/analytics/billinginterface/internal/ProductType;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    array-length v0, v0
+
+    .line 6
+    new-array v0, v0, [I
+
+    .line 7
+    .line 8
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/ProductType;->INAPP:Lio/appmetrica/analytics/billinginterface/internal/ProductType;
+
+    .line 9
+    .line 10
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    const/4 v2, 0x1
+
+    .line 15
+    aput v2, v0, v1
+
+    .line 16
+    .line 17
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/ProductType;->SUBS:Lio/appmetrica/analytics/billinginterface/internal/ProductType;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v1
+
+    .line 23
+    const/4 v3, 0x2
+
+    .line 24
+    aput v3, v0, v1
+
+    .line 25
+    .line 26
+    sput-object v0, Lio/appmetrica/analytics/billing/impl/n;->a:[I
+
+    .line 27
+    .line 28
+    invoke-static {}, Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;->values()[Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    array-length v0, v0
+
+    .line 33
+    new-array v0, v0, [I
+
+    .line 34
+    .line 35
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;->DAY:Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;
+
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    aput v2, v0, v1
+
+    .line 42
+    .line 43
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;->WEEK:Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;
+
+    .line 44
+    .line 45
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    aput v3, v0, v1
+
+    .line 50
+    .line 51
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;->MONTH:Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;
+
+    .line 52
+    .line 53
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v1
+
+    .line 57
+    const/4 v2, 0x3
+
+    .line 58
+    aput v2, v0, v1
+
+    .line 59
+    .line 60
+    sget-object v1, Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;->YEAR:Lio/appmetrica/analytics/billinginterface/internal/Period$TimeUnit;
+
+    .line 61
+    .line 62
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result v1
+
+    .line 66
+    const/4 v2, 0x4
+
+    .line 67
+    aput v2, v0, v1
+
+    .line 68
+    .line 69
+    sput-object v0, Lio/appmetrica/analytics/billing/impl/n;->b:[I
+
+    .line 70
+    .line 71
+    return-void
+.end method

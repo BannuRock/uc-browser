@@ -1,0 +1,10 @@
+.class public interface abstract Lcom/yandex/mobile/ads/impl/x;
+.super Ljava/lang/Object;
+.source "ProGuard"
+
+
+# virtual methods
+.method public abstract a()Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end method

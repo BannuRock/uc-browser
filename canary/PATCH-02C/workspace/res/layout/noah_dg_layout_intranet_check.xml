@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/noah_fl_intranet_check_container" android:background="#eaeded" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/noah_ll_check_loading" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/noah_pb_check_loading" android:layout_width="40.0dp" android:layout_height="40.0dp" android:indeterminateDrawable="@drawable/noah_dg_loading_spinner" />
+        <TextView android:textSize="14.0sp" android:textColor="#666666" android:id="@id/noah_tv_check_loading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="内网校验中，请稍等" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff4444" android:layout_gravity="center" android:id="@id/noah_tv_check_error" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请在内网下使用" />
+</FrameLayout>

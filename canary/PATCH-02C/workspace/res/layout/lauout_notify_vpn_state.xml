@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="5.0dp">
+        <TextView android:textSize="16.0dp" android:textColor="#364047" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/notify_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="VPN connected" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_main" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="5.0dp">
+        <TextView android:textSize="13.0dp" android:textColor="#859199" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/notify_ip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#2696ff" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/notify_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="5.0dp">
+        <TextView android:textSize="11.0dp" android:textStyle="bold" android:textColor="#2696ff" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/notify_disconnect" android:paddingTop="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="disconnected" android:paddingEnd="8.0dp" />
+        <TextView android:textSize="11.0dp" android:textStyle="bold" android:textColor="#2696ff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/notify_server" android:paddingTop="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Server" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="7.0dp" />
+        <TextView android:textSize="11.0dp" android:textStyle="bold" android:textColor="#2696ff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/notify_setting" android:paddingTop="5.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" android:layout_marginStart="7.0dp" />
+    </LinearLayout>
+</LinearLayout>

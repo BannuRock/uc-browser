@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="38.0dp" android:width="38.0dp" android:viewportWidth="38.0" android:viewportHeight="38.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$vnet_ladder_tier_locked_icon__0" android:pathData="M15.271,4.185 C17.276,3.027 19.746,3.027 21.75,4.185 L29.298,8.543 C31.303,9.7 32.538,11.839 32.538,14.153 V22.869 C32.538,25.184 31.303,27.323 29.298,28.48 L21.75,32.838 C19.746,33.995 17.276,33.995 15.271,32.838 L7.723,28.48 C5.719,27.323 4.484,25.184 4.484,22.869 V14.153 C4.484,11.839 5.719,9.7 7.723,8.543 L15.271,4.185 Z" android:strokeColor="@drawable/$vnet_ladder_tier_locked_icon__1" android:strokeWidth="0.926" />
+    <path android:fillColor="#859199" android:pathData="M9.718,18.511 a8.793,8.793 0 1,0 17.585,0 a8.793,8.793 0 1,0 -17.585,0" android:fillAlpha="0.15" />
+    <path android:pathData="M24.527,19.437 L18.511,19.437 L18.511,13.421" android:strokeColor="#ffffff" android:strokeWidth="1.851" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
