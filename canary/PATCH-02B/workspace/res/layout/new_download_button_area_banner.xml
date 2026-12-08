@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/banner" android:paddingLeft="10.0dp" android:paddingTop="15.0dp" android:paddingRight="10.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <com.uc.browser.core.download.view.NewDownloadBannerItem android:id="@id/normal_download" android:layout_width="match_parent" android:layout_height="62.0dp" android:layout_weight="1.0" />
+        <com.uc.browser.core.download.view.NewDownloadBannerItem android:id="@id/transformed_download" android:layout_width="match_parent" android:layout_height="62.0dp" android:layout_marginLeft="10.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ImageView android:id="@id/tips" android:visibility="gone" android:layout_width="72.0dp" android:layout_height="20.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="8.0dp" android:layout_alignParentRight="true" />
+</RelativeLayout>

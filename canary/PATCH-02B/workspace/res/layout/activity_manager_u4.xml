@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.swof.u4_ui.home.ui.view.UCFrameLayout android:id="@id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.swof.u4_ui.home.ui.view.UCShareTitleBar android:id="@id/file_title_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/title_banner" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height">
+            <com.uc.framework.ui.widget.titlebar.NavigationBackTitleTextView android:textSize="@dimen/navigation_bar_text_size" android:textStyle="bold" android:gravity="center" android:id="@id/back_btn" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.swof.u4_ui.home.ui.view.ColorFilterView android:id="@id/file_manager_title_btn_disconnect" android:background="@drawable/swof_icon_quit_dark" android:visibility="gone" android:layout_width="@dimen/navigation_bar_icon_size" android:layout_height="@dimen/navigation_bar_icon_size" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/navigation_bar_edge" android:layout_alignParentEnd="true" app:filterColor="#666666" />
+            <com.uc.framework.ui.widget.titlebar.NavigationActionImageView android:id="@id/search_btn" android:layout_width="@dimen/navigation_bar_touch_size" android:layout_height="match_parent" android:scaleType="fitCenter" android:paddingStart="@dimen/navigation_bar_edge" android:paddingEnd="@dimen/navigation_bar_edge" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </com.swof.u4_ui.home.ui.view.UCShareTitleBar>
+    <FrameLayout android:id="@id/file_manager_fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/navigation_bar_height" />
+    <com.swof.u4_ui.view.FileManagerBottomView android:layout_gravity="bottom" android:id="@id/file_manger_bottom_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/create_receive_fragment_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.swof.u4_ui.home.ui.view.UCFrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/background" android:layout_width="match_parent" android:layout_height="70.0dp" android:paddingHorizontal="15.0dp" android:paddingVertical="10.0dp">
+        <com.uc.framework.ui.roundedimageview.RoundedImageView android:id="@id/ivPoster" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:scaleType="centerCrop" app:status_riv_corner_radius="8.0dp" app:status_riv_oval="false" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/app_black" android:gravity="center" android:id="@id/tvPreparing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/ivPoster" />
+        <ProgressBar android:id="@id/progressBar1" android:layout_width="match_parent" android:layout_height="3.0dp" android:layout_marginTop="5.0dp" android:max="100" android:layout_toLeftOf="@id/shareCancle" android:layout_toRightOf="@id/ivPoster" android:layout_below="@id/tvPreparing" android:layout_alignLeft="@id/tvPreparing" style="@style/progressbar_share" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/app_black" android:gravity="center" android:id="@id/tvProgressText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/ivPoster" android:layout_alignLeft="@id/tvPreparing" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="10.0dp" android:textStyle="bold" android:textColor="@color/app_black" android:gravity="center" android:id="@id/shareCancle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="8.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingHorizontal="15.0dp" android:paddingVertical="8.0dp" />
+    </RelativeLayout>
+</FrameLayout>

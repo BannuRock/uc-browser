@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:widget="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="right|top" android:id="@id/close" android:paddingLeft="24.0dp" android:paddingTop="6.0dp" android:paddingRight="6.0dp" android:paddingBottom="24.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="17.0dp">
+        <TextView android:textSize="14.0dp" android:textStyle="bold" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" />
+        <com.uc.framework.ui.widget.listview.HorizontalListView android:id="@id/video_content" android:layout_width="match_parent" android:layout_height="146.0dp" android:headerDividersEnabled="false" android:footerDividersEnabled="false" widget:dividerWidth="15.0dp" />
+    </LinearLayout>
+</merge>

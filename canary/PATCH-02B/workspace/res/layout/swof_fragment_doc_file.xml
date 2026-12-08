@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListView android:id="@id/format_cate_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="54.0dp" android:cacheColorHint="#00000000" android:divider="@null" android:dividerHeight="0.0px" android:overScrollMode="never" />
+    <ListView android:id="@id/folder_cate_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="54.0dp" android:cacheColorHint="#00000000" android:divider="@null" android:dividerHeight="0.0px" android:overScrollMode="never" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/cate_title_container" style="@style/swof_tab_category_title_style">
+        <TextView android:id="@id/type_text" android:layout_marginLeft="0.0dp" android:layout_weight="1.0" style="@style/SwofCategoryTitleItem" />
+        <TextView android:id="@id/size_text" android:layout_marginLeft="0.0dp" android:layout_weight="1.0" style="@style/SwofCategoryTitleItem" />
+    </LinearLayout>
+</FrameLayout>

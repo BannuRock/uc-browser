@@ -1,0 +1,82 @@
+.class public Lcom/adsurge/adn/S0/f$b$a;
+.super Landroid/util/Property;
+.source "ProGuard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/adsurge/adn/S0/f$b;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Landroid/util/Property;-><init>(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public get(Lcom/adsurge/adn/Z0/i;)Ljava/lang/Integer;
+    .locals 0
+
+    const/4 p1, 0x0
+
+    .line 2
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/adsurge/adn/Z0/i;
+
+    invoke-virtual {p0, p1}, Lcom/adsurge/adn/S0/f$b$a;->get(Lcom/adsurge/adn/Z0/i;)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public set(Lcom/adsurge/adn/Z0/i;Ljava/lang/Integer;)V
+    .locals 0
+
+    .line 2
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Lcom/adsurge/adn/Z0/i;->g(I)V
+
+    return-void
+.end method
+
+.method public bridge synthetic set(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/adsurge/adn/Z0/i;
+
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1, p2}, Lcom/adsurge/adn/S0/f$b$a;->set(Lcom/adsurge/adn/Z0/i;Ljava/lang/Integer;)V
+
+    return-void
+.end method
