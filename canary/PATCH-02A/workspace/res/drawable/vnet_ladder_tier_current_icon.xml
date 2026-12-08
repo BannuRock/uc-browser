@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dp" android:width="40.0dp" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$vnet_ladder_tier_current_icon__0" android:pathData="M16.5,4.521 C18.666,3.27 21.334,3.27 23.5,4.521 L31.655,9.229 C33.821,10.48 35.155,12.791 35.155,15.292 V24.709 C35.155,27.209 33.821,29.52 31.655,30.771 L23.5,35.479 C21.334,36.73 18.666,36.73 16.5,35.479 L8.345,30.771 C6.179,29.52 4.845,27.209 4.845,24.709 V15.292 C4.845,12.791 6.179,10.48 8.345,9.229 L16.5,4.521 Z" android:strokeColor="@drawable/$vnet_ladder_tier_current_icon__1" android:strokeWidth="1.0" />
+    <path android:fillColor="@drawable/$vnet_ladder_tier_current_icon__2" android:pathData="M9.5,20.5 a10.5,10.5 0 1,0 21,0 a10.5,10.5 0 1,0 -21,0" />
+    <path android:pathData="M10,20.5 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" android:strokeColor="#ffffffff" android:strokeWidth="1.0" />
+    <path android:pathData="M26.5,21.5 L20,21.5 L20,15" android:strokeColor="@drawable/$vnet_ladder_tier_current_icon__3" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/arrows" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.uc.browser.core.download.dialog.TorrentAutoOpenGuideView android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:background="#f7f7f7" android:paddingLeft="15.0dp" android:paddingTop="12.0dp" android:paddingRight="15.0dp" android:paddingBottom="11.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0dp" android:textColor="#404040" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Torrent Tips" />
+            <TextView android:textSize="11.0dp" android:textColor="#bbbbbb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxWidth="160.0dp" android:text="UC browser now fully supports downloading torrent resources, enjoy it!" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right|bottom" android:orientation="vertical" android:background="#f7f7f7" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@id/guide" android:layout_width="98.0dp" android:layout_height="62.0dp" android:scaleType="centerCrop" />
+        </LinearLayout>
+    </com.uc.browser.core.download.dialog.TorrentAutoOpenGuideView>
+</LinearLayout>
